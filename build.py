@@ -268,17 +268,18 @@ APPS = [
             ("Your collection",
              "Every watch with its reference, movement, lift angle, and up to 13 "
              "photos. Every reading is saved and charted, and a reminder tells you "
-             "when to measure again. Identify from Photo suggests the brand and model."),
+             "when to measure again. Share a one-page report as a PDF or an image, "
+             "or export a CSV file. Identify from Photo suggests the brand and model."),
+            ("What you wore",
+             "Swipe left on a watch and tap Wore Today, or tap a day in the Calendar "
+             "tab. The calendar shows the watch you wore each day and counts the days "
+             "you wore each one and the days with no watch."),
             ("Accuracy from two photos",
              "Photograph the dial today and again tomorrow. Timegrapher compares the "
              "photos with your iPhone's clock and shows how the watch ran on your "
              "wrist. Quartz watches work too: take the photos a week or two apart to "
              "see how many seconds a month they gain or lose. On a digital watch, "
              "Timegrapher reads the time on the display for you to check."),
-            ("Timing report",
-             "Share a one-page report on a watch as a PDF or an image, with the "
-             "latest reading, the positions, and the trend. Export your measurements "
-             "as a CSV file."),
             ("Know what it's worth",
              "Current Chrono24 asking prices for your exact reference, with the "
              "median worked out on your iPhone."),
@@ -318,13 +319,14 @@ APPS = [
                       "the rate of my watches in no time! It also let’s me track the "
                       "price of my collection over the years"},
         ],
-        "tile": [1, 3, 5],
+        "tile": [1, 3, 6],
         "languages": ["en", "de", "es", "fr", "pt-BR", "ja"],
         "category": "UtilitiesApplication",   # schema.org applicationCategory
         "shots": [
             "Your iPhone is a timing machine: rate, amplitude, and beat error in 30 seconds.",
             "Readings that hold steady: quiet movements, even in noisy rooms.",
             "Your entire collection at a glance: the age, health and value of every watch, kept on your iPhone.",
+            "What you wore, day by day: swipe to log today's watch and see how often you wear each one.",
             "Time, date and moon phase: everything you need to set a calendar or moonphase watch.",
             "See the drift before it matters, and know when to service your watch.",
             "Know what it's worth: the Chrono24 median for your exact reference.",

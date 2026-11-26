@@ -6,6 +6,8 @@
 # for quartz watches Type > Quartz, Affichage > Aiguilles | Numérique, and
 # Relire (reading screen); Horloge (clock tab) and Date et phase de lune (the
 # setting card on that tab).
+# Wear log (2.15): Portée aujourd'hui / Pas aujourd'hui (swipe actions),
+# Calendrier (tab), Jours de port (overview), Modifier > Supprimer la montre.
 # French spacing: a no-break space before ":" and a narrow one before "?" and "!".
 import runpy
 from pathlib import Path
@@ -48,8 +50,14 @@ L = {
             ("Votre collection",
              "Chaque montre avec sa référence, son mouvement, son angle de levée et "
              "jusqu'à 13 photos. Chaque mesure est conservée et tracée, et un rappel vous "
-             "indique quand mesurer de nouveau. « Identifier d'après la photo » suggère "
-             "la marque et le modèle."),
+             "indique quand mesurer de nouveau. Partagez un rapport d'une page en PDF ou "
+             "en image, ou exportez un fichier CSV. « Identifier d'après la photo » "
+             "suggère la marque et le modèle."),
+            ("Ce que vous avez porté",
+             "Balayez une montre vers la gauche et touchez « Portée aujourd'hui », "
+             "ou touchez un jour dans l'onglet Calendrier. Le calendrier affiche la montre "
+             "portée chaque jour et compte les jours de port de chacune ainsi que les jours "
+             "sans montre."),
             ("La précision en deux photos",
              "Photographiez le cadran aujourd'hui et demain. Timegrapher compare les "
              "photos avec l'horloge de l'iPhone et montre comment la montre a marché à "
@@ -57,10 +65,6 @@ L = {
              "à une ou deux semaines d'écart pour voir de combien de secondes par mois "
              "elles avancent ou retardent. Sur une montre numérique, Timegrapher lit "
              "l'heure sur l'écran, et vous la vérifiez."),
-            ("Rapport de marche",
-             "Partagez un rapport d'une page sur une montre, en PDF ou en image, avec la "
-             "dernière mesure, les positions et l'évolution. Exportez vos mesures en "
-             "fichier CSV."),
             ("Savoir ce qu'elle vaut",
              "Les prix demandés sur Chrono24 pour votre référence exacte, avec la "
              "médiane calculée sur votre iPhone."),
@@ -92,6 +96,7 @@ L = {
             "Votre iPhone est un chronocomparateur : marche, amplitude et erreur de repère en 30 secondes.",
             "Des valeurs qui restent stables : même les mouvements discrets, même dans le bruit.",
             "Votre collection, un seul établi : âge, état et valeur de chaque montre.",
+            "Ce que vous portiez, jour par jour : un balayage note la montre du jour, et vous voyez les jours de port de chacune.",
             "L'heure, la date et la phase de lune : tout pour régler une montre à calendrier ou à phase de lune.",
             "Voir la dérive avant qu'elle compte : chaque mesure conservée et tracée.",
             "Savoir ce qu'elle vaut : la médiane Chrono24 pour votre référence exacte.",
@@ -207,6 +212,17 @@ L = {
             "entre 20 h et 4 h environ, car le mécanisme de date est alors en "
             "mouvement.",
         ]),
+        ("Puis-je noter quelle montre je porte chaque jour ?", [
+            "Oui. Dans votre collection, balayez une montre vers la gauche et touchez "
+            "**Portée aujourd'hui**. Pour noter un autre jour, ouvrez l'onglet "
+            "**Calendrier** et touchez ce jour. Le calendrier affiche la montre portée "
+            "chaque jour. En dessous, **Jours de port** compte les jours où vous avez porté "
+            "chaque montre et les jours sans montre, sur le mois, l'année ou au total. Le "
+            "décompte commence au premier jour noté.",
+            "Balayer une montre vers la gauche ne la supprime plus. Pour en supprimer une, "
+            "ouvrez-la, touchez **Modifier**, puis **Supprimer la montre** en bas. Les jours "
+            "où vous l'avez portée restent dans le calendrier.",
+        ]),
         ("Timegrapher est-il gratuit ?", [
             "Votre première montre est gratuite pour toujours, avec toutes les mesures. "
             "**Timegrapher Pro** est un achat unique qui supprime la limite du nombre de "
@@ -285,6 +301,10 @@ L = {
              "minute. Son cadran indique aussi le jour, la date, le mois et la phase "
              "de lune, et la rubrique **Date et phase de lune** explique comment les "
              "régler sur votre montre."),
+            ("Noter ce que vous portez",
+             "Balayez une montre vers la gauche et touchez **Portée aujourd'hui**. L'onglet "
+             "**Calendrier** affiche la montre portée chaque jour et le nombre de jours où "
+             "vous avez porté chacune."),
             ("Ce qu'elle vaut",
              "Le contrôle de prix récupère les prix demandés sur Chrono24 pour votre "
              "référence exacte et garde la médiane."),
@@ -292,7 +312,7 @@ L = {
              "La première montre est gratuite. Timegrapher Pro ajoute un nombre illimité de "
              "montres pour un paiement unique, sans abonnement."),
         ],
-        "updated": "Rédigé pour Timegrapher 2.14, novembre 2026.",
+        "updated": "Rédigé pour Timegrapher 2.15, novembre 2026.",
         "cta_title": "Mesurez votre montre ce soir",
         "cta_text": "Marche, amplitude et erreur de repère en 30 secondes, avec l'iPhone que "
                     "vous avez déjà. Première montre gratuite, sans abonnement.",

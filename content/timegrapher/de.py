@@ -5,6 +5,8 @@
 # Hebungswinkel, Anhand des Fotos erkennen, Ratgeber (tab); for quartz watches
 # Typ > Quarz, Anzeige > Zeiger | Digital, and Erneut lesen (reading screen);
 # Atomuhr (clock tab) and Datum und Mondphase (the setting card on that tab).
+# Wear log (2.15): Heute getragen / Heute nicht (swipe actions), Kalender (tab),
+# Tragetage (overview), Ändern > Uhr löschen (deleting a watch).
 import runpy
 from pathlib import Path
 
@@ -44,8 +46,14 @@ L = {
             ("Ihre Sammlung",
              "Jede Uhr mit Referenz, Werk, Hebungswinkel und bis zu 13 Fotos. Jede Messung "
              "wird gespeichert und als Diagramm gezeigt, und eine Erinnerung sagt Ihnen, "
-             "wann Sie wieder messen sollten. „Anhand des Fotos erkennen“ schlägt Marke und "
-             "Modell vor."),
+             "wann Sie wieder messen sollten. Teilen Sie einen einseitigen Bericht als PDF "
+             "oder Bild, oder exportieren Sie eine CSV-Datei. „Anhand des Fotos erkennen“ "
+             "schlägt Marke und Modell vor."),
+            ("Welche Uhr an welchem Tag",
+             "Wischen Sie auf einer Uhr nach links und tippen Sie auf „Heute getragen“, "
+             "oder tippen Sie im Tab „Kalender“ auf einen Tag. Der Kalender zeigt, welche "
+             "Uhr Sie an jedem Tag getragen haben, und zählt die Tragetage jeder Uhr und "
+             "die Tage ohne Uhr."),
             ("Genauigkeit aus zwei Fotos",
              "Fotografieren Sie das Zifferblatt heute und morgen. Timegrapher vergleicht "
              "die Fotos mit der Uhr des iPhones und zeigt, wie die Uhr am Handgelenk lief. "
@@ -53,10 +61,6 @@ L = {
              "Wochen sehen Sie, wie viele Sekunden pro Monat sie vor- oder nachgehen. "
              "Bei einer Digitaluhr liest Timegrapher die Uhrzeit auf der Anzeige ab, und "
              "Sie prüfen sie."),
-            ("Gangbericht",
-             "Teilen Sie einen einseitigen Bericht zu einer Uhr als PDF oder Bild, mit der "
-             "letzten Messung, den Lagen und dem Verlauf. Ihre Messungen lassen sich als "
-             "CSV-Datei exportieren."),
             ("Wissen, was sie wert ist",
              "Aktuelle Chrono24-Angebotspreise für Ihre genaue Referenz, mit dem Median, "
              "auf Ihrem iPhone berechnet."),
@@ -87,6 +91,7 @@ L = {
             "Ihr iPhone ist eine Zeitwaage: Gangabweichung, Amplitude und Abfallfehler in 30 Sekunden.",
             "Werte, die ruhig stehen: auch leise Uhrwerke, auch in lauten Räumen.",
             "Ihre Sammlung an einem Ort: Alter, Zustand und Wert jeder Uhr.",
+            "Was Sie trugen, Tag für Tag: die heutige Uhr per Wischen eintragen und sehen, wie oft Sie jede tragen.",
             "Uhrzeit, Datum und Mondphase: alles, um eine Kalender- oder Mondphasenuhr zu stellen.",
             "Die Drift sehen, bevor sie zählt: jede Messung gespeichert, als Diagramm.",
             "Wissen, was sie wert ist: der Chrono24-Median für Ihre genaue Referenz.",
@@ -199,6 +204,17 @@ L = {
             "das Datum nicht zwischen etwa 20 und 4 Uhr, denn dann ist das "
             "Datumsschaltwerk in Bewegung.",
         ]),
+        ("Kann ich festhalten, welche Uhr ich an welchem Tag trage?", [
+            "Ja. Wischen Sie in Ihrer Sammlung auf einer Uhr nach links und tippen Sie auf "
+            "**Heute getragen**. Für einen anderen Tag öffnen Sie den Tab **Kalender** und "
+            "tippen auf diesen Tag. Der Kalender zeigt, welche Uhr Sie an jedem Tag getragen "
+            "haben. Darunter zählt **Tragetage** die Tage, an denen Sie jede Uhr getragen "
+            "haben, und die Tage ohne Uhr, für den Monat, das Jahr oder insgesamt. Gezählt "
+            "wird ab dem ersten Tag, den Sie eintragen.",
+            "Das Wischen nach links löscht eine Uhr nicht mehr. Um eine Uhr zu löschen, "
+            "öffnen Sie sie, tippen auf **Ändern** und dann unten auf **Uhr löschen**. Die "
+            "Tage, an denen Sie sie getragen haben, bleiben im Kalender.",
+        ]),
         ("Ist Timegrapher kostenlos?", [
             "Ihre erste Uhr ist für immer kostenlos, mit allen Messungen. **Timegrapher Pro** "
             "ist ein einmaliger Kauf und hebt die Grenze bei der Zahl der Uhren auf. Es gibt "
@@ -277,6 +293,10 @@ L = {
              "jeder Minute. Das Zifferblatt zeigt außerdem Wochentag, Datum, Monat und "
              "Mondphase, und der Abschnitt **Datum und Mondphase** erklärt, wie Sie "
              "diese an Ihrer Uhr einstellen."),
+            ("Tragetage festhalten",
+             "Wischen Sie auf einer Uhr nach links und tippen Sie auf **Heute getragen**. "
+             "Der Tab **Kalender** zeigt, welche Uhr Sie an jedem Tag getragen haben und wie "
+             "viele Tage Sie jede Uhr getragen haben."),
             ("Was sie wert ist",
              "Die Preisabfrage holt aktuelle Chrono24-Angebotspreise für Ihre genaue "
              "Referenz und speichert den Median."),
@@ -284,7 +304,7 @@ L = {
              "Die erste Uhr ist kostenlos. Timegrapher Pro schaltet unbegrenzt viele Uhren "
              "mit einer einzigen Zahlung frei, ohne Abo."),
         ],
-        "updated": "Geschrieben für Timegrapher 2.14, November 2026.",
+        "updated": "Geschrieben für Timegrapher 2.15, November 2026.",
         "cta_title": "Messen Sie Ihre Uhr noch heute",
         "cta_text": "Gangabweichung, Amplitude und Abfallfehler in 30 Sekunden, mit dem "
                     "iPhone, das Sie schon haben. Erste Uhr kostenlos, kein Abo.",

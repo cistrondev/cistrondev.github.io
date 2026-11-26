@@ -53,15 +53,16 @@
     "https://cistrondev.github.io/assets/img/timegrapher/es/05.webp",
     "https://cistrondev.github.io/assets/img/timegrapher/es/06.webp",
     "https://cistrondev.github.io/assets/img/timegrapher/es/07.webp",
-    "https://cistrondev.github.io/assets/img/timegrapher/es/08.webp"
+    "https://cistrondev.github.io/assets/img/timegrapher/es/08.webp",
+    "https://cistrondev.github.io/assets/img/timegrapher/es/09.webp"
    ],
    "featureList": [
     "Marcha, amplitud, error de ritmo",
     "Lecturas estables",
     "Medir en posiciones",
     "Tu colección",
+    "Qué reloj llevaste",
     "La precisión con dos fotos",
-    "Informe de marcha",
     "Cuánto vale",
     "Comprobación de magnetismo",
     "Reloj atómico, fecha y fase lunar"
@@ -157,6 +158,14 @@
     },
     {
      "@type": "Question",
+     "name": "¿Puedo registrar qué reloj llevo cada día?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "<p>Sí. En tu colección, desliza un reloj hacia la izquierda y toca <strong>Lo llevo hoy<\/strong>. Para registrar otro día, abre la pestaña <strong>Calendario<\/strong> y toca ese día. El calendario muestra el reloj que llevaste cada día. Debajo, <strong>Días de uso<\/strong> cuenta los días de uso de cada reloj y los días sin reloj, del mes, del año o de todo el tiempo. La cuenta empieza el primer día que registras.<\/p><p>Deslizar un reloj hacia la izquierda ya no lo elimina. Para eliminar uno, ábrelo, toca <strong>Editar<\/strong> y después <strong>Eliminar reloj<\/strong>, al final de la pantalla. Los días que lo llevaste se quedan en el calendario.<\/p>"
+     }
+    },
+    {
+     "@type": "Question",
      "name": "¿Timegrapher es gratis?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -222,12 +231,13 @@
       <ul class="gallery-track" tabindex="0">
           <li><img src="../../assets/img/timegrapher/es/01.webp?v=68cd3931" width="642" height="1389" alt="Tu iPhone es un cronocomparador: marcha, amplitud y error de ritmo en 30 segundos." loading="eager" decoding="async"></li>
           <li><img src="../../assets/img/timegrapher/es/02.webp?v=ca4a51c7" width="642" height="1389" alt="Lecturas que no saltan: mide movimientos silenciosos incluso con ruido alrededor." loading="eager" decoding="async"></li>
-          <li><img src="../../assets/img/timegrapher/es/03.webp?v=4fd80b8c" width="642" height="1389" alt="Toda tu colección de un vistazo: edad, estado y valor de cada reloj." loading="eager" decoding="async"></li>
-          <li><img src="../../assets/img/timegrapher/es/04.webp?v=86066208" width="642" height="1389" alt="Hora, fecha y fase lunar: todo para ajustar un reloj con calendario o fase lunar." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/timegrapher/es/05.webp?v=9e4eebc8" width="642" height="1389" alt="Ve la desviación antes de que importe: cada medición guardada, en un gráfico." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/timegrapher/es/06.webp?v=ac6583f0" width="642" height="1389" alt="Descubre cuánto vale tu reloj: la mediana de Chrono24 para tu referencia exacta." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/timegrapher/es/07.webp?v=aeda62ac" width="642" height="1389" alt="¿Tu reloj está magnetizado? Comprobado en diez segundos." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/timegrapher/es/08.webp?v=61a62a61" width="642" height="1389" alt="La marcha en un día de uso: dos fotos, con un día entre ellas." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/timegrapher/es/03.webp?v=fa79501f" width="642" height="1389" alt="Toda tu colección de un vistazo: edad, estado y valor de cada reloj." loading="eager" decoding="async"></li>
+          <li><img src="../../assets/img/timegrapher/es/04.webp?v=c32c73bd" width="642" height="1389" alt="Lo que llevaste, día a día: desliza para registrar el reloj de hoy y mira cuánto usas cada uno." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/timegrapher/es/05.webp?v=bd034144" width="642" height="1389" alt="Hora, fecha y fase lunar: todo para ajustar un reloj con calendario o fase lunar." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/timegrapher/es/06.webp?v=9e4eebc8" width="642" height="1389" alt="Ve la desviación antes de que importe: cada medición guardada, en un gráfico." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/timegrapher/es/07.webp?v=ac6583f0" width="642" height="1389" alt="Descubre cuánto vale tu reloj: la mediana de Chrono24 para tu referencia exacta." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/timegrapher/es/08.webp?v=aeda62ac" width="642" height="1389" alt="¿Tu reloj está magnetizado? Comprobado en diez segundos." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/timegrapher/es/09.webp?v=61a62a61" width="642" height="1389" alt="La marcha en un día de uso: dos fotos, con un día entre ellas." loading="lazy" decoding="async"></li>
       </ul>
       <div class="gallery-controls">
         <div class="gallery-paddles">
@@ -247,9 +257,9 @@
         <li><h3>Marcha, amplitud, error de ritmo</h3><p>Los segundos que el reloj adelanta o atrasa al día, cuánto gira el volante y la simetría entre el tic y el tac. La frecuencia se detecta sola, de 18.000 a 36.000 bph.</p></li>
         <li><h3>Lecturas estables</h3><p>La app sigue el nivel de ruido de la habitación e ignora los sonidos sueltos. La amplitud sale del ángulo de levantamiento de tu calibre, que puedes ajustar al décimo de grado.</p></li>
         <li><h3>Medir en posiciones</h3><p>La app te guía por seis posiciones, o por cuatro para ir más rápido, y muestra la marcha media y la diferencia entre posiciones, como cuando un relojero revisa un movimiento.</p></li>
-        <li><h3>Tu colección</h3><p>Cada reloj con su referencia, su calibre, su ángulo de levantamiento y hasta 13 fotos. Cada medición se guarda y se muestra en un gráfico, y un recordatorio te avisa de cuándo volver a medir. Identificar por la foto sugiere la marca y el modelo.</p></li>
+        <li><h3>Tu colección</h3><p>Cada reloj con su referencia, su calibre, su ángulo de levantamiento y hasta 13 fotos. Cada medición se guarda y se muestra en un gráfico, y un recordatorio te avisa de cuándo volver a medir. Comparte un informe de una página en PDF o en imagen, o exporta un archivo CSV. Identificar por la foto sugiere la marca y el modelo.</p></li>
+        <li><h3>Qué reloj llevaste</h3><p>Desliza un reloj hacia la izquierda y toca «Lo llevo hoy», o toca un día en la pestaña Calendario. El calendario muestra el reloj que llevaste cada día y cuenta los días de uso de cada uno y los días sin reloj.</p></li>
         <li><h3>La precisión con dos fotos</h3><p>Haz una foto de la esfera hoy y otra mañana. Timegrapher compara las fotos con el reloj del iPhone y muestra cómo funcionó el reloj en tu muñeca. También mide relojes de cuarzo: haz las fotos con una o dos semanas de diferencia y verás cuántos segundos al mes adelanta o atrasa el reloj. En un reloj digital, Timegrapher lee la hora de la pantalla y tú la compruebas.</p></li>
-        <li><h3>Informe de marcha</h3><p>Comparte un informe de una página sobre un reloj, en PDF o en imagen, con la última lectura, las posiciones y la evolución. Tus mediciones se pueden exportar en CSV.</p></li>
         <li><h3>Cuánto vale</h3><p>Los precios actuales de Chrono24 para tu referencia exacta, con la mediana calculada en tu iPhone.</p></li>
         <li><h3>Comprobación de magnetismo</h3><p>Una espiral magnetizada es la causa más común de que un reloj empiece a adelantar de repente. El magnetómetro del iPhone muestra si hay que desmagnetizar tu reloj.</p></li>
         <li><h3>Reloj atómico, fecha y fase lunar</h3><p>La pestaña Hora muestra la hora exacta del servidor de Apple y cuánto se desvía el reloj de tu iPhone. Unos tonos de cuenta atrás antes de cada minuto te ayudan a poner tu reloj en hora al segundo. La esfera también indica el día de la semana, la fecha, el mes y la fase lunar, y la pestaña explica cómo ajustar un reloj con calendario o con fase lunar.</p></li>
@@ -320,6 +330,13 @@
           <div class="faq-answer">
             <p>Abre la pestaña <strong>Hora</strong>. Su esfera muestra el día de la semana, la fecha, el mes y la fase lunar junto a la hora exacta. Debajo de la esfera ves cuántos días han pasado desde la última luna llena o luna nueva.</p>
             <p>La sección <strong>Fecha y fase lunar</strong>, en la misma pestaña, te da los pasos de hoy. Pon primero la fecha, porque en algunos relojes la fecha también mueve la luna. Después pon la luna en llena o en nueva, según cuál haya sido la última, y avánzala un paso por cada día que ha pasado desde entonces. No cambies la fecha entre las 20:00 y las 4:00 aproximadamente, porque en esas horas el mecanismo de la fecha está girando.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>¿Puedo registrar qué reloj llevo cada día?</h3>
+          <div class="faq-answer">
+            <p>Sí. En tu colección, desliza un reloj hacia la izquierda y toca <strong>Lo llevo hoy</strong>. Para registrar otro día, abre la pestaña <strong>Calendario</strong> y toca ese día. El calendario muestra el reloj que llevaste cada día. Debajo, <strong>Días de uso</strong> cuenta los días de uso de cada reloj y los días sin reloj, del mes, del año o de todo el tiempo. La cuenta empieza el primer día que registras.</p>
+            <p>Deslizar un reloj hacia la izquierda ya no lo elimina. Para eliminar uno, ábrelo, toca <strong>Editar</strong> y después <strong>Eliminar reloj</strong>, al final de la pantalla. Los días que lo llevaste se quedan en el calendario.</p>
           </div>
         </div>
         <div class="faq-item">

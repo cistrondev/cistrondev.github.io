@@ -1,6 +1,6 @@
 # Privacy Policy for Timegrapher
 
-**Effective date: 22 November 2026**
+**Effective date: 26 November 2026**
 
 Timegrapher ("the app") is designed to work entirely on your device. This
 policy explains, in plain language, what the app does and does not do with your
@@ -45,8 +45,8 @@ Identify from Photo, no photo leaves your iPhone.
 ## Information you enter
 
 Any details you add, such as brand, model, reference number, serial number,
-year, notes, and your saved measurements, are stored **locally on your
-device** using Apple's on‑device storage (SwiftData). This information is not
+year, notes, your saved measurements, and the days you log as worn, are stored
+**locally on your device** using Apple's on‑device storage (SwiftData). This information is not
 sent anywhere and is not accessible to the developer.
 
 ## Atomic clock
@@ -99,7 +99,9 @@ third‑party SDKs, and does not follow you across other apps or websites.
 
 Because all data is stored only on your device, you are always in control of it:
 
-- Delete an individual watch or measurement from within the app at any time.
+- Delete an individual watch, measurement or logged day from within the app at
+  any time. When you delete a watch, the days you wore it stay in the calendar
+  under its name until you remove them.
 - Deleting the app from your iPhone permanently removes all of its data.
 
 The developer holds no copy of your data and therefore cannot access, restore,

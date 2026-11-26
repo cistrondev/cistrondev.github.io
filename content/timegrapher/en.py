@@ -30,6 +30,13 @@
 # The app is in English, German, Spanish, French, Brazilian Portuguese,
 # Japanese, Simplified Chinese and Traditional Chinese (2.14); the site has no
 # Chinese pages.
+# Wear log (2.15): swipe left on a watch in the collection and tap Wore Today
+# (Not Today undoes it); tap a day in the Calendar tab to set that day's
+# watches. The calendar shows the watch worn each day; Days worn counts the
+# days per watch and the days with no watch for Month, Year or All time,
+# counted from the first day logged. Swiping left no longer deletes: open the
+# watch, tap Edit, then Delete Watch at the bottom; the days it was worn stay
+# in the calendar under its name.
 
 L = {
     "name": "English",
@@ -130,6 +137,16 @@ L = {
             "advance it one step for each day since. Don't change the date between "
             "about 8 PM and 4 AM, when the date mechanism is turning.",
         ]),
+        ("Can I keep track of which watch I wear each day?", [
+            "Yes. In your collection, swipe left on a watch and tap **Wore Today**. To "
+            "log another day, open the **Calendar** tab and tap that day. The calendar "
+            "shows the watch you wore each day. Below it, **Days worn** counts the days "
+            "you wore each watch and the days with no watch, for the month, the year or "
+            "all time. Counting starts on the first day you log.",
+            "Swiping left no longer deletes a watch. To delete one, open it, tap **Edit** "
+            "and tap **Delete Watch** at the bottom. The days you wore it stay in the "
+            "calendar.",
+        ]),
         ("Is Timegrapher free?", [
             "Your first watch is free for good, with every measurement. **Timegrapher Pro** "
             "is a one-time purchase that removes the limit on watches. There is no "
@@ -202,6 +219,9 @@ L = {
              "The **Clock** tab shows the exact time, with countdown tones before each "
              "minute. Its dial also shows the day, date, month and moon phase, and its "
              "**Date and moon phase** section explains how to set them on your watch."),
+            ("Log what you wear",
+             "Swipe left on a watch and tap **Wore Today**. The **Calendar** tab shows the "
+             "watch you wore each day and how many days you wore each one."),
             ("What it's worth",
              "The price check gets current Chrono24 asking prices for your exact reference "
              "and keeps the median."),
@@ -209,7 +229,7 @@ L = {
              "The first watch is free. Timegrapher Pro adds unlimited watches for one "
              "payment, with no subscription."),
         ],
-        "updated": "Written for Timegrapher 2.14, November 2026.",
+        "updated": "Written for Timegrapher 2.15, November 2026.",
         "cta_title": "Time your watch tonight",
         "cta_text": "Rate, amplitude and beat error in 30 seconds, with the iPhone you "
                     "already have. First watch free, no subscription.",

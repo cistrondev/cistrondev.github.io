@@ -178,9 +178,9 @@ Rate, amplitude, and beat error in about thirty seconds. Timegrapher listens to 
 - **Rate, amplitude, beat error.** Seconds gained or lost per day, how far the balance swings, and the symmetry of tick and tock. Beat rate detected from 18,000 to 36,000 bph.
 - **Readings that hold steady.** It tracks the room's noise floor and rejects stray sounds. Amplitude comes from your calibre's own lift angle, set to a tenth of a degree.
 - **Measure in positions.** The app guides you through six positions, or four for a quicker check, and shows the average rate and the spread between positions, the way a watchmaker checks a movement.
-- **Your collection.** Every watch with its reference, movement, lift angle, and up to 13 photos. Every reading is saved and charted, and a reminder tells you when to measure again. Identify from Photo suggests the brand and model.
+- **Your collection.** Every watch with its reference, movement, lift angle, and up to 13 photos. Every reading is saved and charted, and a reminder tells you when to measure again. Share a one-page report as a PDF or an image, or export a CSV file. Identify from Photo suggests the brand and model.
+- **What you wore.** Swipe left on a watch and tap Wore Today, or tap a day in the Calendar tab. The calendar shows the watch you wore each day and counts the days you wore each one and the days with no watch.
 - **Accuracy from two photos.** Photograph the dial today and again tomorrow. Timegrapher compares the photos with your iPhone's clock and shows how the watch ran on your wrist. Quartz watches work too: take the photos a week or two apart to see how many seconds a month they gain or lose. On a digital watch, Timegrapher reads the time on the display for you to check.
-- **Timing report.** Share a one-page report on a watch as a PDF or an image, with the latest reading, the positions, and the trend. Export your measurements as a CSV file.
 - **Know what it's worth.** Current Chrono24 asking prices for your exact reference, with the median worked out on your iPhone.
 - **Magnetism check.** A magnetized hairspring is the most common reason a watch suddenly gains time. Sweep the watch across the back of your iPhone and its magnetometer tells you whether it needs demagnetizing.
 - **Atomic clock, date and moon phase.** The Clock tab shows the exact time from Apple's time server and how far your iPhone is off. Countdown tones before each minute help you set your watch to the second. The dial also shows the day, date, month and moon phase, and the tab explains how to set a calendar or moonphase watch.
@@ -253,6 +253,12 @@ A digital watch works too, if its display shows the seconds. Set its Display to 
 Open the Clock tab. Its dial shows the day, date, month and moon phase along with the exact time. Below the dial, Timegrapher shows how many days have passed since the last full or new moon.
 
 The Date and moon phase section on the same tab gives the steps for today. Set the date first, because on some watches the date also moves the moon. Then set the moon to full or new, whichever came last, and advance it one step for each day since. Don't change the date between about 8 PM and 4 AM, when the date mechanism is turning.
+
+**Can I keep track of which watch I wear each day?**
+
+Yes. In your collection, swipe left on a watch and tap Wore Today. To log another day, open the Calendar tab and tap that day. The calendar shows the watch you wore each day. Below it, Days worn counts the days you wore each watch and the days with no watch, for the month, the year or all time. Counting starts on the first day you log.
+
+Swiping left no longer deletes a watch. To delete one, open it, tap Edit and tap Delete Watch at the bottom. The days you wore it stay in the calendar.
 
 **Is Timegrapher free?**
 

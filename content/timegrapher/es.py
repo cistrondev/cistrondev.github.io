@@ -5,6 +5,8 @@
 # fotos, Ángulo de levantamiento, Identificar por la foto, Guía and Hora (tabs);
 # for quartz watches Tipo > Cuarzo, Pantalla > Agujas | Digital, and Volver a
 # leer (reading screen); Fecha y fase lunar (the setting card on the Hora tab).
+# Wear log (2.15): Lo llevo hoy / Hoy no (swipe actions), Calendario (tab),
+# Días de uso (overview), Editar > Eliminar reloj (deleting a watch).
 # Glossary: Timegrapher/Localization/GLOSSARY.md (cronocomparador, marcha,
 # amplitud, error de ritmo, volante, espiral, esfera).
 import runpy
@@ -46,8 +48,13 @@ L = {
             ("Tu colección",
              "Cada reloj con su referencia, su calibre, su ángulo de levantamiento y hasta "
              "13 fotos. Cada medición se guarda y se muestra en un gráfico, y un "
-             "recordatorio te avisa de cuándo volver a medir. Identificar por la foto "
+             "recordatorio te avisa de cuándo volver a medir. Comparte un informe de una "
+             "página en PDF o en imagen, o exporta un archivo CSV. Identificar por la foto "
              "sugiere la marca y el modelo."),
+            ("Qué reloj llevaste",
+             "Desliza un reloj hacia la izquierda y toca «Lo llevo hoy», o toca un día en "
+             "la pestaña Calendario. El calendario muestra el reloj que llevaste cada día y "
+             "cuenta los días de uso de cada uno y los días sin reloj."),
             ("La precisión con dos fotos",
              "Haz una foto de la esfera hoy y otra mañana. Timegrapher compara las fotos "
              "con el reloj del iPhone y muestra cómo funcionó el reloj en tu muñeca. "
@@ -55,10 +62,6 @@ L = {
              "diferencia y verás cuántos segundos al mes adelanta o atrasa el reloj. "
              "En un reloj digital, Timegrapher lee la hora de la pantalla y tú la "
              "compruebas."),
-            ("Informe de marcha",
-             "Comparte un informe de una página sobre un reloj, en PDF o en imagen, con la "
-             "última lectura, las posiciones y la evolución. Tus mediciones se pueden "
-             "exportar en CSV."),
             ("Cuánto vale",
              "Los precios actuales de Chrono24 para tu referencia exacta, con la mediana "
              "calculada en tu iPhone."),
@@ -89,6 +92,7 @@ L = {
             "Tu iPhone es un cronocomparador: marcha, amplitud y error de ritmo en 30 segundos.",
             "Lecturas que no saltan: mide movimientos silenciosos incluso con ruido alrededor.",
             "Toda tu colección de un vistazo: edad, estado y valor de cada reloj.",
+            "Lo que llevaste, día a día: desliza para registrar el reloj de hoy y mira cuánto usas cada uno.",
             "Hora, fecha y fase lunar: todo para ajustar un reloj con calendario o fase lunar.",
             "Ve la desviación antes de que importe: cada medición guardada, en un gráfico.",
             "Descubre cuánto vale tu reloj: la mediana de Chrono24 para tu referencia exacta.",
@@ -198,6 +202,16 @@ L = {
             "entonces. No cambies la fecha entre las 20:00 y las 4:00 aproximadamente, "
             "porque en esas horas el mecanismo de la fecha está girando.",
         ]),
+        ("¿Puedo registrar qué reloj llevo cada día?", [
+            "Sí. En tu colección, desliza un reloj hacia la izquierda y toca **Lo llevo hoy**. "
+            "Para registrar otro día, abre la pestaña **Calendario** y toca ese día. El "
+            "calendario muestra el reloj que llevaste cada día. Debajo, **Días de uso** "
+            "cuenta los días de uso de cada reloj y los días sin reloj, del mes, del año "
+            "o de todo el tiempo. La cuenta empieza el primer día que registras.",
+            "Deslizar un reloj hacia la izquierda ya no lo elimina. Para eliminar uno, ábrelo, "
+            "toca **Editar** y después **Eliminar reloj**, al final de la pantalla. Los días "
+            "que lo llevaste se quedan en el calendario.",
+        ]),
         ("¿Timegrapher es gratis?", [
             "Tu primer reloj es gratis para siempre, con todas las mediciones. **Timegrapher "
             "Pro** es una compra única que quita el límite de relojes. No hay suscripción, y "
@@ -276,6 +290,10 @@ L = {
              "antes de cada minuto. Su esfera también indica el día de la semana, la "
              "fecha, el mes y la fase lunar, y la sección **Fecha y fase lunar** "
              "explica cómo ajustarlos en tu reloj."),
+            ("Apunta qué reloj llevas",
+             "Desliza un reloj hacia la izquierda y toca **Lo llevo hoy**. La pestaña "
+             "**Calendario** muestra el reloj que llevaste cada día y cuántos días de uso "
+             "tiene cada uno."),
             ("Cuánto vale",
              "La consulta de precios obtiene los precios actuales de Chrono24 para tu "
              "referencia exacta y guarda la mediana."),
@@ -283,7 +301,7 @@ L = {
              "El primer reloj es gratis. Timegrapher Pro añade relojes ilimitados con un "
              "solo pago, sin suscripción."),
         ],
-        "updated": "Escrita para Timegrapher 2.14, noviembre de 2026.",
+        "updated": "Escrita para Timegrapher 2.15, noviembre de 2026.",
         "cta_title": "Mide tu reloj esta noche",
         "cta_text": "Marcha, amplitud y error de ritmo en 30 segundos, con el iPhone que ya "
                     "tienes. Primer reloj gratis, sin suscripción.",
