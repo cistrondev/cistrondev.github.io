@@ -44,15 +44,23 @@ L = {
             ("Wie je ontvolgde",
              "Bijgehouden van import tot import, met de datum waarop elke verandering is "
              "gevonden."),
+            ("Ontvolgers die je nog volgt",
+             "Een tag bij elk account dat jou ontvolgde laat zien of je het nog volgt."),
             ("Blokkeerde je waarschijnlijk",
              "Accounts die tegelijk uit je volgers en je volgend verdwenen. De app markeert "
              "ze als waarschijnlijke blokkade."),
             ("Wie jou niet terugvolgt",
              "De bekende lijst, plus mutuals en volgverzoeken die nooit zijn geaccepteerd."),
+            ("Wie eerst volgde",
+             "Per mutual: wie eerst volgde en hoe lang de ander erover deed om terug te "
+             "volgen. Het tabblad Statistieken toont de verdeling als grafiek."),
             ("Met wie je het meest interacteert",
              "Je likes, reacties en story-reacties, geteld uit je eigen export."),
             ("Je geschiedenis in grafieken",
-             "Groei- en follow-back-grafieken op basis van de volgdatums in je export. Deel je jaar als kaarten voor je story."),
+             "Groei- en follow-back-grafieken op basis van de volgdatums in je export."),
+            ("Deel je jaar",
+             "Jouw jaar in volgers, jouw OG-crew en wie jij het meest hypet, als kaarten "
+             "voor je story."),
             ("Geen login",
              "De app heeft nergens een inlogscherm. Je wachtwoord blijft van jou."),
         ],
@@ -78,14 +86,17 @@ L = {
             "ontgrendelt alles.",
         ),
         "shots": [
-            "Zie elke ontvolger: wie wegging en wanneer, gelezen uit je eigen "
-            "Instagram-data-export.",
-            "Waarschijnlijk geblokkeerd: accounts die tegelijk uit je volgers en je volgend "
-            "verdwenen.",
-            "Ze volgen je niet terug: zoek, sorteer en tik door naar elk profiel.",
-            "Wie jij het meest hypet: je likes, reacties en story-reacties, geteld.",
-            "Jouw stats in grafieken: groei en follow-back uit je eigen geschiedenis.",
-            'Deel je jaar: jouw jaar in volgers, jouw OG-crew en wie jij het meest hypet, als kaarten voor je story.',
+            "Wij zeggen je wat Instagram niet zegt: wie jou niet terugvolgt, wie jou "
+            "waarschijnlijk blokkeerde, wie jou ontvolgde, wie zijn account verwijderde, "
+            "wiens stories je het leukst vindt en wie nooit je volgverzoek accepteerde.",
+            "Volg je jouw unfollowers nog? Een tag bij elk account dat jou ontvolgde laat "
+            "zien of je het nog volgt.",
+            "Zie hoe je volgers groeien: een groeigrafiek uit je volgdatums, "
+            "follow-back-percentages, je oudste volger en je langste follow.",
+            "Wie deed de eerste zet? Per mutual: wie eerst volgde en hoe lang de ander erover "
+            "deed om terug te volgen.",
+            "Deel je jaar: jouw jaar in volgers, jouw OG-crew en wie jij het meest hypet, als "
+            "kaarten voor je story.",
         ],
     },
     "guide_link": "Zo download je je Instagram-gegevens",
@@ -101,7 +112,7 @@ L = {
                 "terugvolgt.",
                 "Een paar weken later download je een nieuwe export en importeer je die ook. "
                 "Unfollowers laat zien wie je sinds de eerste ontvolgde, met de datum waarop "
-                "elke verandering is gevonden.",
+                "elke verandering is gevonden en of je ze nog volgt.",
             ],
             "Elke nieuwe export die je importeert, vult je geschiedenis aan.",
         ]),
@@ -130,14 +141,26 @@ L = {
             "iemand je blokkeert, verdwijnt die persoon tegelijk uit je volgers en uit je "
             "volgend. Unfollowers markeert die accounts als waarschijnlijke blokkade. Dat "
             "werkt alleen bij mensen die jou volgden en die jij ook volgde.",
-            "Een account dat verwijderd, gedeactiveerd of hernoemd is, verdwijnt op dezelfde "
-            "manier. De profielcheck (de vibe check) vraagt aan instagram.com of elke "
-            "gebruikersnaam nog bestaat en zet verdwenen accounts in een aparte lijst.",
+            "Twee andere gevallen zien er hetzelfde uit: als jullie elkaar allebei ontvolgen, "
+            "en als iemand jou ontvolgt en je als volger verwijdert. Een account dat "
+            "verwijderd, gedeactiveerd of hernoemd is, verdwijnt ook op deze manier. De "
+            "profielcheck (de vibe check) vraagt aan instagram.com of elke gebruikersnaam "
+            "nog bestaat en zet verdwenen accounts in een aparte lijst.",
+        ]),
+        ("Hoe kan ik op Instagram zien wie als eerste volgde?", [
+            "Instagram laat niet zien wie eerst volgde. Je data-export bevat de datum van "
+            "elke follow, in beide richtingen, en Unfollowers gebruikt die datums.",
+            "Voor elk van je mutuals vergelijkt de app de datum waarop die persoon jou volgde "
+            "met de datum waarop jij die persoon volgde. De lijst Mutuals, die gratis is, "
+            "laat zien wie eerst volgde en hoe lang de ander erover deed om terug te "
+            "volgen. Na het ontgrendelen toont het tabblad Statistieken de verdeling ook als "
+            "grafiek. Als er ontvolgd en later opnieuw gevolgd is, telt de nieuwste "
+            "datum.",
         ]),
         ("Is Unfollowers gratis?", [
             "Unfollowers downloaden is gratis. De gratis versie toont je volgers, de "
             "accounts die je volgt, wie jou niet terugvolgt, wie jij niet terugvolgt en je "
-            "mutuals. Eén eenmalige aankoop "
+            "mutuals, inclusief wie eerst volgde. Eén eenmalige aankoop "
             "ontgrendelt de rest, ook de lijsten van wie je ontvolgde en wie je "
             "waarschijnlijk blokkeerde. Er is geen abonnement. De app werkt op iPhone met "
             "iOS 17 of nieuwer.",

@@ -25,6 +25,12 @@
 # pages (checked against the code 2026-11-20). The free version shows followers,
 # following, the two follow-back lists and mutuals. The charts come from the
 # follow dates in the latest export, not from every export.
+# Who followed first (2.12): the tags on the MUTUALS rows are free; the WHO FOLLOWED
+# FIRST chart in STATS needs the unlock; if someone unfollowed and followed again,
+# the newer date counts. The "you still follow them" / "you don't follow them" tags
+# are on GHOSTED YOU, the paid list of who unfollowed you. PROBABLY BLOCKED YOU
+# names three causes (a block, both unfollowing each other, an unfollow plus a
+# removal as follower), and a deleted or renamed account looks the same.
 
 L = {
     "name": "English",
@@ -43,7 +49,7 @@ L = {
                 "you back.",
                 "A few weeks later, download a new export and import it too. Unfollowers "
                 "lists who unfollowed you since the first one, with the date each change "
-                "was found.",
+                "was found and whether you still follow them.",
             ],
             "Each new export you import adds to your history.",
         ]),
@@ -72,14 +78,25 @@ L = {
             "blocks you, they disappear from your followers and from the accounts you follow "
             "at the same time. Unfollowers flags these accounts as probably blocked. This "
             "only works for people who followed you and whom you followed.",
-            "An account that was deleted, deactivated or renamed disappears in the same "
-            "way. The profile check (the vibe check) asks instagram.com whether each "
-            "username still exists, and moves accounts that are gone to a separate list.",
+            "Two other cases look the same: when you both unfollow each other, and when "
+            "someone unfollows you and removes you as a follower. An account that was "
+            "deleted, deactivated or renamed also disappears this way. The profile check "
+            "(the vibe check) asks instagram.com whether each username still exists, and "
+            "moves accounts that are gone to a separate list.",
+        ]),
+        ("How can I see who followed first on Instagram?", [
+            "Instagram doesn't show who followed first. Your data export has the date of "
+            "each follow, in both directions, and Unfollowers uses those dates.",
+            "For each of your mutuals, the app compares the date they followed you with the "
+            "date you followed them. The Mutuals list, which is free, shows who followed "
+            "first and how long the other took to follow back. Once the app is unlocked, "
+            "the Stats tab also shows the split as a chart. If someone unfollowed and "
+            "followed again, the newer date counts.",
         ]),
         ("Is Unfollowers free?", [
             "Unfollowers is free to download. The free version shows your followers, the "
             "accounts you follow, who doesn't follow you back, who you don't follow back, "
-            "and your mutuals. A one-time purchase unlocks "
+            "and your mutuals, with who followed first. A one-time purchase unlocks "
             "everything else, including the lists of who unfollowed you and who probably "
             "blocked you. There is no subscription. The app runs on iPhone with iOS 17 or "
             "later.",

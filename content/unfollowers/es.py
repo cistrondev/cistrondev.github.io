@@ -44,17 +44,27 @@ L = {
             ("Quién dejó de seguirte",
              "Se sigue de una importación a otra, con la fecha en que se detectó cada "
              "cambio."),
+            ("Unfollowers que aún sigues",
+             "Una etiqueta en cada cuenta que dejó de seguirte indica si todavía la "
+             "sigues."),
             ("Probablemente te bloqueó",
              "Cuentas que salieron a la vez de tus seguidores y de tus seguidos. La app las "
              "marca como probables bloqueos."),
             ("Quién no te sigue de vuelta",
              "La lista clásica, más tus mutuos y las solicitudes de seguimiento que nunca se "
              "aceptaron."),
+            ("Quién siguió primero",
+             "De cada mutuo, quién siguió primero y cuánto tardó el otro en seguir de "
+             "vuelta. La pestaña Estadísticas muestra el reparto en un gráfico."),
             ("Con quién más interactúas",
              "Tus me gusta, comentarios y reacciones a historias, contados desde tu propio "
              "export."),
             ("Tu historial en gráficos",
-             "Gráficos de crecimiento y de follow-back creados con las fechas de seguimiento de tu export. Comparte tu año en tarjetas para tus historias."),
+             "Gráficos de crecimiento y de follow-back creados con las fechas de "
+             "seguimiento de tu export."),
+            ("Comparte tu año",
+             "Tu año en seguidores, tu crew de siempre y a quién apoyas más, en tarjetas "
+             "para tus historias."),
             ("Sin login",
              "La app no tiene ninguna pantalla de inicio de sesión. Tu contraseña es solo "
              "tuya."),
@@ -81,15 +91,18 @@ L = {
             "opcional lo desbloquea todo.",
         ),
         "shots": [
-            "Mira cada unfollower: quién se fue y cuándo, leído de tu propio export de datos "
-            "de Instagram.",
-            "Probablemente te bloquearon: cuentas que salieron a la vez de tus seguidores y "
-            "de tus seguidos.",
-            "No te siguen de vuelta: busca, ordena y abre cualquier perfil.",
-            "A quién das más bombo: tus likes, comentarios y reacciones a historias, "
-            "contados desde tu export.",
-            "Tus stats en gráficas: crecimiento y follow-back con tu propio historial.",
-            'Comparte tu año: tu año en seguidores, tu crew de siempre y a quién apoyas más, para tus historias.',
+            "Te decimos lo que Instagram no te dice: quién no te sigue de vuelta, quién "
+            "probablemente te bloqueó, quién te dejó de seguir, quién borró su cuenta, de "
+            "quién te gustan más las historias y quién nunca aceptó tu solicitud.",
+            "¿Aún sigues a tus unfollowers? Una etiqueta en cada cuenta que dejó de "
+            "seguirte indica si todavía la sigues.",
+            "Controla tu crecimiento de seguidores: un gráfico de crecimiento con tus "
+            "fechas de seguimiento, porcentajes de follow-back, tu seguidor más antiguo y "
+            "tu follow más largo.",
+            "¿Quién dio el primer paso? De cada mutuo, quién siguió primero y cuánto "
+            "tardó el otro en seguir de vuelta.",
+            "Comparte tu año: tu año en seguidores, tu crew de siempre y a quién apoyas "
+            "más, en tarjetas para tus historias.",
         ],
     },
     "guide_link": "Cómo descargar tus datos de Instagram",
@@ -105,7 +118,7 @@ L = {
                 "vuelta.",
                 "Unas semanas después, descarga un export nuevo e impórtalo también. "
                 "Unfollowers te muestra quién dejó de seguirte desde el primero, con la "
-                "fecha en que se detectó cada cambio.",
+                "fecha en que se detectó cada cambio y si todavía sigues a esa cuenta.",
             ],
             "Cada export nuevo que importas amplía tu historial.",
         ]),
@@ -134,15 +147,26 @@ L = {
             "seguridad. Cuando alguien te bloquea, desaparece a la vez de tus seguidores y "
             "de tus seguidos. Unfollowers marca esas cuentas como probables bloqueos. Esto "
             "solo funciona con personas que te seguían y a las que tú seguías.",
-            "Una cuenta eliminada, desactivada o que cambió de nombre desaparece de la misma "
-            "forma. La comprobación de perfiles (el vibe check) pregunta a instagram.com si "
-            "cada nombre de usuario sigue existiendo y pasa las cuentas desaparecidas a una "
-            "lista aparte.",
+            "Otros dos casos se ven igual: cuando ambos dejan de seguirse y cuando alguien "
+            "deja de seguirte y te elimina como seguidor. Una cuenta eliminada, desactivada "
+            "o que cambió de nombre también desaparece de esta forma. La comprobación de "
+            "perfiles (el vibe check) pregunta a instagram.com si cada nombre de usuario "
+            "sigue existiendo y pasa las cuentas desaparecidas a una lista aparte.",
+        ]),
+        ("¿Cómo puedo ver quién siguió primero en Instagram?", [
+            "Instagram no muestra quién siguió primero. Tu export de datos tiene la fecha "
+            "de cada seguimiento, en las dos direcciones, y Unfollowers usa esas fechas.",
+            "Para cada uno de tus mutuos, la app compara la fecha en que te siguió con la "
+            "fecha en que lo seguiste tú. La lista Mutuos, que es gratis, muestra quién "
+            "siguió primero y cuánto tardó el otro en seguir de vuelta. Con la app "
+            "desbloqueada, la pestaña Estadísticas también muestra el reparto en un "
+            "gráfico. Si alguien dejó de seguir y volvió a seguir, cuenta la fecha más "
+            "reciente.",
         ]),
         ("¿Unfollowers es gratis?", [
             "Descargar Unfollowers es gratis. La versión gratuita muestra tus seguidores, "
             "las cuentas que sigues, quién no te sigue de vuelta, a quién no sigues tú de "
-            "vuelta y tus mutuos. Una única compra "
+            "vuelta y tus mutuos, incluido quién siguió primero. Una única compra "
             "desbloquea todo lo demás, incluidas las listas de quién dejó de seguirte y de "
             "quién probablemente te bloqueó. No hay suscripción. La app funciona en iPhone "
             "con iOS 17 o posterior.",

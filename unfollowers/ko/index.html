@@ -59,15 +59,17 @@
     "https://cistrondev.github.io/assets/img/unfollowers/ko/02.webp",
     "https://cistrondev.github.io/assets/img/unfollowers/ko/03.webp",
     "https://cistrondev.github.io/assets/img/unfollowers/ko/04.webp",
-    "https://cistrondev.github.io/assets/img/unfollowers/ko/05.webp",
-    "https://cistrondev.github.io/assets/img/unfollowers/ko/06.webp"
+    "https://cistrondev.github.io/assets/img/unfollowers/ko/05.webp"
    ],
    "featureList": [
     "나를 언팔한 사람",
+    "나를 언팔한 사람, 아직 팔로우 중?",
     "나를 차단한 듯한 계정",
     "나를 맞팔하지 않는 사람",
+    "누가 먼저 팔로우?",
     "가장 많이 소통하는 계정",
     "그래프로 보는 기록",
+    "나의 1년 공유",
     "로그인 없음"
    ],
    "offers": {
@@ -92,7 +94,7 @@
      "name": "인스타그램에서 누가 나를 언팔했는지 어떻게 확인하나요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>인스타그램은 누가 나를 언팔했는지 보여 주지 않아요. 인스타그램 데이터 내보내기 파일에는 파일을 내려받은 날 나를 팔로우하는 모든 사람이 들어 있어요. Unfollowers는 이런 파일 두 개를 비교해서 떠난 사람을 보여 줘요.<\/p><ol><li>인스타그램에서 팔로워 및 팔로잉을 JSON 형식으로 담아 데이터를 내보내요. <a href=\"https://cistrondev.github.io/unfollowers/ko/instagram-data-download/\">방법 보기<\/a>.<\/li><li>ZIP 파일을 Unfollowers로 가져와요. 나를 맞팔하지 않는 사람을 바로 볼 수 있어요.<\/li><li>몇 주 뒤에 새 내보내기 파일을 내려받아서 그것도 가져와요. Unfollowers가 첫 파일 이후에 나를 언팔한 사람을, 변화가 발견된 날짜와 함께 보여 줘요.<\/li><\/ol><p>새 파일을 가져올 때마다 기록이 쌓여요.<\/p>"
+      "text": "<p>인스타그램은 누가 나를 언팔했는지 보여 주지 않아요. 인스타그램 데이터 내보내기 파일에는 파일을 내려받은 날 나를 팔로우하는 모든 사람이 들어 있어요. Unfollowers는 이런 파일 두 개를 비교해서 떠난 사람을 보여 줘요.<\/p><ol><li>인스타그램에서 팔로워 및 팔로잉을 JSON 형식으로 담아 데이터를 내보내요. <a href=\"https://cistrondev.github.io/unfollowers/ko/instagram-data-download/\">방법 보기<\/a>.<\/li><li>ZIP 파일을 Unfollowers로 가져와요. 나를 맞팔하지 않는 사람을 바로 볼 수 있어요.<\/li><li>몇 주 뒤에 새 내보내기 파일을 내려받아서 그것도 가져와요. Unfollowers가 첫 파일 이후에 나를 언팔한 사람을, 변화가 발견된 날짜와 내가 아직 팔로우 중인지도 함께 보여 줘요.<\/li><\/ol><p>새 파일을 가져올 때마다 기록이 쌓여요.<\/p>"
      }
     },
     {
@@ -116,7 +118,15 @@
      "name": "인스타그램에서 누가 나를 차단했는지 알 수 있나요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>인스타그램은 차단을 알려 주지 않기 때문에, 어떤 앱도 확실히 알 수는 없어요. 누군가 나를 차단하면 그 사람은 내 팔로워와 팔로잉에서 동시에 사라져요. Unfollowers는 이런 계정을 차단 가능성이 있는 계정으로 표시해요. 나를 팔로우하고 나도 팔로우하던 사람에게만 해당돼요.<\/p><p>삭제되거나 비활성화된 계정, 이름을 바꾼 계정도 똑같이 사라져요. 프로필 확인(생존 확인)은 각 사용자 이름이 아직 있는지 instagram.com에 물어보고, 사라진 계정을 별도 목록으로 옮겨요.<\/p>"
+      "text": "<p>인스타그램은 차단을 알려 주지 않기 때문에, 어떤 앱도 확실히 알 수는 없어요. 누군가 나를 차단하면 그 사람은 내 팔로워와 팔로잉에서 동시에 사라져요. Unfollowers는 이런 계정을 차단 가능성이 있는 계정으로 표시해요. 나를 팔로우하고 나도 팔로우하던 사람에게만 해당돼요.<\/p><p>다른 두 가지 경우도 똑같이 보여요. 서로 언팔했을 때, 그리고 상대가 나를 언팔하고 팔로워에서 삭제했을 때예요. 삭제되거나 비활성화된 계정, 이름을 바꾼 계정도 이렇게 사라져요. 프로필 확인(생존 확인)은 각 사용자 이름이 아직 있는지 instagram.com에 물어보고, 사라진 계정을 별도 목록으로 옮겨요.<\/p>"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "인스타그램에서 누가 먼저 팔로우했는지 어떻게 확인하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "<p>인스타그램은 누가 먼저 팔로우했는지 보여 주지 않아요. 데이터 내보내기 파일에는 서로 팔로우한 날짜가 각각 들어 있고, Unfollowers는 그 날짜를 사용해요.<\/p><p>맞팔 한 명 한 명에 대해, 앱이 상대가 나를 팔로우한 날짜와 내가 상대를 팔로우한 날짜를 비교해요. 무료인 맞팔 목록에서 누가 먼저 팔로우했는지, 그리고 나중에 팔로우한 쪽이 맞팔하기까지 얼마나 걸렸는지 볼 수 있어요. 앱을 잠금 해제하면 통계 탭에서 그 비율을 그래프로도 볼 수 있어요. 언팔했다가 다시 팔로우했다면 더 최근 날짜를 써요.<\/p>"
      }
     },
     {
@@ -124,7 +134,7 @@
      "name": "Unfollowers는 무료인가요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Unfollowers는 무료로 내려받을 수 있어요. 무료 버전에서는 내 팔로워, 내가 팔로우하는 계정, 나를 맞팔하지 않는 사람, 내가 맞팔하지 않는 사람, 맞팔을 볼 수 있어요. 한 번 구매하면 나를 언팔한 사람과 나를 차단한 듯한 계정 목록을 포함해 나머지 기능이 모두 열려요. 구독은 없어요. iOS 17 이상의 iPhone에서 작동해요.<\/p>"
+      "text": "<p>Unfollowers는 무료로 내려받을 수 있어요. 무료 버전에서는 내 팔로워, 내가 팔로우하는 계정, 나를 맞팔하지 않는 사람, 내가 맞팔하지 않는 사람, 맞팔과 누가 먼저 팔로우했는지를 볼 수 있어요. 한 번 구매하면 나를 언팔한 사람과 나를 차단한 듯한 계정 목록을 포함해 나머지 기능이 모두 열려요. 구독은 없어요. iOS 17 이상의 iPhone에서 작동해요.<\/p>"
      }
     },
     {
@@ -176,12 +186,11 @@
 
     <section class="gallery" data-gallery aria-label="스크린샷">
       <ul class="gallery-track" tabindex="0">
-          <li><img src="../../assets/img/unfollowers/ko/01.webp?v=9db0c05a" width="642" height="1389" alt="나를 언팔한 사람 전부 보기: 누가 언제 떠났는지, 내 인스타그램 데이터로 확인." loading="eager" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/ko/02.webp?v=a73a6472" width="642" height="1389" alt="나를 차단한 듯: 내 팔로워와 팔로잉 목록에서 동시에 사라진 계정." loading="eager" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/ko/03.webp?v=3135fff7" width="642" height="1389" alt="맞팔 안 해 주는 사람: 검색, 정렬, 프로필 열기까지." loading="eager" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/ko/04.webp?v=c018c39f" width="642" height="1389" alt="내가 가장 응원하는 사람: 내 좋아요, 댓글, 스토리 반응을 세어 줘요." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/ko/05.webp?v=a269bbbf" width="642" height="1389" alt="내 통계를 그래프로: 내 기록으로 만든 성장 그래프와 맞팔 그래프." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/ko/06.webp?v=d9178abb" width="642" height="1389" alt="나의 1년 공유: 팔로워로 보는 나의 1년, 원조 팔로워, 가장 응원하는 사람을 스토리용 카드로." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/ko/01.webp?v=83891cee" width="642" height="1389" alt="인스타그램이 말 안 하는 걸 알려줄게: 나랑 맞팔 안 하는 사람, 나를 차단한 것 같은 사람, 나를 언팔한 사람, 계정을 삭제한 사람, 내가 스토리에 가장 많이 반응한 사람, 내 팔로우 요청을 끝내 수락 안 한 사람." loading="eager" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/ko/02.webp?v=d5af3ca1" width="642" height="1389" alt="나를 언팔한 사람 아직 팔로우 중? 나를 언팔한 계정마다 내가 아직 팔로우 중인지 알려 주는 태그가 붙어요." loading="eager" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/ko/03.webp?v=9b00f917" width="642" height="1389" alt="내 팔로워 성장을 추적해: 팔로우 날짜로 만든 성장 그래프, 맞팔 비율, 가장 오래된 내 팔로워, 가장 오래된 팔로우." loading="eager" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/ko/04.webp?v=38e1f65a" width="642" height="1389" alt="누가 먼저 팔로우? 맞팔마다 누가 먼저 팔로우했는지, 그리고 나중에 팔로우한 쪽이 맞팔하기까지 얼마나 걸렸는지." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/ko/05.webp?v=aae23af6" width="642" height="1389" alt="나의 1년을 공유해: 팔로워로 보는 나의 1년, 원조 팔로워, 가장 응원하는 사람을 스토리용 카드로." loading="lazy" decoding="async"></li>
       </ul>
       <div class="gallery-controls">
         <div class="gallery-paddles">
@@ -199,10 +208,13 @@
     <section class="features">
       <ul>
         <li><h3>나를 언팔한 사람</h3><p>가져오기를 할 때마다 비교해서, 각 변화가 발견된 날짜와 함께 보여 줘요.</p></li>
+        <li><h3>나를 언팔한 사람, 아직 팔로우 중?</h3><p>나를 언팔한 계정마다 내가 아직 팔로우 중인지 알려 주는 태그가 붙어요.</p></li>
         <li><h3>나를 차단한 듯한 계정</h3><p>내 팔로워와 팔로잉에서 동시에 사라진 계정이에요. 차단 가능성이 있는 계정으로 표시해요.</p></li>
         <li><h3>나를 맞팔하지 않는 사람</h3><p>익숙한 목록에 더해 맞팔 목록과, 끝내 수락되지 않은 팔로우 요청도 볼 수 있어요.</p></li>
+        <li><h3>누가 먼저 팔로우?</h3><p>맞팔마다 누가 먼저 팔로우했는지, 그리고 나중에 팔로우한 쪽이 맞팔하기까지 얼마나 걸렸는지 보여 줘요. 통계에서는 그 비율을 그래프로 볼 수 있어요.</p></li>
         <li><h3>가장 많이 소통하는 계정</h3><p>내 좋아요, 댓글, 스토리 반응을 내보내기 파일에서 세어요.</p></li>
-        <li><h3>그래프로 보는 기록</h3><p>내보내기 파일에 들어 있는 팔로우 날짜로 성장 그래프와 맞팔 그래프를 만들어요. 1년 결산을 카드로 만들어 스토리에 공유할 수 있어요.</p></li>
+        <li><h3>그래프로 보는 기록</h3><p>내보내기 파일에 들어 있는 팔로우 날짜로 성장 그래프와 맞팔 그래프를 만들어요.</p></li>
+        <li><h3>나의 1년 공유</h3><p>팔로워로 보는 나의 1년, 원조 팔로워, 가장 응원하는 사람을 스토리용 카드로 만들어 줘요.</p></li>
         <li><h3>로그인 없음</h3><p>앱에는 로그인 화면이 없어요. 비밀번호는 내가 가지고 있어요.</p></li>
       </ul>
     </section>
@@ -219,7 +231,7 @@
           <h3>인스타그램에서 누가 나를 언팔했는지 어떻게 확인하나요?</h3>
           <div class="faq-answer">
             <p>인스타그램은 누가 나를 언팔했는지 보여 주지 않아요. 인스타그램 데이터 내보내기 파일에는 파일을 내려받은 날 나를 팔로우하는 모든 사람이 들어 있어요. Unfollowers는 이런 파일 두 개를 비교해서 떠난 사람을 보여 줘요.</p>
-            <ol><li>인스타그램에서 팔로워 및 팔로잉을 JSON 형식으로 담아 데이터를 내보내요. <a href="../../unfollowers/ko/instagram-data-download/">방법 보기</a>.</li><li>ZIP 파일을 Unfollowers로 가져와요. 나를 맞팔하지 않는 사람을 바로 볼 수 있어요.</li><li>몇 주 뒤에 새 내보내기 파일을 내려받아서 그것도 가져와요. Unfollowers가 첫 파일 이후에 나를 언팔한 사람을, 변화가 발견된 날짜와 함께 보여 줘요.</li></ol>
+            <ol><li>인스타그램에서 팔로워 및 팔로잉을 JSON 형식으로 담아 데이터를 내보내요. <a href="../../unfollowers/ko/instagram-data-download/">방법 보기</a>.</li><li>ZIP 파일을 Unfollowers로 가져와요. 나를 맞팔하지 않는 사람을 바로 볼 수 있어요.</li><li>몇 주 뒤에 새 내보내기 파일을 내려받아서 그것도 가져와요. Unfollowers가 첫 파일 이후에 나를 언팔한 사람을, 변화가 발견된 날짜와 내가 아직 팔로우 중인지도 함께 보여 줘요.</li></ol>
             <p>새 파일을 가져올 때마다 기록이 쌓여요.</p>
           </div>
         </div>
@@ -242,13 +254,20 @@
           <h3>인스타그램에서 누가 나를 차단했는지 알 수 있나요?</h3>
           <div class="faq-answer">
             <p>인스타그램은 차단을 알려 주지 않기 때문에, 어떤 앱도 확실히 알 수는 없어요. 누군가 나를 차단하면 그 사람은 내 팔로워와 팔로잉에서 동시에 사라져요. Unfollowers는 이런 계정을 차단 가능성이 있는 계정으로 표시해요. 나를 팔로우하고 나도 팔로우하던 사람에게만 해당돼요.</p>
-            <p>삭제되거나 비활성화된 계정, 이름을 바꾼 계정도 똑같이 사라져요. 프로필 확인(생존 확인)은 각 사용자 이름이 아직 있는지 instagram.com에 물어보고, 사라진 계정을 별도 목록으로 옮겨요.</p>
+            <p>다른 두 가지 경우도 똑같이 보여요. 서로 언팔했을 때, 그리고 상대가 나를 언팔하고 팔로워에서 삭제했을 때예요. 삭제되거나 비활성화된 계정, 이름을 바꾼 계정도 이렇게 사라져요. 프로필 확인(생존 확인)은 각 사용자 이름이 아직 있는지 instagram.com에 물어보고, 사라진 계정을 별도 목록으로 옮겨요.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>인스타그램에서 누가 먼저 팔로우했는지 어떻게 확인하나요?</h3>
+          <div class="faq-answer">
+            <p>인스타그램은 누가 먼저 팔로우했는지 보여 주지 않아요. 데이터 내보내기 파일에는 서로 팔로우한 날짜가 각각 들어 있고, Unfollowers는 그 날짜를 사용해요.</p>
+            <p>맞팔 한 명 한 명에 대해, 앱이 상대가 나를 팔로우한 날짜와 내가 상대를 팔로우한 날짜를 비교해요. 무료인 맞팔 목록에서 누가 먼저 팔로우했는지, 그리고 나중에 팔로우한 쪽이 맞팔하기까지 얼마나 걸렸는지 볼 수 있어요. 앱을 잠금 해제하면 통계 탭에서 그 비율을 그래프로도 볼 수 있어요. 언팔했다가 다시 팔로우했다면 더 최근 날짜를 써요.</p>
           </div>
         </div>
         <div class="faq-item">
           <h3>Unfollowers는 무료인가요?</h3>
           <div class="faq-answer">
-            <p>Unfollowers는 무료로 내려받을 수 있어요. 무료 버전에서는 내 팔로워, 내가 팔로우하는 계정, 나를 맞팔하지 않는 사람, 내가 맞팔하지 않는 사람, 맞팔을 볼 수 있어요. 한 번 구매하면 나를 언팔한 사람과 나를 차단한 듯한 계정 목록을 포함해 나머지 기능이 모두 열려요. 구독은 없어요. iOS 17 이상의 iPhone에서 작동해요.</p>
+            <p>Unfollowers는 무료로 내려받을 수 있어요. 무료 버전에서는 내 팔로워, 내가 팔로우하는 계정, 나를 맞팔하지 않는 사람, 내가 맞팔하지 않는 사람, 맞팔과 누가 먼저 팔로우했는지를 볼 수 있어요. 한 번 구매하면 나를 언팔한 사람과 나를 차단한 듯한 계정 목록을 포함해 나머지 기능이 모두 열려요. 구독은 없어요. iOS 17 이상의 iPhone에서 작동해요.</p>
           </div>
         </div>
         <div class="faq-item">

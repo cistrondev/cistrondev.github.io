@@ -46,18 +46,27 @@ L = {
             ("Qui a arrêté de te suivre",
              "Suivi d'un import à l'autre, avec la date à laquelle chaque changement a été "
              "repéré."),
+            ("Unfollowers que tu suis encore",
+             "Un tag sur chaque compte qui a arrêté de te suivre indique si tu le suis "
+             "encore."),
             ("T'a probablement bloqué",
              "Les comptes qui ont quitté en même temps tes abonnés et tes abonnements. L'app "
              "les signale comme des blocages probables."),
             ("Qui ne te suit pas en retour",
              "La liste classique, plus tes mutuals et les demandes d'abonnement jamais "
              "acceptées."),
+            ("Qui a suivi en premier",
+             "Pour chaque mutual, qui a suivi en premier et combien de temps l'autre a mis "
+             "à suivre en retour. L'onglet Statistiques montre la répartition en graphique."),
             ("Avec qui tu interagis le plus",
              "Tes j'aime, commentaires et réactions aux stories, comptés à partir de ton "
              "propre export."),
             ("Ton historique en graphiques",
              "Des graphiques de croissance et de follow-back créés à partir des dates "
-             "d'abonnement de ton export. Partage ton année en cartes pour ta story."),
+             "d'abonnement de ton export."),
+            ("Partage ton année",
+             "Ton année en abonnés, ta team des débuts et ceux que tu hypes le plus, en "
+             "cartes pour ta story."),
             ("Sans login",
              "L'app n'a aucun écran de connexion. Ton mot de passe reste à toi."),
         ],
@@ -84,16 +93,18 @@ L = {
             "tout.",
         ),
         "shots": [
-            "Chaque unfollower : qui est parti et quand, lu depuis ton propre export de "
-            "données Instagram.",
-            "T'ont probablement bloqué : les comptes qui ont quitté en même temps tes "
-            "abonnés et tes abonnements.",
-            "Ils ne te suivent pas en retour : cherche, trie et ouvre n'importe quel "
-            "profil.",
-            "Qui tu hypes le plus : tes j'aime, commentaires et réactions aux stories, "
-            "comptés.",
-            "Tes stats en courbes : croissance et follow-back depuis ton historique.",
-            'Partage ton année : ton année en abonnés, ta team des débuts et ceux que tu hypes le plus, pour ta story.',
+            "On te dit ce qu'Instagram ne dit pas : qui ne te suit pas en retour, qui t'a "
+            "probablement bloqué, qui a arrêté de te suivre, qui a supprimé son compte, ceux dont "
+            "les stories te plaisent le plus et qui n'a jamais accepté ta demande de suivi.",
+            "Tu suis encore tes unfollowers ? Un tag sur chaque compte qui a arrêté de te "
+            "suivre indique si tu le suis encore.",
+            "Suis la croissance de tes abonnés : un graphique de croissance d'après tes "
+            "dates d'abonnement, des pourcentages de follow-back, ton plus ancien abonné et "
+            "ton plus long follow.",
+            "Qui a suivi en premier ? Pour chaque mutual, qui a suivi en premier et combien "
+            "de temps l'autre a mis à suivre en retour.",
+            "Partage ton année : ton année en abonnés, ta team des débuts et ceux que tu "
+            "hypes le plus, pour ta story.",
         ],
     },
     "guide_link": "Comment télécharger tes données Instagram",
@@ -109,7 +120,8 @@ L = {
                 "suit pas en retour.",
                 "Quelques semaines plus tard, télécharge un nouvel export et importe-le "
                 "aussi. Unfollowers te montre qui a arrêté de te suivre depuis le premier, "
-                "avec la date à laquelle chaque changement a été repéré.",
+                "avec la date à laquelle chaque changement a été repéré et si tu suis "
+                "encore ces comptes.",
             ],
             "Chaque nouvel export que tu importes complète ton historique.",
         ]),
@@ -139,14 +151,26 @@ L = {
             "et de tes abonnements. Unfollowers signale ces comptes comme des blocages "
             "probables. Cela ne marche qu'avec les personnes qui te suivaient et que tu "
             "suivais aussi.",
-            "Un compte supprimé, désactivé ou renommé disparaît de la même façon. La "
+            "Deux autres cas paraissent identiques : quand vous vous désabonnez l'un de "
+            "l'autre, et quand quelqu'un se désabonne de toi et te retire de ses abonnés. "
+            "Un compte supprimé, désactivé ou renommé disparaît aussi de cette façon. La "
             "vérification des profils (le vibe check) demande à instagram.com si chaque nom "
             "d'utilisateur existe encore, et range les comptes disparus dans une liste à part.",
+        ]),
+        ("Comment savoir qui a suivi en premier sur Instagram ?", [
+            "Instagram n'indique pas qui a suivi en premier. Ton export de données contient "
+            "la date de chaque follow, dans les deux sens, et Unfollowers utilise ces dates.",
+            "Pour chacun de tes mutuals, l'app compare la date à laquelle la personne t'a "
+            "suivi avec celle à laquelle tu l'as suivie. La liste des mutuals, qui est "
+            "gratuite, montre qui a suivi en premier et combien de temps l'autre a mis à "
+            "suivre en retour. Une fois l'app débloquée, l'onglet Statistiques montre aussi "
+            "la répartition en graphique. Si quelqu'un s'est désabonné puis réabonné, c'est "
+            "la date la plus récente qui compte.",
         ]),
         ("Unfollowers est-il gratuit ?", [
             "Le téléchargement d'Unfollowers est gratuit. La version gratuite montre tes "
             "abonnés, les comptes que tu suis, qui ne te suit pas en retour, qui tu ne suis "
-            "pas en retour et tes mutuals. Un achat "
+            "pas en retour et tes mutuals, en indiquant qui a suivi en premier. Un achat "
             "unique débloque tout le reste, dont les listes de qui a arrêté de te suivre et "
             "de qui t'a probablement bloqué. Il n'y a pas d'abonnement. L'app fonctionne sur "
             "iPhone avec iOS 17 ou version ultérieure.",

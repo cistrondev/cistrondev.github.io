@@ -47,16 +47,24 @@ L = {
             ("Wer dir entfolgt ist",
              "Von Import zu Import verfolgt, mit dem Datum, an dem jede Änderung gefunden "
              "wurde."),
+            ("Entfolger, denen du noch folgst",
+             "Eine Markierung an jedem Konto, das dir entfolgt ist, zeigt, ob du ihm noch folgst."),
             ("Hat dich wohl blockiert",
              "Konten, die gleichzeitig aus deinen Followern und deinen Gefolgt-Konten "
              "verschwunden sind. Die App markiert sie als wahrscheinliche Blockierung."),
             ("Wer dir nicht zurückfolgt",
              "Die klassische Liste, dazu Mutuals und Follow-Anfragen, die nie angenommen "
              "wurden."),
+            ("Wer zuerst gefolgt ist",
+             "Für jeden Mutual: wer zuerst gefolgt ist und wie lange der andere gebraucht "
+             "hat, um zurückzufolgen. Die Statistik zeigt die Verteilung als Diagramm."),
             ("Mit wem du am meisten interagierst",
              "Deine Likes, Kommentare und Story-Reaktionen, gezählt aus deinem eigenen Export."),
             ("Deine Historie als Diagramm",
-             "Wachstums- und Follow-back-Diagramme aus dem Follow-Datum jedes Kontos in deinem Export. Teil dein Jahr als Karten für deine Story."),
+             "Wachstums- und Follow-back-Diagramme aus dem Follow-Datum jedes Kontos in deinem Export."),
+            ("Teil dein Jahr",
+             "Dein Jahr in Followern, deine OG-Crew und wen du am meisten pushst, als Karten "
+             "für deine Story."),
             ("Kein Login",
              "Die App hat keinen Anmeldebildschirm. Dein Passwort bleibt bei dir."),
         ],
@@ -82,14 +90,17 @@ L = {
             "kein Abo: ein einziger optionaler Kauf schaltet alles frei.",
         ),
         "shots": [
-            "Jeder Entfolger auf einen Blick: wer gegangen ist und wann, aus deinem eigenen "
-            "Instagram-Datenexport.",
-            "Hat dich wohl blockiert: Konten, die gleichzeitig aus deinen Followern und "
-            "Gefolgt-Konten verschwunden sind.",
-            "Sie folgen dir nicht zurück: durchsuchen, sortieren und jedes Profil öffnen.",
-            "Wen du am meisten hypst: deine Likes, Kommentare und Story-Reaktionen, gezählt.",
-            "Deine Stats als Charts: Wachstum und Follow-back aus deiner eigenen Historie.",
-            'Teil dein Jahr: dein Jahr in Followern, deine OG-Crew und wen du am meisten pushst, für deine Story.',
+            "Wir sagen dir, was Instagram nicht sagt: wer dir nicht zurückfolgt, wer dich "
+            "wohl blockiert hat, wer dir entfolgt ist, wer sein Konto gelöscht hat, wessen "
+            "Stories dir am meisten gefallen und wer nie deine Folgeanfrage angenommen hat.",
+            "Folgst du deinen Entfolgern noch? Eine Markierung an jedem Konto, das dir entfolgt ist, "
+            "zeigt, ob du ihm noch folgst.",
+            "Tracke dein Follower-Wachstum: ein Wachstumsdiagramm aus deinen Follow-Daten, "
+            "Follow-back-Quoten, dein ältester Follower und dein längster Follow.",
+            "Wer machte den ersten Schritt? Für jeden Mutual: wer zuerst gefolgt ist und wie "
+            "lange der andere gebraucht hat, um zurückzufolgen.",
+            "Teil dein Jahr: dein Jahr in Followern, deine OG-Crew und wen du am meisten "
+            "pushst, für deine Story.",
         ],
     },
     "guide_link": "So lädst du deine Instagram-Daten herunter",
@@ -105,7 +116,8 @@ L = {
                 "zurückfolgt.",
                 "Ein paar Wochen später lädst du einen neuen Export herunter und importierst "
                 "ihn auch. Unfollowers zeigt dir, wer dir seit dem ersten entfolgt ist, mit "
-                "dem Datum, an dem jede Änderung gefunden wurde.",
+                "dem Datum, an dem jede Änderung gefunden wurde, und ob du ihnen noch "
+                "folgst.",
             ],
             "Jeder neue Export, den du importierst, erweitert deine Historie.",
         ]),
@@ -135,15 +147,27 @@ L = {
             "Followern und aus deinen Gefolgt-Konten. Unfollowers markiert diese Konten als "
             "wahrscheinliche Blockierung. Das klappt nur bei Leuten, die dir gefolgt sind und "
             "denen du auch gefolgt bist.",
-            "Ein gelöschtes, deaktiviertes oder umbenanntes Konto verschwindet genauso. Die "
-            "Profilprüfung (der Vibe-Check) fragt bei instagram.com nach, ob jeder "
+            "Zwei weitere Fälle sehen genauso aus: wenn ihr euch gegenseitig entfolgt und "
+            "wenn dir jemand entfolgt und dich als Follower entfernt. Ein gelöschtes, "
+            "deaktiviertes oder umbenanntes Konto verschwindet ebenfalls auf diese Weise. "
+            "Die Profilprüfung (der Vibe-Check) fragt bei instagram.com nach, ob jeder "
             "Benutzername noch existiert, und verschiebt verschwundene Konten in eine eigene "
             "Liste.",
+        ]),
+        ("Wie kann ich auf Instagram sehen, wer zuerst gefolgt ist?", [
+            "Instagram zeigt nicht, wer zuerst gefolgt ist. Dein Datenexport enthält das "
+            "Datum jedes Follows, in beiden Richtungen, und Unfollowers nutzt diese Daten.",
+            "Für jeden deiner Mutuals vergleicht die App das Datum, an dem die Person dir "
+            "gefolgt ist, mit dem Datum, an dem du ihr gefolgt bist. Die Mutuals-Liste, die "
+            "kostenlos ist, zeigt, wer zuerst gefolgt ist und wie lange der andere gebraucht "
+            "hat, um zurückzufolgen. Sobald die App freigeschaltet ist, zeigt der "
+            "Statistik-Tab die Verteilung auch als Diagramm. Wenn jemand entfolgt und "
+            "erneut gefolgt ist, zählt das neuere Datum.",
         ]),
         ("Ist Unfollowers kostenlos?", [
             "Der Download von Unfollowers ist kostenlos. Die kostenlose Version zeigt deine "
             "Follower, deine Gefolgt-Konten, wer dir nicht zurückfolgt, wem du nicht "
-            "zurückfolgst und deine Mutuals. Ein "
+            "zurückfolgst und deine Mutuals, mit der Angabe, wer zuerst gefolgt ist. Ein "
             "einmaliger Kauf schaltet alles andere frei, auch die Listen, wer dir entfolgt ist "
             "und wer dich wohl blockiert hat. Es gibt kein Abo. Die App läuft auf dem iPhone "
             "mit iOS 17 oder neuer.",

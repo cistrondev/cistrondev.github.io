@@ -47,17 +47,20 @@ L = {
         "features": [
             ("Seni takipten çıkanlar",
              "Bir içe aktarmadan diğerine, her değişikliğin bulunduğu tarihle."),
+            ("Hâlâ takip ettiğin takipten çıkanlar",
+             "Seni takipten çıkan her hesapta, onu hâlâ takip edip etmediğini gösteren bir etiket var."),
             ("Muhtemelen seni engelleyenler",
-             "Takipçilerinden ve takip ettiklerinden aynı anda çıkan hesaplar. Uygulama "
-             "bunları olası engel olarak işaretler."),
+             "Takipçilerinden ve takip ettiklerinden aynı anda çıkan hesaplar. Uygulama bunları olası engel olarak işaretler."),
             ("Seni geri takip etmeyenler",
-             "Bilinen liste; ayrıca karşılıklı takipler ve hiç kabul edilmeyen takip "
-             "istekleri."),
+             "Bilinen liste; ayrıca karşılıklı takipler ve hiç kabul edilmeyen takip istekleri."),
+            ("Kim önce takip etti",
+             "Her karşılıklı takip için kimin önce takip ettiği ve diğerinin geri takip etmesinin ne kadar sürdüğü. İSTATİSTİK sekmesi dağılımı grafikle gösterir."),
             ("En çok etkileşim kurduğun hesaplar",
              "Beğenilerin, yorumların ve hikaye tepkilerin, kendi dışa aktarımından sayılır."),
             ("Geçmişin grafiklerde",
-             "Dışa aktarımındaki takip tarihlerinden büyüme ve geri takip grafikleri. Yılını "
-             "hikayende kartlarla paylaş."),
+             "Dışa aktarımındaki takip tarihlerinden büyüme ve geri takip grafikleri."),
+            ("Yılını paylaş",
+             "Takipçilerle yılın, ilk ekibin ve en çok gaz verdiklerin, hikayen için kartlar halinde."),
             ("Giriş yok",
              "Uygulamanın giriş ekranı yok. Şifren sende kalır."),
         ],
@@ -84,16 +87,11 @@ L = {
             "satın alma her şeyin kilidini açar.",
         ),
         "shots": [
-            "Takipten çıkan herkes: kim, ne zaman gitti; kendi Instagram dışa aktarımından "
-            "okunur.",
-            "Muhtemelen seni engelleyenler: takipçilerinden ve takip ettiklerinden aynı anda "
-            "çıkan hesaplar.",
-            "Seni geri takip etmeyenler: ara, sırala ve istediğin profili aç.",
-            "En çok gaz verdiklerin: beğenilerin, yorumların ve hikaye tepkilerin, sayılmış "
-            "halde.",
-            "İstatistiklerin grafiklerle: kendi geçmişinden büyüme ve geri takip grafikleri.",
-            "Yılını paylaş: takipçilerle yılın, ilk ekibin ve en çok gaz verdiklerin, "
-            "hikayen için kartlar halinde.",
+            "Instagram'ın söylemediğini biz söyleriz: seni geri takip etmeyenler, muhtemelen seni engelleyenler, seni takipten çıkanlar, hesabını silenler, hikayelerine en çok tepki verdiklerin ve takip isteğini hiç kabul etmeyenler.",
+            "Takipten çıkanları hâlâ takip ediyor musun? Seni takipten çıkan her hesapta, onu hâlâ takip edip etmediğini gösteren bir etiket var.",
+            "Takipçi büyümeni izle: takip tarihlerinden büyüme grafiği, geri takip yüzdeleri, en eski takipçin ve en eski takibin.",
+            "İlk adımı kim attı? Her karşılıklı takip için kimin önce takip ettiği ve diğerinin geri takip etmesinin ne kadar sürdüğü.",
+            "Yılını paylaş: takipçilerle yılın, ilk ekibin ve en çok gaz verdiklerin, hikayen için kartlar halinde.",
         ],
     },
     "guide_link": "Instagram verilerini nasıl indirirsin",
@@ -108,8 +106,8 @@ L = {
                 "ZIP dosyasını Unfollowers'a aktar. Seni geri takip etmeyenleri hemen "
                 "görürsün.",
                 "Birkaç hafta sonra yeni bir dışa aktarım indir ve onu da aktar. Unfollowers, "
-                "ilkinden bu yana seni takipten çıkanları, her değişikliğin bulunduğu tarihle "
-                "listeler.",
+                "ilkinden bu yana seni takipten çıkanları, her değişikliğin bulunduğu tarihi "
+                "ve onları hâlâ takip edip etmediğini göstererek listeler.",
             ],
             "Aktardığın her yeni dosya geçmişini büyütür.",
         ]),
@@ -138,14 +136,16 @@ L = {
             "anda kaybolur. Unfollowers bu hesapları muhtemelen seni engelleyenler olarak "
             "işaretler. Bu yalnızca seni takip eden ve senin de takip ettiğin kişiler için "
             "çalışır.",
-            "Silinen, devre dışı bırakılan ya da adı değişen bir hesap da aynı şekilde "
-            "kaybolur. Profil kontrolü (vibe check), her kullanıcı adının hâlâ var olup "
-            "olmadığını instagram.com'a sorar ve kaybolan hesapları ayrı bir listeye taşır.",
+            "Başka iki durum da aynı görünür: ikiniz birbirinizi takipten çıktığınızda ve biri seni takipten çıkıp kendi takipçilerinden de kaldırdığında. Silinen, devre dışı bırakılan ya da adı değişen bir hesap da bu şekilde kaybolur. Profil kontrolü (vibe check), her kullanıcı adının hâlâ var olup olmadığını instagram.com'a sorar ve kaybolan hesapları ayrı bir listeye taşır.",
+        ]),
+        ("Instagram'da kimin önce takip ettiğini nasıl görebilirim?", [
+            "Instagram, kimin önce takip ettiğini göstermez. Veri dışa aktarımında her takibin tarihi, iki yönde de bulunur ve Unfollowers bu tarihleri kullanır.",
+            "Her karşılıklı takip için uygulama, onun seni takip ettiği tarihle senin onu takip ettiğin tarihi karşılaştırır. Ücretsiz olan KARŞILIKLI listesi, kimin önce takip ettiğini ve diğerinin geri takip etmesinin ne kadar sürdüğünü gösterir. Kilit açıldıktan sonra İSTATİSTİK sekmesi dağılımı grafikle de gösterir. Biri takibi bırakıp yeniden takip ettiyse daha yeni olan tarih sayılır.",
         ]),
         ("Unfollowers ücretsiz mi?", [
             "Unfollowers'ı indirmek ücretsizdir. Ücretsiz sürüm, takipçilerini, takip "
             "ettiğin hesapları, seni geri takip etmeyenleri, senin geri takip etmediklerini "
-            "ve karşılıklı takipleri gösterir. "
+            "ve karşılıklı takipleri, kimin önce takip ettiğiyle birlikte gösterir. "
             "Tek seferlik bir satın alma, seni takipten çıkanlar ve muhtemelen seni "
             "engelleyenler listeleri dahil geri kalan her şeyin kilidini açar. Abonelik "
             "yoktur. Uygulama, iOS 17 veya üzeri yüklü iPhone'da çalışır.",

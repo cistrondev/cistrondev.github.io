@@ -348,17 +348,27 @@ APPS = [
         "features": [
             ("Who unfollowed you",
              "Tracked across imports, with the date each change was caught."),
+            ("Unfollowers you still follow",
+             "A tag on each account that unfollowed you says whether you still "
+             "follow them."),
             ("Probably blocked",
              "Accounts that left your followers and your following at the same "
              "moment. The app marks them as a likely block."),
             ("Who doesn't follow back",
              "The classic list, plus mutuals and requests that were never "
              "accepted."),
+            ("Who followed first",
+             "For each mutual, who followed first and how long the other took to "
+             "follow back. Stats shows the split as a chart."),
             ("Who you interact with most",
              "Your likes, comments, and story reactions, counted from your own "
              "export."),
             ("Your history, charted",
-             "Growth and follow-back charts built from the follow dates in your export. Share your year as cards for your story."),
+             "Growth and follow-back charts built from the follow dates in your "
+             "export."),
+            ("Share your year",
+             "Your year in followers, your OG crew and who you hype most, as cards "
+             "for your story."),
             ("No login",
              "The app has no sign-in screen, so your password stays with you."),
         ],
@@ -389,7 +399,7 @@ APPS = [
              "quote": "Using this app I realised my fiancées mom unfollowed me!! "
                       "Love that no ads are involved!"},
         ],
-        "tile": [1, 4, 5],
+        "tile": [1, 2, 4],
         "languages": ["en", "pt-BR", "es", "it", "fr", "de", "el", "nl", "tr", "ja", "ko", "ru", "ar", "he", "pl"],
         "category": "SocialNetworkingApplication",   # schema.org applicationCategory
         "why": (
@@ -403,12 +413,17 @@ APPS = [
             "is no subscription, and one optional purchase unlocks everything.",
         ),
         "shots": [
-            "See every unfollower: who left, and when, read from your own Instagram export.",
-            "Probably blocked you: accounts that left your followers and following at the same time.",
-            "They don't follow back: search, sort, and tap through to any profile.",
-            "Who you hype the most: your likes, comments, and story reactions, counted.",
-            "Your stats, charted: growth and follow-back charts from your own history.",
-            'Share your year: cards of your year in followers, your OG crew and who you hype most, for your story.',
+            "We tell you what Instagram won't: who doesn't follow you back, who probably blocked you, "
+            "who unfollowed you, who deleted their account, whose stories you like most and who never "
+            "accepted your follow request.",
+            "Still following your unfollowers? A tag on each account that unfollowed you says whether "
+            "you still follow them.",
+            "Track your follower growth: a growth chart from your follow dates, follow-back "
+            "percentages, your oldest follower and your longest follow.",
+            "Who made the first move? For each mutual, who followed first and how long the other took "
+            "to follow back.",
+            "Share your year: cards of your year in followers, your OG crew and who you hype most, for "
+            "your story.",
         ],
     },
     {

@@ -59,15 +59,17 @@
     "https://cistrondev.github.io/assets/img/unfollowers/de/02.webp",
     "https://cistrondev.github.io/assets/img/unfollowers/de/03.webp",
     "https://cistrondev.github.io/assets/img/unfollowers/de/04.webp",
-    "https://cistrondev.github.io/assets/img/unfollowers/de/05.webp",
-    "https://cistrondev.github.io/assets/img/unfollowers/de/06.webp"
+    "https://cistrondev.github.io/assets/img/unfollowers/de/05.webp"
    ],
    "featureList": [
     "Wer dir entfolgt ist",
+    "Entfolger, denen du noch folgst",
     "Hat dich wohl blockiert",
     "Wer dir nicht zurückfolgt",
+    "Wer zuerst gefolgt ist",
     "Mit wem du am meisten interagierst",
     "Deine Historie als Diagramm",
+    "Teil dein Jahr",
     "Kein Login"
    ],
    "offers": {
@@ -92,7 +94,7 @@
      "name": "Wie sehe ich, wer mir auf Instagram entfolgt ist?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Instagram zeigt nicht, wer dir entfolgt ist. Dein Instagram-Datenexport enthält alle, die dir an dem Tag folgen, an dem du ihn herunterlädst. Unfollowers vergleicht zwei solcher Exporte und zeigt dir, wer gegangen ist.<\/p><ol><li>Lade deinen Datenexport bei Instagram herunter, mit deinen Followern und Gefolgt-Konten im JSON-Format. <a href=\"https://cistrondev.github.io/unfollowers/de/instagram-daten-herunterladen/\">So geht es<\/a>.<\/li><li>Importiere die ZIP-Datei in Unfollowers. Du siehst sofort, wer dir nicht zurückfolgt.<\/li><li>Ein paar Wochen später lädst du einen neuen Export herunter und importierst ihn auch. Unfollowers zeigt dir, wer dir seit dem ersten entfolgt ist, mit dem Datum, an dem jede Änderung gefunden wurde.<\/li><\/ol><p>Jeder neue Export, den du importierst, erweitert deine Historie.<\/p>"
+      "text": "<p>Instagram zeigt nicht, wer dir entfolgt ist. Dein Instagram-Datenexport enthält alle, die dir an dem Tag folgen, an dem du ihn herunterlädst. Unfollowers vergleicht zwei solcher Exporte und zeigt dir, wer gegangen ist.<\/p><ol><li>Lade deinen Datenexport bei Instagram herunter, mit deinen Followern und Gefolgt-Konten im JSON-Format. <a href=\"https://cistrondev.github.io/unfollowers/de/instagram-daten-herunterladen/\">So geht es<\/a>.<\/li><li>Importiere die ZIP-Datei in Unfollowers. Du siehst sofort, wer dir nicht zurückfolgt.<\/li><li>Ein paar Wochen später lädst du einen neuen Export herunter und importierst ihn auch. Unfollowers zeigt dir, wer dir seit dem ersten entfolgt ist, mit dem Datum, an dem jede Änderung gefunden wurde, und ob du ihnen noch folgst.<\/li><\/ol><p>Jeder neue Export, den du importierst, erweitert deine Historie.<\/p>"
      }
     },
     {
@@ -116,7 +118,15 @@
      "name": "Kann ich sehen, wer mich auf Instagram blockiert hat?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Instagram meldet keine Blockierungen, deshalb kann keine App das sicher wissen. Wenn dich jemand blockiert, verschwindet die Person gleichzeitig aus deinen Followern und aus deinen Gefolgt-Konten. Unfollowers markiert diese Konten als wahrscheinliche Blockierung. Das klappt nur bei Leuten, die dir gefolgt sind und denen du auch gefolgt bist.<\/p><p>Ein gelöschtes, deaktiviertes oder umbenanntes Konto verschwindet genauso. Die Profilprüfung (der Vibe-Check) fragt bei instagram.com nach, ob jeder Benutzername noch existiert, und verschiebt verschwundene Konten in eine eigene Liste.<\/p>"
+      "text": "<p>Instagram meldet keine Blockierungen, deshalb kann keine App das sicher wissen. Wenn dich jemand blockiert, verschwindet die Person gleichzeitig aus deinen Followern und aus deinen Gefolgt-Konten. Unfollowers markiert diese Konten als wahrscheinliche Blockierung. Das klappt nur bei Leuten, die dir gefolgt sind und denen du auch gefolgt bist.<\/p><p>Zwei weitere Fälle sehen genauso aus: wenn ihr euch gegenseitig entfolgt und wenn dir jemand entfolgt und dich als Follower entfernt. Ein gelöschtes, deaktiviertes oder umbenanntes Konto verschwindet ebenfalls auf diese Weise. Die Profilprüfung (der Vibe-Check) fragt bei instagram.com nach, ob jeder Benutzername noch existiert, und verschiebt verschwundene Konten in eine eigene Liste.<\/p>"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wie kann ich auf Instagram sehen, wer zuerst gefolgt ist?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "<p>Instagram zeigt nicht, wer zuerst gefolgt ist. Dein Datenexport enthält das Datum jedes Follows, in beiden Richtungen, und Unfollowers nutzt diese Daten.<\/p><p>Für jeden deiner Mutuals vergleicht die App das Datum, an dem die Person dir gefolgt ist, mit dem Datum, an dem du ihr gefolgt bist. Die Mutuals-Liste, die kostenlos ist, zeigt, wer zuerst gefolgt ist und wie lange der andere gebraucht hat, um zurückzufolgen. Sobald die App freigeschaltet ist, zeigt der Statistik-Tab die Verteilung auch als Diagramm. Wenn jemand entfolgt und erneut gefolgt ist, zählt das neuere Datum.<\/p>"
      }
     },
     {
@@ -124,7 +134,7 @@
      "name": "Ist Unfollowers kostenlos?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Der Download von Unfollowers ist kostenlos. Die kostenlose Version zeigt deine Follower, deine Gefolgt-Konten, wer dir nicht zurückfolgt, wem du nicht zurückfolgst und deine Mutuals. Ein einmaliger Kauf schaltet alles andere frei, auch die Listen, wer dir entfolgt ist und wer dich wohl blockiert hat. Es gibt kein Abo. Die App läuft auf dem iPhone mit iOS 17 oder neuer.<\/p>"
+      "text": "<p>Der Download von Unfollowers ist kostenlos. Die kostenlose Version zeigt deine Follower, deine Gefolgt-Konten, wer dir nicht zurückfolgt, wem du nicht zurückfolgst und deine Mutuals, mit der Angabe, wer zuerst gefolgt ist. Ein einmaliger Kauf schaltet alles andere frei, auch die Listen, wer dir entfolgt ist und wer dich wohl blockiert hat. Es gibt kein Abo. Die App läuft auf dem iPhone mit iOS 17 oder neuer.<\/p>"
      }
     },
     {
@@ -176,12 +186,11 @@
 
     <section class="gallery" data-gallery aria-label="Bildschirmfotos">
       <ul class="gallery-track" tabindex="0">
-          <li><img src="../../assets/img/unfollowers/de/01.webp?v=3b89de24" width="642" height="1389" alt="Jeder Entfolger auf einen Blick: wer gegangen ist und wann, aus deinem eigenen Instagram-Datenexport." loading="eager" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/de/02.webp?v=acba5d36" width="642" height="1389" alt="Hat dich wohl blockiert: Konten, die gleichzeitig aus deinen Followern und Gefolgt-Konten verschwunden sind." loading="eager" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/de/03.webp?v=b3609bfd" width="642" height="1389" alt="Sie folgen dir nicht zurück: durchsuchen, sortieren und jedes Profil öffnen." loading="eager" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/de/04.webp?v=e9c86c3e" width="642" height="1389" alt="Wen du am meisten hypst: deine Likes, Kommentare und Story-Reaktionen, gezählt." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/de/05.webp?v=35e0cd15" width="642" height="1389" alt="Deine Stats als Charts: Wachstum und Follow-back aus deiner eigenen Historie." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/de/06.webp?v=47db9f4a" width="642" height="1389" alt="Teil dein Jahr: dein Jahr in Followern, deine OG-Crew und wen du am meisten pushst, für deine Story." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/de/01.webp?v=fdac02bf" width="642" height="1389" alt="Wir sagen dir, was Instagram nicht sagt: wer dir nicht zurückfolgt, wer dich wohl blockiert hat, wer dir entfolgt ist, wer sein Konto gelöscht hat, wessen Stories dir am meisten gefallen und wer nie deine Folgeanfrage angenommen hat." loading="eager" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/de/02.webp?v=8576e7ec" width="642" height="1389" alt="Folgst du deinen Entfolgern noch? Eine Markierung an jedem Konto, das dir entfolgt ist, zeigt, ob du ihm noch folgst." loading="eager" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/de/03.webp?v=c7677611" width="642" height="1389" alt="Tracke dein Follower-Wachstum: ein Wachstumsdiagramm aus deinen Follow-Daten, Follow-back-Quoten, dein ältester Follower und dein längster Follow." loading="eager" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/de/04.webp?v=4c39f4f1" width="642" height="1389" alt="Wer machte den ersten Schritt? Für jeden Mutual: wer zuerst gefolgt ist und wie lange der andere gebraucht hat, um zurückzufolgen." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/de/05.webp?v=daea6905" width="642" height="1389" alt="Teil dein Jahr: dein Jahr in Followern, deine OG-Crew und wen du am meisten pushst, für deine Story." loading="lazy" decoding="async"></li>
       </ul>
       <div class="gallery-controls">
         <div class="gallery-paddles">
@@ -199,10 +208,13 @@
     <section class="features">
       <ul>
         <li><h3>Wer dir entfolgt ist</h3><p>Von Import zu Import verfolgt, mit dem Datum, an dem jede Änderung gefunden wurde.</p></li>
+        <li><h3>Entfolger, denen du noch folgst</h3><p>Eine Markierung an jedem Konto, das dir entfolgt ist, zeigt, ob du ihm noch folgst.</p></li>
         <li><h3>Hat dich wohl blockiert</h3><p>Konten, die gleichzeitig aus deinen Followern und deinen Gefolgt-Konten verschwunden sind. Die App markiert sie als wahrscheinliche Blockierung.</p></li>
         <li><h3>Wer dir nicht zurückfolgt</h3><p>Die klassische Liste, dazu Mutuals und Follow-Anfragen, die nie angenommen wurden.</p></li>
+        <li><h3>Wer zuerst gefolgt ist</h3><p>Für jeden Mutual: wer zuerst gefolgt ist und wie lange der andere gebraucht hat, um zurückzufolgen. Die Statistik zeigt die Verteilung als Diagramm.</p></li>
         <li><h3>Mit wem du am meisten interagierst</h3><p>Deine Likes, Kommentare und Story-Reaktionen, gezählt aus deinem eigenen Export.</p></li>
-        <li><h3>Deine Historie als Diagramm</h3><p>Wachstums- und Follow-back-Diagramme aus dem Follow-Datum jedes Kontos in deinem Export. Teil dein Jahr als Karten für deine Story.</p></li>
+        <li><h3>Deine Historie als Diagramm</h3><p>Wachstums- und Follow-back-Diagramme aus dem Follow-Datum jedes Kontos in deinem Export.</p></li>
+        <li><h3>Teil dein Jahr</h3><p>Dein Jahr in Followern, deine OG-Crew und wen du am meisten pushst, als Karten für deine Story.</p></li>
         <li><h3>Kein Login</h3><p>Die App hat keinen Anmeldebildschirm. Dein Passwort bleibt bei dir.</p></li>
       </ul>
     </section>
@@ -219,7 +231,7 @@
           <h3>Wie sehe ich, wer mir auf Instagram entfolgt ist?</h3>
           <div class="faq-answer">
             <p>Instagram zeigt nicht, wer dir entfolgt ist. Dein Instagram-Datenexport enthält alle, die dir an dem Tag folgen, an dem du ihn herunterlädst. Unfollowers vergleicht zwei solcher Exporte und zeigt dir, wer gegangen ist.</p>
-            <ol><li>Lade deinen Datenexport bei Instagram herunter, mit deinen Followern und Gefolgt-Konten im JSON-Format. <a href="../../unfollowers/de/instagram-daten-herunterladen/">So geht es</a>.</li><li>Importiere die ZIP-Datei in Unfollowers. Du siehst sofort, wer dir nicht zurückfolgt.</li><li>Ein paar Wochen später lädst du einen neuen Export herunter und importierst ihn auch. Unfollowers zeigt dir, wer dir seit dem ersten entfolgt ist, mit dem Datum, an dem jede Änderung gefunden wurde.</li></ol>
+            <ol><li>Lade deinen Datenexport bei Instagram herunter, mit deinen Followern und Gefolgt-Konten im JSON-Format. <a href="../../unfollowers/de/instagram-daten-herunterladen/">So geht es</a>.</li><li>Importiere die ZIP-Datei in Unfollowers. Du siehst sofort, wer dir nicht zurückfolgt.</li><li>Ein paar Wochen später lädst du einen neuen Export herunter und importierst ihn auch. Unfollowers zeigt dir, wer dir seit dem ersten entfolgt ist, mit dem Datum, an dem jede Änderung gefunden wurde, und ob du ihnen noch folgst.</li></ol>
             <p>Jeder neue Export, den du importierst, erweitert deine Historie.</p>
           </div>
         </div>
@@ -242,13 +254,20 @@
           <h3>Kann ich sehen, wer mich auf Instagram blockiert hat?</h3>
           <div class="faq-answer">
             <p>Instagram meldet keine Blockierungen, deshalb kann keine App das sicher wissen. Wenn dich jemand blockiert, verschwindet die Person gleichzeitig aus deinen Followern und aus deinen Gefolgt-Konten. Unfollowers markiert diese Konten als wahrscheinliche Blockierung. Das klappt nur bei Leuten, die dir gefolgt sind und denen du auch gefolgt bist.</p>
-            <p>Ein gelöschtes, deaktiviertes oder umbenanntes Konto verschwindet genauso. Die Profilprüfung (der Vibe-Check) fragt bei instagram.com nach, ob jeder Benutzername noch existiert, und verschiebt verschwundene Konten in eine eigene Liste.</p>
+            <p>Zwei weitere Fälle sehen genauso aus: wenn ihr euch gegenseitig entfolgt und wenn dir jemand entfolgt und dich als Follower entfernt. Ein gelöschtes, deaktiviertes oder umbenanntes Konto verschwindet ebenfalls auf diese Weise. Die Profilprüfung (der Vibe-Check) fragt bei instagram.com nach, ob jeder Benutzername noch existiert, und verschiebt verschwundene Konten in eine eigene Liste.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>Wie kann ich auf Instagram sehen, wer zuerst gefolgt ist?</h3>
+          <div class="faq-answer">
+            <p>Instagram zeigt nicht, wer zuerst gefolgt ist. Dein Datenexport enthält das Datum jedes Follows, in beiden Richtungen, und Unfollowers nutzt diese Daten.</p>
+            <p>Für jeden deiner Mutuals vergleicht die App das Datum, an dem die Person dir gefolgt ist, mit dem Datum, an dem du ihr gefolgt bist. Die Mutuals-Liste, die kostenlos ist, zeigt, wer zuerst gefolgt ist und wie lange der andere gebraucht hat, um zurückzufolgen. Sobald die App freigeschaltet ist, zeigt der Statistik-Tab die Verteilung auch als Diagramm. Wenn jemand entfolgt und erneut gefolgt ist, zählt das neuere Datum.</p>
           </div>
         </div>
         <div class="faq-item">
           <h3>Ist Unfollowers kostenlos?</h3>
           <div class="faq-answer">
-            <p>Der Download von Unfollowers ist kostenlos. Die kostenlose Version zeigt deine Follower, deine Gefolgt-Konten, wer dir nicht zurückfolgt, wem du nicht zurückfolgst und deine Mutuals. Ein einmaliger Kauf schaltet alles andere frei, auch die Listen, wer dir entfolgt ist und wer dich wohl blockiert hat. Es gibt kein Abo. Die App läuft auf dem iPhone mit iOS 17 oder neuer.</p>
+            <p>Der Download von Unfollowers ist kostenlos. Die kostenlose Version zeigt deine Follower, deine Gefolgt-Konten, wer dir nicht zurückfolgt, wem du nicht zurückfolgst und deine Mutuals, mit der Angabe, wer zuerst gefolgt ist. Ein einmaliger Kauf schaltet alles andere frei, auch die Listen, wer dir entfolgt ist und wer dich wohl blockiert hat. Es gibt kein Abo. Die App läuft auf dem iPhone mit iOS 17 oder neuer.</p>
           </div>
         </div>
         <div class="faq-item">

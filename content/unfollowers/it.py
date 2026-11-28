@@ -44,15 +44,26 @@ L = {
             ("Chi ha smesso di seguirti",
              "Seguito da un'importazione all'altra, con la data in cui è stato trovato ogni "
              "cambiamento."),
+            ("Unfollowers che segui ancora",
+             "Un'etichetta su ogni account che ha smesso di seguirti dice se lo segui "
+             "ancora."),
             ("Probabilmente ti ha bloccato",
              "Account spariti nello stesso momento dai tuoi follower e dai tuoi seguiti. "
              "L'app li segna come probabili blocchi."),
             ("Chi non ricambia il follow",
              "La lista classica, più i mutuals e le richieste di follow mai accettate."),
+            ("Chi ha seguito per primo",
+             "Per ogni mutual, chi ha seguito prima e quanto tempo ci ha messo l'altro a "
+             "ricambiare il follow. La scheda Statistiche mostra la ripartizione in un "
+             "grafico."),
             ("Con chi interagisci di più",
              "I tuoi like, commenti e reazioni alle storie, contati dal tuo export."),
             ("La tua storia in grafici",
-             "Grafici di crescita e di follow-back creati dalle date dei follow nel tuo export. Condividi il tuo anno in card per le tue storie."),
+             "Grafici di crescita e di follow-back creati dalle date dei follow nel tuo "
+             "export."),
+            ("Condividi il tuo anno",
+             "Il tuo anno in follower, la tua crew storica e chi supporti di più, in card "
+             "per le tue storie."),
             ("Niente login",
              "Nell'app non c'è nessuna schermata di accesso. La tua password resta tua."),
         ],
@@ -77,14 +88,19 @@ L = {
             "tutto.",
         ),
         "shots": [
-            "Vedi ogni unfollower: chi se n'è andato e quando, letto dal tuo export dei dati "
-            "di Instagram.",
-            "Probabilmente ti ha bloccato: account spariti nello stesso momento dai tuoi "
-            "follower e dai tuoi seguiti.",
-            "Non ricambiano il segui: cerca, ordina e apri qualsiasi profilo.",
-            "A chi dai più hype: i tuoi like, commenti e reazioni alle storie, contati.",
-            "Le tue stats in grafici: crescita e follow-back dalla tua cronologia.",
-            'Condividi il tuo anno: il tuo anno in follower, la tua crew storica e chi supporti di più, per le tue storie.',
+            "Ti diciamo cosa Instagram non ti dice: chi non ti ricambia il follow, chi ti "
+            "ha probabilmente bloccato, chi ha smesso di seguirti, chi ha eliminato il suo "
+            "account, le storie di chi ti piacciono di più e chi non ha mai accettato la "
+            "tua richiesta.",
+            "Segui ancora i tuoi unfollowers? Un'etichetta su ogni account che ha smesso "
+            "di seguirti dice se lo segui ancora.",
+            "Monitora la crescita dei follower: un grafico di crescita dalle date dei tuoi "
+            "follow, le percentuali di follow-back, il tuo follower più antico e il tuo "
+            "follow più lungo.",
+            "Chi ha fatto il primo passo? Per ogni mutual, chi ha seguito prima e quanto "
+            "tempo ci ha messo l'altro a ricambiare il follow.",
+            "Condividi il tuo anno: card del tuo anno in follower, della tua crew storica "
+            "e di chi supporti di più, per le tue storie.",
         ],
     },
     "guide_link": "Come scaricare i tuoi dati di Instagram",
@@ -99,7 +115,7 @@ L = {
                 "Importa il file ZIP in Unfollowers. Vedi subito chi non ricambia il follow.",
                 "Qualche settimana dopo, scarica un nuovo export e importa anche quello. "
                 "Unfollowers ti mostra chi ha smesso di seguirti dal primo export, con la "
-                "data in cui è stato trovato ogni cambiamento.",
+                "data in cui è stato trovato ogni cambiamento e se lo segui ancora.",
             ],
             "Ogni nuovo export che importi allunga la tua cronologia.",
         ]),
@@ -129,14 +145,27 @@ L = {
             "Quando qualcuno ti blocca, sparisce nello stesso momento dai tuoi follower e dai "
             "tuoi seguiti. Unfollowers segna questi account come probabili blocchi. Funziona "
             "solo con persone che ti seguivano e che seguivi anche tu.",
-            "Un account eliminato, disattivato o che ha cambiato nome sparisce allo stesso "
-            "modo. Il controllo dei profili (il vibe check) chiede a instagram.com se ogni "
-            "nome utente esiste ancora e sposta gli account spariti in una lista a parte.",
+            "Altri due casi sembrano uguali: quando smettete di seguirvi a vicenda e quando "
+            "qualcuno smette di seguirti e ti rimuove dai suoi follower. Anche un account "
+            "eliminato, disattivato o che ha cambiato nome sparisce in questo modo. Il "
+            "controllo dei profili (il vibe check) chiede a instagram.com se ogni nome "
+            "utente esiste ancora e sposta gli account spariti in una lista a parte.",
+        ]),
+        ("Come vedere chi ha seguito per primo su Instagram?", [
+            "Instagram non mostra chi ha seguito per primo. Il tuo export di dati contiene "
+            "la data di ogni follow, in entrambe le direzioni, e Unfollowers usa quelle "
+            "date.",
+            "Per ogni tuo mutual, l'app confronta la data in cui ti ha seguito con la data "
+            "in cui l'hai seguito tu. La lista Mutuals, che è gratuita, mostra chi ha "
+            "seguito prima e quanto tempo ci ha messo l'altro a ricambiare il follow. Con "
+            "l'app sbloccata, la scheda Statistiche mostra anche la ripartizione in un "
+            "grafico. Se qualcuno ha tolto il follow e poi l'ha rimesso, conta la "
+            "data più recente.",
         ]),
         ("Unfollowers è gratis?", [
             "Scaricare Unfollowers è gratis. La versione gratuita mostra i tuoi follower, gli "
             "account che segui, chi non ricambia il follow, chi non ricambi tu e i tuoi "
-            "mutuals. Un solo acquisto sblocca tutto il "
+            "mutuals, compreso chi ha seguito prima. Un solo acquisto sblocca tutto il "
             "resto, comprese le liste di chi ha smesso di seguirti e di chi probabilmente ti "
             "ha bloccato. Non c'è abbonamento. L'app funziona su iPhone con iOS 17 o versioni "
             "successive.",

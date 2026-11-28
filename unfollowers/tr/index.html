@@ -59,15 +59,17 @@
     "https://cistrondev.github.io/assets/img/unfollowers/tr/02.webp",
     "https://cistrondev.github.io/assets/img/unfollowers/tr/03.webp",
     "https://cistrondev.github.io/assets/img/unfollowers/tr/04.webp",
-    "https://cistrondev.github.io/assets/img/unfollowers/tr/05.webp",
-    "https://cistrondev.github.io/assets/img/unfollowers/tr/06.webp"
+    "https://cistrondev.github.io/assets/img/unfollowers/tr/05.webp"
    ],
    "featureList": [
     "Seni takipten çıkanlar",
+    "Hâlâ takip ettiğin takipten çıkanlar",
     "Muhtemelen seni engelleyenler",
     "Seni geri takip etmeyenler",
+    "Kim önce takip etti",
     "En çok etkileşim kurduğun hesaplar",
     "Geçmişin grafiklerde",
+    "Yılını paylaş",
     "Giriş yok"
    ],
    "offers": {
@@ -92,7 +94,7 @@
      "name": "Instagram'da beni kimin takipten çıktığını nasıl görürüm?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Instagram, seni kimin takipten çıktığını göstermez. Instagram veri dışa aktarımı, dosyayı indirdiğin gün seni takip eden herkesi listeler. Unfollowers bu dışa aktarımlardan ikisini karşılaştırır ve kimin gittiğini gösterir.<\/p><ol><li>Instagram'dan, takipçiler ve takip edilenler JSON formatında olacak şekilde veri dışa aktarımını indir. <a href=\"https://cistrondev.github.io/unfollowers/tr/instagram-verilerini-indir/\">Nasıl yapılacağı burada<\/a>.<\/li><li>ZIP dosyasını Unfollowers'a aktar. Seni geri takip etmeyenleri hemen görürsün.<\/li><li>Birkaç hafta sonra yeni bir dışa aktarım indir ve onu da aktar. Unfollowers, ilkinden bu yana seni takipten çıkanları, her değişikliğin bulunduğu tarihle listeler.<\/li><\/ol><p>Aktardığın her yeni dosya geçmişini büyütür.<\/p>"
+      "text": "<p>Instagram, seni kimin takipten çıktığını göstermez. Instagram veri dışa aktarımı, dosyayı indirdiğin gün seni takip eden herkesi listeler. Unfollowers bu dışa aktarımlardan ikisini karşılaştırır ve kimin gittiğini gösterir.<\/p><ol><li>Instagram'dan, takipçiler ve takip edilenler JSON formatında olacak şekilde veri dışa aktarımını indir. <a href=\"https://cistrondev.github.io/unfollowers/tr/instagram-verilerini-indir/\">Nasıl yapılacağı burada<\/a>.<\/li><li>ZIP dosyasını Unfollowers'a aktar. Seni geri takip etmeyenleri hemen görürsün.<\/li><li>Birkaç hafta sonra yeni bir dışa aktarım indir ve onu da aktar. Unfollowers, ilkinden bu yana seni takipten çıkanları, her değişikliğin bulunduğu tarihi ve onları hâlâ takip edip etmediğini göstererek listeler.<\/li><\/ol><p>Aktardığın her yeni dosya geçmişini büyütür.<\/p>"
      }
     },
     {
@@ -116,7 +118,15 @@
      "name": "Instagram'da beni kimin engellediğini görebilir miyim?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Instagram engellemeleri bildirmez, bu yüzden hiçbir uygulama bunu kesin olarak bilemez. Biri seni engellediğinde, takipçilerinden ve takip ettiklerinden aynı anda kaybolur. Unfollowers bu hesapları muhtemelen seni engelleyenler olarak işaretler. Bu yalnızca seni takip eden ve senin de takip ettiğin kişiler için çalışır.<\/p><p>Silinen, devre dışı bırakılan ya da adı değişen bir hesap da aynı şekilde kaybolur. Profil kontrolü (vibe check), her kullanıcı adının hâlâ var olup olmadığını instagram.com'a sorar ve kaybolan hesapları ayrı bir listeye taşır.<\/p>"
+      "text": "<p>Instagram engellemeleri bildirmez, bu yüzden hiçbir uygulama bunu kesin olarak bilemez. Biri seni engellediğinde, takipçilerinden ve takip ettiklerinden aynı anda kaybolur. Unfollowers bu hesapları muhtemelen seni engelleyenler olarak işaretler. Bu yalnızca seni takip eden ve senin de takip ettiğin kişiler için çalışır.<\/p><p>Başka iki durum da aynı görünür: ikiniz birbirinizi takipten çıktığınızda ve biri seni takipten çıkıp kendi takipçilerinden de kaldırdığında. Silinen, devre dışı bırakılan ya da adı değişen bir hesap da bu şekilde kaybolur. Profil kontrolü (vibe check), her kullanıcı adının hâlâ var olup olmadığını instagram.com'a sorar ve kaybolan hesapları ayrı bir listeye taşır.<\/p>"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Instagram'da kimin önce takip ettiğini nasıl görebilirim?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "<p>Instagram, kimin önce takip ettiğini göstermez. Veri dışa aktarımında her takibin tarihi, iki yönde de bulunur ve Unfollowers bu tarihleri kullanır.<\/p><p>Her karşılıklı takip için uygulama, onun seni takip ettiği tarihle senin onu takip ettiğin tarihi karşılaştırır. Ücretsiz olan KARŞILIKLI listesi, kimin önce takip ettiğini ve diğerinin geri takip etmesinin ne kadar sürdüğünü gösterir. Kilit açıldıktan sonra İSTATİSTİK sekmesi dağılımı grafikle de gösterir. Biri takibi bırakıp yeniden takip ettiyse daha yeni olan tarih sayılır.<\/p>"
      }
     },
     {
@@ -124,7 +134,7 @@
      "name": "Unfollowers ücretsiz mi?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Unfollowers'ı indirmek ücretsizdir. Ücretsiz sürüm, takipçilerini, takip ettiğin hesapları, seni geri takip etmeyenleri, senin geri takip etmediklerini ve karşılıklı takipleri gösterir. Tek seferlik bir satın alma, seni takipten çıkanlar ve muhtemelen seni engelleyenler listeleri dahil geri kalan her şeyin kilidini açar. Abonelik yoktur. Uygulama, iOS 17 veya üzeri yüklü iPhone'da çalışır.<\/p>"
+      "text": "<p>Unfollowers'ı indirmek ücretsizdir. Ücretsiz sürüm, takipçilerini, takip ettiğin hesapları, seni geri takip etmeyenleri, senin geri takip etmediklerini ve karşılıklı takipleri, kimin önce takip ettiğiyle birlikte gösterir. Tek seferlik bir satın alma, seni takipten çıkanlar ve muhtemelen seni engelleyenler listeleri dahil geri kalan her şeyin kilidini açar. Abonelik yoktur. Uygulama, iOS 17 veya üzeri yüklü iPhone'da çalışır.<\/p>"
      }
     },
     {
@@ -176,12 +186,11 @@
 
     <section class="gallery" data-gallery aria-label="Ekran görüntüleri">
       <ul class="gallery-track" tabindex="0">
-          <li><img src="../../assets/img/unfollowers/tr/01.webp?v=8c0408d7" width="642" height="1389" alt="Takipten çıkan herkes: kim, ne zaman gitti; kendi Instagram dışa aktarımından okunur." loading="eager" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/tr/02.webp?v=ed619a39" width="642" height="1389" alt="Muhtemelen seni engelleyenler: takipçilerinden ve takip ettiklerinden aynı anda çıkan hesaplar." loading="eager" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/tr/03.webp?v=f95c3ceb" width="642" height="1389" alt="Seni geri takip etmeyenler: ara, sırala ve istediğin profili aç." loading="eager" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/tr/04.webp?v=9d8e315b" width="642" height="1389" alt="En çok gaz verdiklerin: beğenilerin, yorumların ve hikaye tepkilerin, sayılmış halde." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/tr/05.webp?v=3005170e" width="642" height="1389" alt="İstatistiklerin grafiklerle: kendi geçmişinden büyüme ve geri takip grafikleri." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/tr/06.webp?v=e2644e8e" width="642" height="1389" alt="Yılını paylaş: takipçilerle yılın, ilk ekibin ve en çok gaz verdiklerin, hikayen için kartlar halinde." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/tr/01.webp?v=4931d81b" width="642" height="1389" alt="Instagram&#x27;ın söylemediğini biz söyleriz: seni geri takip etmeyenler, muhtemelen seni engelleyenler, seni takipten çıkanlar, hesabını silenler, hikayelerine en çok tepki verdiklerin ve takip isteğini hiç kabul etmeyenler." loading="eager" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/tr/02.webp?v=267b7d04" width="642" height="1389" alt="Takipten çıkanları hâlâ takip ediyor musun? Seni takipten çıkan her hesapta, onu hâlâ takip edip etmediğini gösteren bir etiket var." loading="eager" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/tr/03.webp?v=5b1eb36c" width="642" height="1389" alt="Takipçi büyümeni izle: takip tarihlerinden büyüme grafiği, geri takip yüzdeleri, en eski takipçin ve en eski takibin." loading="eager" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/tr/04.webp?v=ed651fda" width="642" height="1389" alt="İlk adımı kim attı? Her karşılıklı takip için kimin önce takip ettiği ve diğerinin geri takip etmesinin ne kadar sürdüğü." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/tr/05.webp?v=ecf1e510" width="642" height="1389" alt="Yılını paylaş: takipçilerle yılın, ilk ekibin ve en çok gaz verdiklerin, hikayen için kartlar halinde." loading="lazy" decoding="async"></li>
       </ul>
       <div class="gallery-controls">
         <div class="gallery-paddles">
@@ -199,10 +208,13 @@
     <section class="features">
       <ul>
         <li><h3>Seni takipten çıkanlar</h3><p>Bir içe aktarmadan diğerine, her değişikliğin bulunduğu tarihle.</p></li>
+        <li><h3>Hâlâ takip ettiğin takipten çıkanlar</h3><p>Seni takipten çıkan her hesapta, onu hâlâ takip edip etmediğini gösteren bir etiket var.</p></li>
         <li><h3>Muhtemelen seni engelleyenler</h3><p>Takipçilerinden ve takip ettiklerinden aynı anda çıkan hesaplar. Uygulama bunları olası engel olarak işaretler.</p></li>
         <li><h3>Seni geri takip etmeyenler</h3><p>Bilinen liste; ayrıca karşılıklı takipler ve hiç kabul edilmeyen takip istekleri.</p></li>
+        <li><h3>Kim önce takip etti</h3><p>Her karşılıklı takip için kimin önce takip ettiği ve diğerinin geri takip etmesinin ne kadar sürdüğü. İSTATİSTİK sekmesi dağılımı grafikle gösterir.</p></li>
         <li><h3>En çok etkileşim kurduğun hesaplar</h3><p>Beğenilerin, yorumların ve hikaye tepkilerin, kendi dışa aktarımından sayılır.</p></li>
-        <li><h3>Geçmişin grafiklerde</h3><p>Dışa aktarımındaki takip tarihlerinden büyüme ve geri takip grafikleri. Yılını hikayende kartlarla paylaş.</p></li>
+        <li><h3>Geçmişin grafiklerde</h3><p>Dışa aktarımındaki takip tarihlerinden büyüme ve geri takip grafikleri.</p></li>
+        <li><h3>Yılını paylaş</h3><p>Takipçilerle yılın, ilk ekibin ve en çok gaz verdiklerin, hikayen için kartlar halinde.</p></li>
         <li><h3>Giriş yok</h3><p>Uygulamanın giriş ekranı yok. Şifren sende kalır.</p></li>
       </ul>
     </section>
@@ -219,7 +231,7 @@
           <h3>Instagram&#x27;da beni kimin takipten çıktığını nasıl görürüm?</h3>
           <div class="faq-answer">
             <p>Instagram, seni kimin takipten çıktığını göstermez. Instagram veri dışa aktarımı, dosyayı indirdiğin gün seni takip eden herkesi listeler. Unfollowers bu dışa aktarımlardan ikisini karşılaştırır ve kimin gittiğini gösterir.</p>
-            <ol><li>Instagram'dan, takipçiler ve takip edilenler JSON formatında olacak şekilde veri dışa aktarımını indir. <a href="../../unfollowers/tr/instagram-verilerini-indir/">Nasıl yapılacağı burada</a>.</li><li>ZIP dosyasını Unfollowers'a aktar. Seni geri takip etmeyenleri hemen görürsün.</li><li>Birkaç hafta sonra yeni bir dışa aktarım indir ve onu da aktar. Unfollowers, ilkinden bu yana seni takipten çıkanları, her değişikliğin bulunduğu tarihle listeler.</li></ol>
+            <ol><li>Instagram'dan, takipçiler ve takip edilenler JSON formatında olacak şekilde veri dışa aktarımını indir. <a href="../../unfollowers/tr/instagram-verilerini-indir/">Nasıl yapılacağı burada</a>.</li><li>ZIP dosyasını Unfollowers'a aktar. Seni geri takip etmeyenleri hemen görürsün.</li><li>Birkaç hafta sonra yeni bir dışa aktarım indir ve onu da aktar. Unfollowers, ilkinden bu yana seni takipten çıkanları, her değişikliğin bulunduğu tarihi ve onları hâlâ takip edip etmediğini göstererek listeler.</li></ol>
             <p>Aktardığın her yeni dosya geçmişini büyütür.</p>
           </div>
         </div>
@@ -242,13 +254,20 @@
           <h3>Instagram&#x27;da beni kimin engellediğini görebilir miyim?</h3>
           <div class="faq-answer">
             <p>Instagram engellemeleri bildirmez, bu yüzden hiçbir uygulama bunu kesin olarak bilemez. Biri seni engellediğinde, takipçilerinden ve takip ettiklerinden aynı anda kaybolur. Unfollowers bu hesapları muhtemelen seni engelleyenler olarak işaretler. Bu yalnızca seni takip eden ve senin de takip ettiğin kişiler için çalışır.</p>
-            <p>Silinen, devre dışı bırakılan ya da adı değişen bir hesap da aynı şekilde kaybolur. Profil kontrolü (vibe check), her kullanıcı adının hâlâ var olup olmadığını instagram.com'a sorar ve kaybolan hesapları ayrı bir listeye taşır.</p>
+            <p>Başka iki durum da aynı görünür: ikiniz birbirinizi takipten çıktığınızda ve biri seni takipten çıkıp kendi takipçilerinden de kaldırdığında. Silinen, devre dışı bırakılan ya da adı değişen bir hesap da bu şekilde kaybolur. Profil kontrolü (vibe check), her kullanıcı adının hâlâ var olup olmadığını instagram.com'a sorar ve kaybolan hesapları ayrı bir listeye taşır.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>Instagram&#x27;da kimin önce takip ettiğini nasıl görebilirim?</h3>
+          <div class="faq-answer">
+            <p>Instagram, kimin önce takip ettiğini göstermez. Veri dışa aktarımında her takibin tarihi, iki yönde de bulunur ve Unfollowers bu tarihleri kullanır.</p>
+            <p>Her karşılıklı takip için uygulama, onun seni takip ettiği tarihle senin onu takip ettiğin tarihi karşılaştırır. Ücretsiz olan KARŞILIKLI listesi, kimin önce takip ettiğini ve diğerinin geri takip etmesinin ne kadar sürdüğünü gösterir. Kilit açıldıktan sonra İSTATİSTİK sekmesi dağılımı grafikle de gösterir. Biri takibi bırakıp yeniden takip ettiyse daha yeni olan tarih sayılır.</p>
           </div>
         </div>
         <div class="faq-item">
           <h3>Unfollowers ücretsiz mi?</h3>
           <div class="faq-answer">
-            <p>Unfollowers'ı indirmek ücretsizdir. Ücretsiz sürüm, takipçilerini, takip ettiğin hesapları, seni geri takip etmeyenleri, senin geri takip etmediklerini ve karşılıklı takipleri gösterir. Tek seferlik bir satın alma, seni takipten çıkanlar ve muhtemelen seni engelleyenler listeleri dahil geri kalan her şeyin kilidini açar. Abonelik yoktur. Uygulama, iOS 17 veya üzeri yüklü iPhone'da çalışır.</p>
+            <p>Unfollowers'ı indirmek ücretsizdir. Ücretsiz sürüm, takipçilerini, takip ettiğin hesapları, seni geri takip etmeyenleri, senin geri takip etmediklerini ve karşılıklı takipleri, kimin önce takip ettiğiyle birlikte gösterir. Tek seferlik bir satın alma, seni takipten çıkanlar ve muhtemelen seni engelleyenler listeleri dahil geri kalan her şeyin kilidini açar. Abonelik yoktur. Uygulama, iOS 17 veya üzeri yüklü iPhone'da çalışır.</p>
           </div>
         </div>
         <div class="faq-item">

@@ -1,6 +1,6 @@
 # Unfollowers in Brazilian Portuguese ("você"). Keys are explained in en.py.
-# The Portuguese App Store screenshots use European "tu" forms, so this page
-# shows the English screenshots.
+# Since 2.12 the App Store has a Brazilian screenshot set ("você"), and this page
+# shows it (assets/img/unfollowers/pt-BR/). The European set ("tu") is not used.
 
 L = {
     "name": "Português (Brasil)",
@@ -35,6 +35,7 @@ L = {
         "decimal": ",",
     },
     "page": {
+        "shots_dir": "pt-BR",
         "tagline": "Veja quem parou de seguir você no Instagram, sem login.",
         "pricing": "Grátis · Desbloqueio único",
         "intro": (
@@ -47,18 +48,27 @@ L = {
             ("Quem parou de seguir você",
              "Acompanhado de uma importação para a outra, com a data em que cada mudança "
              "foi encontrada."),
+            ("Unfollowers que você ainda segue",
+             "Uma tag em cada conta que parou de seguir você diz se você ainda segue essa "
+             "conta."),
             ("Provavelmente bloqueou você",
              "Contas que saíram ao mesmo tempo dos seus seguidores e da sua lista de "
              "seguindo. O app marca essas contas como prováveis bloqueios."),
             ("Quem não segue você de volta",
              "A lista clássica, mais os mútuos e as solicitações para seguir que nunca "
              "foram aceitas."),
+            ("Quem seguiu primeiro",
+             "Para cada mútuo, quem seguiu primeiro e quanto tempo o outro levou para "
+             "seguir de volta. A aba Estatísticas mostra a divisão em um gráfico."),
             ("Com quem você mais interage",
              "Suas curtidas, comentários e reações a stories, contados a partir da sua "
              "própria exportação."),
             ("Seu histórico em gráficos",
              "Gráficos de crescimento e de follow-back feitos com as datas de follow da sua "
-             "exportação. Compartilhe seu ano em cards para os seus stories."),
+             "exportação."),
+            ("Compartilhe seu ano",
+             "Seu ano em seguidores, sua galera raiz e quem você mais apoia, em cards para "
+             "os seus stories."),
             ("Sem login",
              "O app não tem nenhuma tela de login. A sua senha fica com você."),
         ],
@@ -83,16 +93,18 @@ L = {
             "desbloqueia tudo.",
         ),
         "shots": [
-            "Veja cada unfollower: quem saiu e quando, lido da sua própria exportação do "
-            "Instagram.",
-            "Provavelmente bloqueou você: contas que saíram ao mesmo tempo dos seus "
-            "seguidores e da sua lista de seguindo.",
-            "Não seguem você de volta: pesquise, ordene e abra qualquer perfil.",
-            "Com quem você mais interage: suas curtidas, comentários e reações a stories, "
-            "contados.",
-            "Suas estatísticas em gráficos: crescimento e follow-back a partir do seu "
-            "próprio histórico.",
-            'Compartilhe seu ano: seu ano em seguidores, sua galera raiz e quem você mais apoia, para os seus stories.',
+            "A gente conta o que o Instagram não conta: quem não te segue de volta, quem "
+            "provavelmente te bloqueou, quem deixou de te seguir, quem excluiu a conta, "
+            "quem tem os stories que você mais curte e quem nunca aceitou sua solicitação.",
+            "Você ainda segue seus unfollowers? Uma tag em cada conta que parou de seguir "
+            "você diz se você ainda segue essa conta.",
+            "Acompanhe o crescimento de seguidores: um gráfico de crescimento com as suas "
+            "datas de follow, porcentagens de follow-back, seu seguidor mais antigo e seu "
+            "follow mais longo.",
+            "Quem deu o primeiro passo? Para cada mútuo, quem seguiu primeiro e quanto "
+            "tempo o outro levou para seguir de volta.",
+            "Compartilhe seu ano: cards do seu ano em seguidores, da sua galera raiz e de "
+            "quem você mais apoia, para os seus stories.",
         ],
     },
     "guide_link": "Como baixar os seus dados do Instagram",
@@ -108,7 +120,7 @@ L = {
                 "você de volta.",
                 "Algumas semanas depois, baixe uma nova exportação e importe também. O "
                 "Unfollowers mostra quem parou de seguir você desde a primeira, com a data "
-                "em que cada mudança foi encontrada.",
+                "em que cada mudança foi encontrada e se você ainda segue essa conta.",
             ],
             "Cada nova exportação que você importa aumenta o seu histórico.",
         ]),
@@ -138,14 +150,25 @@ L = {
             "seguidores e da sua lista de seguindo. O Unfollowers marca essas contas como "
             "prováveis bloqueios. Isso só funciona com quem seguia você e era seguido por "
             "você.",
-            "Uma conta excluída, desativada ou que mudou de nome some do mesmo jeito. A "
-            "verificação de perfis (o vibe check) pergunta ao instagram.com se cada nome de "
-            "usuário ainda existe e coloca as contas que sumiram numa lista separada.",
+            "Dois outros casos parecem iguais: quando vocês dois deixam de se seguir e "
+            "quando alguém deixa de seguir você e remove você dos seguidores dela. Uma conta "
+            "excluída, desativada ou que mudou de nome também some assim. A verificação de "
+            "perfis (o vibe check) pergunta ao instagram.com se cada nome de usuário ainda "
+            "existe e coloca as contas que sumiram numa lista separada.",
+        ]),
+        ("Como ver quem seguiu primeiro no Instagram?", [
+            "O Instagram não mostra quem seguiu primeiro. A exportação de dados tem a data "
+            "de cada follow, nos dois sentidos, e o Unfollowers usa essas datas.",
+            "Para cada um dos seus mútuos, o app compara a data em que a pessoa seguiu você "
+            "com a data em que você seguiu a pessoa. A lista Mútuos, que é grátis, mostra "
+            "quem seguiu primeiro e quanto tempo o outro levou para seguir de volta. Com o "
+            "app desbloqueado, a aba Estatísticas também mostra a divisão em um gráfico. Se "
+            "alguém deixou de seguir e seguiu de novo, vale a data mais recente.",
         ]),
         ("O Unfollowers é grátis?", [
             "O download do Unfollowers é grátis. A versão grátis mostra os seus seguidores, "
             "as contas que você segue, quem não segue você de volta, quem você não segue de "
-            "volta e os seus mútuos. Uma compra única "
+            "volta e os seus mútuos, incluindo quem seguiu primeiro. Uma compra única "
             "desbloqueia todo o resto, incluindo as listas de quem parou de seguir você e "
             "de quem provavelmente bloqueou você. Não tem assinatura. O app funciona no "
             "iPhone com iOS 17 ou posterior.",

@@ -59,15 +59,17 @@
     "https://cistrondev.github.io/assets/img/unfollowers/02.webp",
     "https://cistrondev.github.io/assets/img/unfollowers/03.webp",
     "https://cistrondev.github.io/assets/img/unfollowers/04.webp",
-    "https://cistrondev.github.io/assets/img/unfollowers/05.webp",
-    "https://cistrondev.github.io/assets/img/unfollowers/06.webp"
+    "https://cistrondev.github.io/assets/img/unfollowers/05.webp"
    ],
    "featureList": [
     "Who unfollowed you",
+    "Unfollowers you still follow",
     "Probably blocked",
     "Who doesn't follow back",
+    "Who followed first",
     "Who you interact with most",
     "Your history, charted",
+    "Share your year",
     "No login"
    ],
    "offers": {
@@ -92,7 +94,7 @@
      "name": "How can I see who unfollowed me on Instagram?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Instagram doesn't show who unfollowed you. Your Instagram data export lists everyone who follows you on the day you download it. Unfollowers compares two of these exports and shows who left.<\/p><ol><li>Download your data export from Instagram, with Followers and following in JSON format. <a href=\"https://cistrondev.github.io/unfollowers/download-instagram-data/\">Here is how<\/a>.<\/li><li>Import the ZIP file into Unfollowers. You see right away who doesn't follow you back.<\/li><li>A few weeks later, download a new export and import it too. Unfollowers lists who unfollowed you since the first one, with the date each change was found.<\/li><\/ol><p>Each new export you import adds to your history.<\/p>"
+      "text": "<p>Instagram doesn't show who unfollowed you. Your Instagram data export lists everyone who follows you on the day you download it. Unfollowers compares two of these exports and shows who left.<\/p><ol><li>Download your data export from Instagram, with Followers and following in JSON format. <a href=\"https://cistrondev.github.io/unfollowers/download-instagram-data/\">Here is how<\/a>.<\/li><li>Import the ZIP file into Unfollowers. You see right away who doesn't follow you back.<\/li><li>A few weeks later, download a new export and import it too. Unfollowers lists who unfollowed you since the first one, with the date each change was found and whether you still follow them.<\/li><\/ol><p>Each new export you import adds to your history.<\/p>"
      }
     },
     {
@@ -116,7 +118,15 @@
      "name": "Can I see who blocked me on Instagram?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Instagram doesn't report blocks, so no app can know for sure. When someone blocks you, they disappear from your followers and from the accounts you follow at the same time. Unfollowers flags these accounts as probably blocked. This only works for people who followed you and whom you followed.<\/p><p>An account that was deleted, deactivated or renamed disappears in the same way. The profile check (the vibe check) asks instagram.com whether each username still exists, and moves accounts that are gone to a separate list.<\/p>"
+      "text": "<p>Instagram doesn't report blocks, so no app can know for sure. When someone blocks you, they disappear from your followers and from the accounts you follow at the same time. Unfollowers flags these accounts as probably blocked. This only works for people who followed you and whom you followed.<\/p><p>Two other cases look the same: when you both unfollow each other, and when someone unfollows you and removes you as a follower. An account that was deleted, deactivated or renamed also disappears this way. The profile check (the vibe check) asks instagram.com whether each username still exists, and moves accounts that are gone to a separate list.<\/p>"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can I see who followed first on Instagram?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "<p>Instagram doesn't show who followed first. Your data export has the date of each follow, in both directions, and Unfollowers uses those dates.<\/p><p>For each of your mutuals, the app compares the date they followed you with the date you followed them. The Mutuals list, which is free, shows who followed first and how long the other took to follow back. Once the app is unlocked, the Stats tab also shows the split as a chart. If someone unfollowed and followed again, the newer date counts.<\/p>"
      }
     },
     {
@@ -124,7 +134,7 @@
      "name": "Is Unfollowers free?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Unfollowers is free to download. The free version shows your followers, the accounts you follow, who doesn't follow you back, who you don't follow back, and your mutuals. A one-time purchase unlocks everything else, including the lists of who unfollowed you and who probably blocked you. There is no subscription. The app runs on iPhone with iOS 17 or later.<\/p>"
+      "text": "<p>Unfollowers is free to download. The free version shows your followers, the accounts you follow, who doesn't follow you back, who you don't follow back, and your mutuals, with who followed first. A one-time purchase unlocks everything else, including the lists of who unfollowed you and who probably blocked you. There is no subscription. The app runs on iPhone with iOS 17 or later.<\/p>"
      }
     },
     {
@@ -177,12 +187,11 @@
 
     <section class="gallery" data-gallery aria-label="Screenshots">
       <ul class="gallery-track" tabindex="0">
-          <li><img src="../assets/img/unfollowers/01.webp?v=7186f56d" width="642" height="1389" alt="See every unfollower: who left, and when, read from your own Instagram export." loading="eager" decoding="async"></li>
-          <li><img src="../assets/img/unfollowers/02.webp?v=f5e565ad" width="642" height="1389" alt="Probably blocked you: accounts that left your followers and following at the same time." loading="eager" decoding="async"></li>
-          <li><img src="../assets/img/unfollowers/03.webp?v=21c5aa18" width="642" height="1389" alt="They don&#x27;t follow back: search, sort, and tap through to any profile." loading="eager" decoding="async"></li>
-          <li><img src="../assets/img/unfollowers/04.webp?v=9d81bb2a" width="642" height="1389" alt="Who you hype the most: your likes, comments, and story reactions, counted." loading="lazy" decoding="async"></li>
-          <li><img src="../assets/img/unfollowers/05.webp?v=4b709dbf" width="642" height="1389" alt="Your stats, charted: growth and follow-back charts from your own history." loading="lazy" decoding="async"></li>
-          <li><img src="../assets/img/unfollowers/06.webp?v=1568911b" width="642" height="1389" alt="Share your year: cards of your year in followers, your OG crew and who you hype most, for your story." loading="lazy" decoding="async"></li>
+          <li><img src="../assets/img/unfollowers/01.webp?v=4402aa9b" width="642" height="1389" alt="We tell you what Instagram won&#x27;t: who doesn&#x27;t follow you back, who probably blocked you, who unfollowed you, who deleted their account, whose stories you like most and who never accepted your follow request." loading="eager" decoding="async"></li>
+          <li><img src="../assets/img/unfollowers/02.webp?v=4566cc56" width="642" height="1389" alt="Still following your unfollowers? A tag on each account that unfollowed you says whether you still follow them." loading="eager" decoding="async"></li>
+          <li><img src="../assets/img/unfollowers/03.webp?v=72a2bca7" width="642" height="1389" alt="Track your follower growth: a growth chart from your follow dates, follow-back percentages, your oldest follower and your longest follow." loading="eager" decoding="async"></li>
+          <li><img src="../assets/img/unfollowers/04.webp?v=999c379f" width="642" height="1389" alt="Who made the first move? For each mutual, who followed first and how long the other took to follow back." loading="lazy" decoding="async"></li>
+          <li><img src="../assets/img/unfollowers/05.webp?v=17c0c47c" width="642" height="1389" alt="Share your year: cards of your year in followers, your OG crew and who you hype most, for your story." loading="lazy" decoding="async"></li>
       </ul>
       <div class="gallery-controls">
         <div class="gallery-paddles">
@@ -200,10 +209,13 @@
     <section class="features">
       <ul>
         <li><h3>Who unfollowed you</h3><p>Tracked across imports, with the date each change was caught.</p></li>
+        <li><h3>Unfollowers you still follow</h3><p>A tag on each account that unfollowed you says whether you still follow them.</p></li>
         <li><h3>Probably blocked</h3><p>Accounts that left your followers and your following at the same moment. The app marks them as a likely block.</p></li>
         <li><h3>Who doesn&#x27;t follow back</h3><p>The classic list, plus mutuals and requests that were never accepted.</p></li>
+        <li><h3>Who followed first</h3><p>For each mutual, who followed first and how long the other took to follow back. Stats shows the split as a chart.</p></li>
         <li><h3>Who you interact with most</h3><p>Your likes, comments, and story reactions, counted from your own export.</p></li>
-        <li><h3>Your history, charted</h3><p>Growth and follow-back charts built from the follow dates in your export. Share your year as cards for your story.</p></li>
+        <li><h3>Your history, charted</h3><p>Growth and follow-back charts built from the follow dates in your export.</p></li>
+        <li><h3>Share your year</h3><p>Your year in followers, your OG crew and who you hype most, as cards for your story.</p></li>
         <li><h3>No login</h3><p>The app has no sign-in screen, so your password stays with you.</p></li>
       </ul>
     </section>
@@ -247,7 +259,7 @@
           <h3>How can I see who unfollowed me on Instagram?</h3>
           <div class="faq-answer">
             <p>Instagram doesn't show who unfollowed you. Your Instagram data export lists everyone who follows you on the day you download it. Unfollowers compares two of these exports and shows who left.</p>
-            <ol><li>Download your data export from Instagram, with Followers and following in JSON format. <a href="../unfollowers/download-instagram-data/">Here is how</a>.</li><li>Import the ZIP file into Unfollowers. You see right away who doesn't follow you back.</li><li>A few weeks later, download a new export and import it too. Unfollowers lists who unfollowed you since the first one, with the date each change was found.</li></ol>
+            <ol><li>Download your data export from Instagram, with Followers and following in JSON format. <a href="../unfollowers/download-instagram-data/">Here is how</a>.</li><li>Import the ZIP file into Unfollowers. You see right away who doesn't follow you back.</li><li>A few weeks later, download a new export and import it too. Unfollowers lists who unfollowed you since the first one, with the date each change was found and whether you still follow them.</li></ol>
             <p>Each new export you import adds to your history.</p>
           </div>
         </div>
@@ -270,13 +282,20 @@
           <h3>Can I see who blocked me on Instagram?</h3>
           <div class="faq-answer">
             <p>Instagram doesn't report blocks, so no app can know for sure. When someone blocks you, they disappear from your followers and from the accounts you follow at the same time. Unfollowers flags these accounts as probably blocked. This only works for people who followed you and whom you followed.</p>
-            <p>An account that was deleted, deactivated or renamed disappears in the same way. The profile check (the vibe check) asks instagram.com whether each username still exists, and moves accounts that are gone to a separate list.</p>
+            <p>Two other cases look the same: when you both unfollow each other, and when someone unfollows you and removes you as a follower. An account that was deleted, deactivated or renamed also disappears this way. The profile check (the vibe check) asks instagram.com whether each username still exists, and moves accounts that are gone to a separate list.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>How can I see who followed first on Instagram?</h3>
+          <div class="faq-answer">
+            <p>Instagram doesn't show who followed first. Your data export has the date of each follow, in both directions, and Unfollowers uses those dates.</p>
+            <p>For each of your mutuals, the app compares the date they followed you with the date you followed them. The Mutuals list, which is free, shows who followed first and how long the other took to follow back. Once the app is unlocked, the Stats tab also shows the split as a chart. If someone unfollowed and followed again, the newer date counts.</p>
           </div>
         </div>
         <div class="faq-item">
           <h3>Is Unfollowers free?</h3>
           <div class="faq-answer">
-            <p>Unfollowers is free to download. The free version shows your followers, the accounts you follow, who doesn't follow you back, who you don't follow back, and your mutuals. A one-time purchase unlocks everything else, including the lists of who unfollowed you and who probably blocked you. There is no subscription. The app runs on iPhone with iOS 17 or later.</p>
+            <p>Unfollowers is free to download. The free version shows your followers, the accounts you follow, who doesn't follow you back, who you don't follow back, and your mutuals, with who followed first. A one-time purchase unlocks everything else, including the lists of who unfollowed you and who probably blocked you. There is no subscription. The app runs on iPhone with iOS 17 or later.</p>
           </div>
         </div>
         <div class="faq-item">

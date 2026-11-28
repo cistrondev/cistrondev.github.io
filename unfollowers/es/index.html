@@ -59,15 +59,17 @@
     "https://cistrondev.github.io/assets/img/unfollowers/es/02.webp",
     "https://cistrondev.github.io/assets/img/unfollowers/es/03.webp",
     "https://cistrondev.github.io/assets/img/unfollowers/es/04.webp",
-    "https://cistrondev.github.io/assets/img/unfollowers/es/05.webp",
-    "https://cistrondev.github.io/assets/img/unfollowers/es/06.webp"
+    "https://cistrondev.github.io/assets/img/unfollowers/es/05.webp"
    ],
    "featureList": [
     "Quién dejó de seguirte",
+    "Unfollowers que aún sigues",
     "Probablemente te bloqueó",
     "Quién no te sigue de vuelta",
+    "Quién siguió primero",
     "Con quién más interactúas",
     "Tu historial en gráficos",
+    "Comparte tu año",
     "Sin login"
    ],
    "offers": {
@@ -92,7 +94,7 @@
      "name": "¿Cómo puedo ver quién me dejó de seguir en Instagram?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Instagram no muestra quién dejó de seguirte. Tu export de datos de Instagram contiene la lista de todas las personas que te siguen el día que lo descargas. Unfollowers compara dos de estos exports y te muestra quién se fue.<\/p><ol><li>Descarga tu export de datos de Instagram, con Seguidores y seguidos en formato JSON. <a href=\"https://cistrondev.github.io/unfollowers/es/descargar-datos-instagram/\">Aquí tienes los pasos<\/a>.<\/li><li>Importa el archivo ZIP en Unfollowers. Al momento ves quién no te sigue de vuelta.<\/li><li>Unas semanas después, descarga un export nuevo e impórtalo también. Unfollowers te muestra quién dejó de seguirte desde el primero, con la fecha en que se detectó cada cambio.<\/li><\/ol><p>Cada export nuevo que importas amplía tu historial.<\/p>"
+      "text": "<p>Instagram no muestra quién dejó de seguirte. Tu export de datos de Instagram contiene la lista de todas las personas que te siguen el día que lo descargas. Unfollowers compara dos de estos exports y te muestra quién se fue.<\/p><ol><li>Descarga tu export de datos de Instagram, con Seguidores y seguidos en formato JSON. <a href=\"https://cistrondev.github.io/unfollowers/es/descargar-datos-instagram/\">Aquí tienes los pasos<\/a>.<\/li><li>Importa el archivo ZIP en Unfollowers. Al momento ves quién no te sigue de vuelta.<\/li><li>Unas semanas después, descarga un export nuevo e impórtalo también. Unfollowers te muestra quién dejó de seguirte desde el primero, con la fecha en que se detectó cada cambio y si todavía sigues a esa cuenta.<\/li><\/ol><p>Cada export nuevo que importas amplía tu historial.<\/p>"
      }
     },
     {
@@ -116,7 +118,15 @@
      "name": "¿Puedo ver quién me bloqueó en Instagram?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Instagram no informa de los bloqueos, así que ninguna app puede saberlo con seguridad. Cuando alguien te bloquea, desaparece a la vez de tus seguidores y de tus seguidos. Unfollowers marca esas cuentas como probables bloqueos. Esto solo funciona con personas que te seguían y a las que tú seguías.<\/p><p>Una cuenta eliminada, desactivada o que cambió de nombre desaparece de la misma forma. La comprobación de perfiles (el vibe check) pregunta a instagram.com si cada nombre de usuario sigue existiendo y pasa las cuentas desaparecidas a una lista aparte.<\/p>"
+      "text": "<p>Instagram no informa de los bloqueos, así que ninguna app puede saberlo con seguridad. Cuando alguien te bloquea, desaparece a la vez de tus seguidores y de tus seguidos. Unfollowers marca esas cuentas como probables bloqueos. Esto solo funciona con personas que te seguían y a las que tú seguías.<\/p><p>Otros dos casos se ven igual: cuando ambos dejan de seguirse y cuando alguien deja de seguirte y te elimina como seguidor. Una cuenta eliminada, desactivada o que cambió de nombre también desaparece de esta forma. La comprobación de perfiles (el vibe check) pregunta a instagram.com si cada nombre de usuario sigue existiendo y pasa las cuentas desaparecidas a una lista aparte.<\/p>"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo puedo ver quién siguió primero en Instagram?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "<p>Instagram no muestra quién siguió primero. Tu export de datos tiene la fecha de cada seguimiento, en las dos direcciones, y Unfollowers usa esas fechas.<\/p><p>Para cada uno de tus mutuos, la app compara la fecha en que te siguió con la fecha en que lo seguiste tú. La lista Mutuos, que es gratis, muestra quién siguió primero y cuánto tardó el otro en seguir de vuelta. Con la app desbloqueada, la pestaña Estadísticas también muestra el reparto en un gráfico. Si alguien dejó de seguir y volvió a seguir, cuenta la fecha más reciente.<\/p>"
      }
     },
     {
@@ -124,7 +134,7 @@
      "name": "¿Unfollowers es gratis?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Descargar Unfollowers es gratis. La versión gratuita muestra tus seguidores, las cuentas que sigues, quién no te sigue de vuelta, a quién no sigues tú de vuelta y tus mutuos. Una única compra desbloquea todo lo demás, incluidas las listas de quién dejó de seguirte y de quién probablemente te bloqueó. No hay suscripción. La app funciona en iPhone con iOS 17 o posterior.<\/p>"
+      "text": "<p>Descargar Unfollowers es gratis. La versión gratuita muestra tus seguidores, las cuentas que sigues, quién no te sigue de vuelta, a quién no sigues tú de vuelta y tus mutuos, incluido quién siguió primero. Una única compra desbloquea todo lo demás, incluidas las listas de quién dejó de seguirte y de quién probablemente te bloqueó. No hay suscripción. La app funciona en iPhone con iOS 17 o posterior.<\/p>"
      }
     },
     {
@@ -176,12 +186,11 @@
 
     <section class="gallery" data-gallery aria-label="Capturas de pantalla">
       <ul class="gallery-track" tabindex="0">
-          <li><img src="../../assets/img/unfollowers/es/01.webp?v=16ec977d" width="642" height="1389" alt="Mira cada unfollower: quién se fue y cuándo, leído de tu propio export de datos de Instagram." loading="eager" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/es/02.webp?v=2813395d" width="642" height="1389" alt="Probablemente te bloquearon: cuentas que salieron a la vez de tus seguidores y de tus seguidos." loading="eager" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/es/03.webp?v=fbebf550" width="642" height="1389" alt="No te siguen de vuelta: busca, ordena y abre cualquier perfil." loading="eager" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/es/04.webp?v=7d51d717" width="642" height="1389" alt="A quién das más bombo: tus likes, comentarios y reacciones a historias, contados desde tu export." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/es/05.webp?v=30c81199" width="642" height="1389" alt="Tus stats en gráficas: crecimiento y follow-back con tu propio historial." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/unfollowers/es/06.webp?v=5c5a78f8" width="642" height="1389" alt="Comparte tu año: tu año en seguidores, tu crew de siempre y a quién apoyas más, para tus historias." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/es/01.webp?v=d313098c" width="642" height="1389" alt="Te decimos lo que Instagram no te dice: quién no te sigue de vuelta, quién probablemente te bloqueó, quién te dejó de seguir, quién borró su cuenta, de quién te gustan más las historias y quién nunca aceptó tu solicitud." loading="eager" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/es/02.webp?v=bb3d52fc" width="642" height="1389" alt="¿Aún sigues a tus unfollowers? Una etiqueta en cada cuenta que dejó de seguirte indica si todavía la sigues." loading="eager" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/es/03.webp?v=17225c9c" width="642" height="1389" alt="Controla tu crecimiento de seguidores: un gráfico de crecimiento con tus fechas de seguimiento, porcentajes de follow-back, tu seguidor más antiguo y tu follow más largo." loading="eager" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/es/04.webp?v=be26f0eb" width="642" height="1389" alt="¿Quién dio el primer paso? De cada mutuo, quién siguió primero y cuánto tardó el otro en seguir de vuelta." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/unfollowers/es/05.webp?v=fa7082cd" width="642" height="1389" alt="Comparte tu año: tu año en seguidores, tu crew de siempre y a quién apoyas más, en tarjetas para tus historias." loading="lazy" decoding="async"></li>
       </ul>
       <div class="gallery-controls">
         <div class="gallery-paddles">
@@ -199,10 +208,13 @@
     <section class="features">
       <ul>
         <li><h3>Quién dejó de seguirte</h3><p>Se sigue de una importación a otra, con la fecha en que se detectó cada cambio.</p></li>
+        <li><h3>Unfollowers que aún sigues</h3><p>Una etiqueta en cada cuenta que dejó de seguirte indica si todavía la sigues.</p></li>
         <li><h3>Probablemente te bloqueó</h3><p>Cuentas que salieron a la vez de tus seguidores y de tus seguidos. La app las marca como probables bloqueos.</p></li>
         <li><h3>Quién no te sigue de vuelta</h3><p>La lista clásica, más tus mutuos y las solicitudes de seguimiento que nunca se aceptaron.</p></li>
+        <li><h3>Quién siguió primero</h3><p>De cada mutuo, quién siguió primero y cuánto tardó el otro en seguir de vuelta. La pestaña Estadísticas muestra el reparto en un gráfico.</p></li>
         <li><h3>Con quién más interactúas</h3><p>Tus me gusta, comentarios y reacciones a historias, contados desde tu propio export.</p></li>
-        <li><h3>Tu historial en gráficos</h3><p>Gráficos de crecimiento y de follow-back creados con las fechas de seguimiento de tu export. Comparte tu año en tarjetas para tus historias.</p></li>
+        <li><h3>Tu historial en gráficos</h3><p>Gráficos de crecimiento y de follow-back creados con las fechas de seguimiento de tu export.</p></li>
+        <li><h3>Comparte tu año</h3><p>Tu año en seguidores, tu crew de siempre y a quién apoyas más, en tarjetas para tus historias.</p></li>
         <li><h3>Sin login</h3><p>La app no tiene ninguna pantalla de inicio de sesión. Tu contraseña es solo tuya.</p></li>
       </ul>
     </section>
@@ -219,7 +231,7 @@
           <h3>¿Cómo puedo ver quién me dejó de seguir en Instagram?</h3>
           <div class="faq-answer">
             <p>Instagram no muestra quién dejó de seguirte. Tu export de datos de Instagram contiene la lista de todas las personas que te siguen el día que lo descargas. Unfollowers compara dos de estos exports y te muestra quién se fue.</p>
-            <ol><li>Descarga tu export de datos de Instagram, con Seguidores y seguidos en formato JSON. <a href="../../unfollowers/es/descargar-datos-instagram/">Aquí tienes los pasos</a>.</li><li>Importa el archivo ZIP en Unfollowers. Al momento ves quién no te sigue de vuelta.</li><li>Unas semanas después, descarga un export nuevo e impórtalo también. Unfollowers te muestra quién dejó de seguirte desde el primero, con la fecha en que se detectó cada cambio.</li></ol>
+            <ol><li>Descarga tu export de datos de Instagram, con Seguidores y seguidos en formato JSON. <a href="../../unfollowers/es/descargar-datos-instagram/">Aquí tienes los pasos</a>.</li><li>Importa el archivo ZIP en Unfollowers. Al momento ves quién no te sigue de vuelta.</li><li>Unas semanas después, descarga un export nuevo e impórtalo también. Unfollowers te muestra quién dejó de seguirte desde el primero, con la fecha en que se detectó cada cambio y si todavía sigues a esa cuenta.</li></ol>
             <p>Cada export nuevo que importas amplía tu historial.</p>
           </div>
         </div>
@@ -242,13 +254,20 @@
           <h3>¿Puedo ver quién me bloqueó en Instagram?</h3>
           <div class="faq-answer">
             <p>Instagram no informa de los bloqueos, así que ninguna app puede saberlo con seguridad. Cuando alguien te bloquea, desaparece a la vez de tus seguidores y de tus seguidos. Unfollowers marca esas cuentas como probables bloqueos. Esto solo funciona con personas que te seguían y a las que tú seguías.</p>
-            <p>Una cuenta eliminada, desactivada o que cambió de nombre desaparece de la misma forma. La comprobación de perfiles (el vibe check) pregunta a instagram.com si cada nombre de usuario sigue existiendo y pasa las cuentas desaparecidas a una lista aparte.</p>
+            <p>Otros dos casos se ven igual: cuando ambos dejan de seguirse y cuando alguien deja de seguirte y te elimina como seguidor. Una cuenta eliminada, desactivada o que cambió de nombre también desaparece de esta forma. La comprobación de perfiles (el vibe check) pregunta a instagram.com si cada nombre de usuario sigue existiendo y pasa las cuentas desaparecidas a una lista aparte.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>¿Cómo puedo ver quién siguió primero en Instagram?</h3>
+          <div class="faq-answer">
+            <p>Instagram no muestra quién siguió primero. Tu export de datos tiene la fecha de cada seguimiento, en las dos direcciones, y Unfollowers usa esas fechas.</p>
+            <p>Para cada uno de tus mutuos, la app compara la fecha en que te siguió con la fecha en que lo seguiste tú. La lista Mutuos, que es gratis, muestra quién siguió primero y cuánto tardó el otro en seguir de vuelta. Con la app desbloqueada, la pestaña Estadísticas también muestra el reparto en un gráfico. Si alguien dejó de seguir y volvió a seguir, cuenta la fecha más reciente.</p>
           </div>
         </div>
         <div class="faq-item">
           <h3>¿Unfollowers es gratis?</h3>
           <div class="faq-answer">
-            <p>Descargar Unfollowers es gratis. La versión gratuita muestra tus seguidores, las cuentas que sigues, quién no te sigue de vuelta, a quién no sigues tú de vuelta y tus mutuos. Una única compra desbloquea todo lo demás, incluidas las listas de quién dejó de seguirte y de quién probablemente te bloqueó. No hay suscripción. La app funciona en iPhone con iOS 17 o posterior.</p>
+            <p>Descargar Unfollowers es gratis. La versión gratuita muestra tus seguidores, las cuentas que sigues, quién no te sigue de vuelta, a quién no sigues tú de vuelta y tus mutuos, incluido quién siguió primero. Una única compra desbloquea todo lo demás, incluidas las listas de quién dejó de seguirte y de quién probablemente te bloqueó. No hay suscripción. La app funciona en iPhone con iOS 17 o posterior.</p>
           </div>
         </div>
         <div class="faq-item">
