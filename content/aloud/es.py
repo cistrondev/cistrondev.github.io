@@ -71,6 +71,11 @@ L = {
             "envía a ninguna parte para leerlo. Y no hay suscripción: una sola compra "
             "opcional, tuya para siempre.",
         ),
+        "access": (
+            "Accesibilidad",
+            "La comunidad ciega confía en Aloud.",
+            "Muchas personas ciegas o con baja visión escuchan con Aloud. Si eres ciego o tienes baja visión y quieres la app completa gratis, solo tienes que escribirnos a cistron.support@icloud.com.",
+        ),
         "shots": [
             "Todo lo que puedas leer, te lo lee en voz alta. Artículos, PDF y notas, leídos con una voz natural, frase a frase.",
             "Termina la lista de lectura. Escucha en el trayecto, paseando o mientras lavas los platos.",

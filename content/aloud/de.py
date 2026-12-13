@@ -70,6 +70,11 @@ L = {
             "liest, wird zum Vorlesen nirgendwohin geschickt. Und es gibt kein Abo: ein "
             "einziger optionaler Kauf, der dir für immer gehört.",
         ),
+        "access": (
+            "Bedienungshilfen",
+            "Die Blinden-Community vertraut Aloud.",
+            "Viele blinde und sehbehinderte Menschen hören mit Aloud. Wenn du blind oder sehbehindert bist und die Vollversion kostenlos haben möchtest, schreib uns einfach an cistron.support@icloud.com.",
+        ),
         "shots": [
             "Alles, was du lesen kannst, liest es dir vor. Artikel, PDFs und Notizen, gesprochen von einer natürlichen Stimme, Satz für Satz.",
             "Komm durch deine Leseliste. Hör zu beim Pendeln, beim Spazierengehen oder beim Abwaschen.",

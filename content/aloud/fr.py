@@ -71,6 +71,11 @@ L = {
             "iPhone : ce que vous lisez n'est jamais envoyé nulle part pour être lu. Et il "
             "n'y a pas d'abonnement : un seul achat facultatif, à vous pour toujours.",
         ),
+        "access": (
+            "Accessibilité",
+            "La communauté aveugle fait confiance à Aloud.",
+            "De nombreuses personnes aveugles ou malvoyantes écoutent avec Aloud. Si vous êtes aveugle ou malvoyant et souhaitez l'app complète gratuitement, écrivez-nous simplement à cistron.support@icloud.com.",
+        ),
         "shots": [
             "Tout ce qui se lit, Aloud vous le lit. Articles, PDF et notes, lus d'une voix naturelle, phrase après phrase.",
             "Venez à bout de la liste de lecture. Écoutez dans les transports, en marchant ou en faisant la vaisselle.",

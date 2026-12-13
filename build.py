@@ -60,6 +60,9 @@ MIN_RATING = 4.6
 # assets/img/<slug>/duo/<image>-light.webp, plus <image>-dark.webp when the app
 # has `dark_shots`.
 #
+# Optional `access`: (eyebrow, heading, paragraph), a panel under `why` for
+# an accessibility message. An email address in the paragraph becomes a link.
+#
 # Optional `why`: (heading, paragraph) on how the app differs from its
 # competitors. Keep every claim true for this app and never name a rival.
 #
@@ -159,6 +162,13 @@ APPS = [
             "month (nearly $350 a year). Aloud makes every voice right on your "
             "iPhone, so what you read is never sent anywhere to be spoken. There "
             "is no subscription either: one optional purchase removes the limit for good.",
+        ),
+        "access": (
+            "Accessibility",
+            "Trusted by the blind community.",
+            "Many blind and low-vision readers listen with Aloud. If you are blind or "
+            "low-vision and would like the full app for free, just email us at "
+            "cistron.support@icloud.com.",
         ),
         "shots": [
             "Anything you can read, it reads to you. Articles, PDFs and notes, read in a natural voice, sentence by sentence.",
@@ -1616,6 +1626,16 @@ def app_page(base, langs=(), L=None):
     </section>
 
 """
+    access = ""
+    if "access" in app:
+        eyebrow, heading, text = app["access"]
+        access = f"""    <section class="access">
+      <p class="eyebrow">{esc(eyebrow)}</p>
+      <h2>{esc(heading)}</h2>
+      <p>{inline_md(text)}</p>
+    </section>
+
+"""
     lead, rest = app["intro"]
     if is_live(app):
         meta = app["pricing"]
@@ -1688,7 +1708,7 @@ def app_page(base, langs=(), L=None):
       </ul>
     </section>
 
-{why}{proof}{faq}
+{why}{access}{proof}{faq}
     <section class="privacy-card">
       <div>
         <p class="eyebrow">{esc(ui["privacy_eyebrow"])}</p>
@@ -1908,6 +1928,8 @@ def llms_files(all_langs):
         full += [f"- {b}" for b in app["privacy"]]
         if app.get("note"):
             full += ["", app["note"]]
+        if app.get("access"):
+            full += ["", f"### {app['access'][1]}", "", app["access"][2]]
         en = next((L for L in langs if L["code"] == "en"), None)
         if en:
             full += ["", "### Questions and answers", ""]

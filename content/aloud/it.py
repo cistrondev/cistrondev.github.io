@@ -70,6 +70,11 @@ L = {
             "viene mai inviato da nessuna parte per essere letto. E non c'è abbonamento: un "
             "solo acquisto facoltativo, tuo per sempre.",
         ),
+        "access": (
+            "Accessibilità",
+            "La comunità dei non vedenti si fida di Aloud.",
+            "Molte persone non vedenti e ipovedenti ascoltano con Aloud. Se sei non vedente o ipovedente e vuoi l'app completa gratis, scrivici a cistron.support@icloud.com.",
+        ),
         "shots": [
             "Tutto ciò che puoi leggere, lo legge per te. Articoli, PDF e appunti, letti da una voce naturale, frase per frase.",
             "Arriva in fondo alla lista di lettura. Ascolta nel tragitto, a passeggio o mentre lavi i piatti.",

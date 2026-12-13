@@ -949,3 +949,19 @@ a:hover { text-decoration: underline; }
 [dir="rtl"] .checks li { padding: 0 34px 16px 0; }
 [dir="rtl"] .checks li::before { left: auto; right: 0; }
 [dir="rtl"] .gallery-track { direction: ltr; }
+
+/* Accessibility panel (Aloud): eyebrow, heading and one paragraph on a tile. */
+.access {
+  max-width: 760px;
+  margin: 0 auto 96px;
+  padding: 48px 56px;
+  background: var(--tile);
+  border-radius: 28px;
+  text-align: center;
+}
+.access h2 { font-size: 32px; line-height: 1.125; font-weight: 600; letter-spacing: 0.004em; margin-bottom: 16px; text-wrap: balance; }
+.access p:not(.eyebrow) { font-size: 19px; line-height: 1.47; color: var(--text-2); text-wrap: pretty; }
+@media (max-width: 734px) {
+  .access { margin: 0 var(--gutter) 64px; padding: 36px 24px; border-radius: 22px; }
+  .access h2 { font-size: 28px; }
+}

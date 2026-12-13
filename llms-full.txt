@@ -30,6 +30,10 @@ Share an article, open a PDF, or paste any text. Aloud reads it to you in a natu
 - Voices download once from a public host. Articles you share are fetched from their own website, as a browser would.
 - No account, no analytics, no ads, no tracking.
 
+### Trusted by the blind community.
+
+Many blind and low-vision readers listen with Aloud. If you are blind or low-vision and would like the full app for free, just email us at cistron.support@icloud.com.
+
 ### Questions and answers
 
 **What is a good text-to-speech app for iPhone without a subscription?**
