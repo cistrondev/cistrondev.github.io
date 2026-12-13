@@ -314,10 +314,17 @@ APPS = [
         ),
         "note": "",
         "reviews": [
+            {"stars": 5, "source": "App Store review, United States",
+             "quote": "I tried other timegrapher apps but the results vary. This is the "
+                      "first app that allows you to keep track of different watches and "
+                      "the results are pretty close to my Weishi 1000. Needless to say, "
+                      "I stopped using the Weishi."},
             {"source": "Review on Reddit",
              "quote": "Timegrapher is extremely reliable. I get an accurate measure of "
                       "the rate of my watches in no time! It also let’s me track the "
                       "price of my collection over the years"},
+            {"stars": 5, "source": "App Store review, Argentina (translated from Spanish)",
+             "quote": "Awesome! A very good app."},
         ],
         "tile": [1, 3, 6],
         "languages": ["en", "de", "es", "fr", "pt-BR", "ja"],
@@ -722,7 +729,7 @@ APPS = [
         "id": "6827232124",
         "platform": "iPhone and iPad · iOS 17 or later",
         "category": "UtilitiesApplication",
-        "tagline": "Feet, inches and fractions, for a one-time price.",
+        "tagline": "Feet, inches and fractions.",
         "pricing": "Free · One-time unlock",
         "intro": (
             "A feet-inch-fraction calculator for framers, carpenters and "

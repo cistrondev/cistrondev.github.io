@@ -468,7 +468,7 @@ Facebook lets you download a copy of your friends list, with the date each frien
 
 Page: https://cistrondev.github.io/pedometer/
 Price: Free
-App Store rating: 4.6 out of 5
+App Store rating: 4.7 out of 5
 Runs on: iPhone · iOS 17 or later
 App Store: https://apps.apple.com/app/id6822166433
 Privacy policy: https://cistrondev.github.io/pedometer/privacy/
