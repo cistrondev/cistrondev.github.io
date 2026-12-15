@@ -73,7 +73,7 @@ L = {
         "access": (
             "Bedienungshilfen",
             "Die Blinden-Community vertraut Aloud.",
-            "Viele blinde und sehbehinderte Menschen hören mit Aloud. Wenn du blind oder sehbehindert bist und die Vollversion kostenlos haben möchtest, schreib uns einfach an cistron.support@icloud.com.",
+            "Viele blinde und sehbehinderte Menschen hören mit Aloud.",
         ),
         "shots": [
             "Alles, was du lesen kannst, liest es dir vor. Artikel, PDFs und Notizen, gesprochen von einer natürlichen Stimme, Satz für Satz.",

@@ -73,7 +73,7 @@ L = {
         "access": (
             "Accessibilità",
             "La comunità dei non vedenti si fida di Aloud.",
-            "Molte persone non vedenti e ipovedenti ascoltano con Aloud. Se sei non vedente o ipovedente e vuoi l'app completa gratis, scrivici a cistron.support@icloud.com.",
+            "Molte persone non vedenti e ipovedenti ascoltano con Aloud.",
         ),
         "shots": [
             "Tutto ciò che puoi leggere, lo legge per te. Articoli, PDF e appunti, letti da una voce naturale, frase per frase.",

@@ -74,7 +74,7 @@ L = {
         "access": (
             "Accessibilité",
             "La communauté aveugle fait confiance à Aloud.",
-            "De nombreuses personnes aveugles ou malvoyantes écoutent avec Aloud. Si vous êtes aveugle ou malvoyant et souhaitez l'app complète gratuitement, écrivez-nous simplement à cistron.support@icloud.com.",
+            "De nombreuses personnes aveugles ou malvoyantes écoutent avec Aloud.",
         ),
         "shots": [
             "Tout ce qui se lit, Aloud vous le lit. Articles, PDF et notes, lus d'une voix naturelle, phrase après phrase.",
