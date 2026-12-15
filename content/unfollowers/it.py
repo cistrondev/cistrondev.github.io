@@ -34,7 +34,7 @@ L = {
     "page": {
         "shots_dir": "it",
         "tagline": "Scopri chi ha smesso di seguirti su Instagram, senza login.",
-        "pricing": "Gratis · Sblocco una tantum",
+        "pricing": "Gratis",
         "intro": (
             "Instagram non ti dice chi ha smesso di seguirti. Il tuo export di dati sì.",
             "Unfollowers legge l'export ufficiale che scarichi tu stesso da Instagram e ti "
@@ -84,8 +84,8 @@ L = {
             "autorizzate nel tuo account lo mette a rischio. Chi le usa spesso racconta di "
             "account bloccati, sospesi o con azioni bloccate. Unfollowers non ti chiede mai "
             "la password e non accede mai al tuo account. Legge l'export di dati che ti dà "
-            "Instagram stesso. E non c'è abbonamento: un solo acquisto facoltativo sblocca "
-            "tutto.",
+            "Instagram stesso. E non c'è abbonamento, e per ora tutto nell'app è "
+            "gratis.",
         ),
         "shots": [
             "Ti diciamo cosa Instagram non ti dice: chi non ti ricambia il follow, chi ti "
@@ -163,9 +163,9 @@ L = {
             "data più recente.",
         ]),
         ("Unfollowers è gratis?", [
-            "Scaricare Unfollowers è gratis. La versione gratuita mostra i tuoi follower, gli "
+            "Sì, Unfollowers è gratis. Senza lo sblocco mostra i tuoi follower, gli "
             "account che segui, chi non ricambia il follow, chi non ricambi tu e i tuoi "
-            "mutuals, compreso chi ha seguito prima. Un solo acquisto sblocca tutto il "
+            "mutuals, compreso chi ha seguito prima. Lo sblocco, che per ora è gratis, apre tutto il "
             "resto, comprese le liste di chi ha smesso di seguirti e di chi probabilmente ti "
             "ha bloccato. Non c'è abbonamento. L'app funziona su iPhone con iOS 17 o versioni "
             "successive.",

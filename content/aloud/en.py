@@ -31,7 +31,7 @@ L = {
     "faq": [
         ("What is a good text-to-speech app for iPhone without a subscription?", [
             "Aloud reads articles, PDFs, EPUB books and any text aloud in a natural voice. "
-            "It is free to download, and one in-app purchase removes the limit for good. "
+            "It is free right now, with no limits: the unlock in the app costs nothing. "
             "There is no subscription and nothing renews.",
             "The voices are made on your iPhone or iPad, so what you read is never "
             "uploaded to be spoken, and Aloud keeps reading without an internet "
@@ -88,8 +88,8 @@ L = {
         ]),
         ("Is Aloud free?", [
             "Aloud is free to download, with every voice and feature. The free shelf holds "
-            "three pieces at a time. A one-time purchase, **Unlock Aloud**, removes the "
-            "limit. There is no subscription. [See it on the App Store](store).",
+            "three pieces at a time, and **Unlock Aloud** removes the limit. Right now "
+            "the unlock is free. There is no subscription. [See it on the App Store](store).",
         ]),
         ("Can I bring my reading list from Pocket or Instapaper?", [
             "Yes. Export your saves from Instapaper, Raindrop or your browser's bookmarks, "
@@ -97,7 +97,7 @@ L = {
             "from Pocket before it closed in 2025 works too. A ZIP file can go in as it "
             "is, without unzipping. Aloud queues every link and "
             "fetches the articles one by one. The free shelf holds three pieces, and the "
-            "rest wait until you unlock Aloud or remove a piece.",
+            "rest wait until you unlock Aloud (free right now) or remove a piece.",
         ]),
         ("Does Aloud upload my documents?", [
             "No. Speech is made on your iPhone. Aloud downloads each voice once from a "
@@ -164,13 +164,13 @@ L = {
             ("Your reading list",
              "Saves from Instapaper, Raindrop, browser bookmarks or an old Pocket export "
              "come in through **Settings** › **Import from a file**, zipped or not."),
-            ("Free to try",
-             "The free shelf holds three pieces. One purchase removes the limit, and there "
-             "is no subscription."),
+            ("Free",
+             "The free shelf holds three pieces. Unlock Aloud removes the limit and is free "
+             "right now. There is no subscription."),
         ],
         "updated": "Written for Aloud 3.4, November 2026.",
         "cta_title": "Listen to your reading list",
         "cta_text": "Aloud reads articles, PDFs and EPUB books in a natural voice made on "
-                    "your iPhone. It works offline, and you pay once, with no subscription.",
+                    "your iPhone. It works offline, and it is free, with no subscription.",
     },
 }

@@ -36,7 +36,7 @@ L = {
     "page": {
         "shots_dir": "de",
         "tagline": "Sieh, wer dir auf Instagram entfolgt ist, ganz ohne Login.",
-        "pricing": "Kostenlos · Einmalig freischalten",
+        "pricing": "Kostenlos",
         "intro": (
             "Instagram sagt dir nicht, wer dir entfolgt ist. Dein eigener Datenexport schon.",
             "Unfollowers liest den offiziellen Export, den du selbst bei Instagram "
@@ -87,7 +87,7 @@ L = {
             "gesperrten oder vorübergehend deaktivierten Konten und blockierten Aktionen. "
             "Unfollowers fragt nie nach deinem Passwort und meldet sich nie in deinem Konto "
             "an. Die App liest den Datenexport, den dir Instagram selbst gibt. Und es gibt "
-            "kein Abo: ein einziger optionaler Kauf schaltet alles frei.",
+            "kein Abo, und im Moment ist alles in der App kostenlos.",
         ),
         "shots": [
             "Wir sagen dir, was Instagram nicht sagt: wer dir nicht zurückfolgt, wer dich "
@@ -165,10 +165,10 @@ L = {
             "erneut gefolgt ist, zählt das neuere Datum.",
         ]),
         ("Ist Unfollowers kostenlos?", [
-            "Der Download von Unfollowers ist kostenlos. Die kostenlose Version zeigt deine "
+            "Ja, Unfollowers ist kostenlos. Ohne die Freischaltung zeigt die App deine "
             "Follower, deine Gefolgt-Konten, wer dir nicht zurückfolgt, wem du nicht "
-            "zurückfolgst und deine Mutuals, mit der Angabe, wer zuerst gefolgt ist. Ein "
-            "einmaliger Kauf schaltet alles andere frei, auch die Listen, wer dir entfolgt ist "
+            "zurückfolgst und deine Mutuals, mit der Angabe, wer zuerst gefolgt ist. Die "
+            "Freischaltung, die im Moment kostenlos ist, öffnet alles andere, auch die Listen, wer dir entfolgt ist "
             "und wer dich wohl blockiert hat. Es gibt kein Abo. Die App läuft auf dem iPhone "
             "mit iOS 17 oder neuer.",
         ]),

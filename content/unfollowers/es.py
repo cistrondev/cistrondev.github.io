@@ -34,7 +34,7 @@ L = {
     "page": {
         "shots_dir": "es",
         "tagline": "Mira quién dejó de seguirte en Instagram, sin login.",
-        "pricing": "Gratis · Desbloqueo único",
+        "pricing": "Gratis",
         "intro": (
             "Instagram no te dice quién dejó de seguirte. Tu propio export de datos sí.",
             "Unfollowers lee el export oficial que tú mismo descargas de Instagram y te "
@@ -87,8 +87,8 @@ L = {
             "no autorizadas en tu cuenta la pone en riesgo. Quienes las usan a menudo cuentan "
             "que su cuenta acabó bloqueada, suspendida o con acciones bloqueadas. Unfollowers "
             "nunca te pide la contraseña y nunca inicia sesión en tu cuenta. Lee el export de "
-            "datos que te da el propio Instagram. Y no hay suscripción: una única compra "
-            "opcional lo desbloquea todo.",
+            "datos que te da el propio Instagram. Y no hay suscripción, y ahora mismo todo "
+            "en la app es gratis.",
         ),
         "shots": [
             "Te decimos lo que Instagram no te dice: quién no te sigue de vuelta, quién "
@@ -164,10 +164,10 @@ L = {
             "reciente.",
         ]),
         ("¿Unfollowers es gratis?", [
-            "Descargar Unfollowers es gratis. La versión gratuita muestra tus seguidores, "
+            "Sí, Unfollowers es gratis. Sin el desbloqueo muestra tus seguidores, "
             "las cuentas que sigues, quién no te sigue de vuelta, a quién no sigues tú de "
-            "vuelta y tus mutuos, incluido quién siguió primero. Una única compra "
-            "desbloquea todo lo demás, incluidas las listas de quién dejó de seguirte y de "
+            "vuelta y tus mutuos, incluido quién siguió primero. El desbloqueo, que ahora mismo "
+            "es gratis, abre todo lo demás, incluidas las listas de quién dejó de seguirte y de "
             "quién probablemente te bloqueó. No hay suscripción. La app funciona en iPhone "
             "con iOS 17 o posterior.",
         ]),

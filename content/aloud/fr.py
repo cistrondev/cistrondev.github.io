@@ -23,7 +23,7 @@ L = {
         "video": None,   # the film is in English; it stays on the English page
         "shots_dir": "fr",
         "tagline": "Tout ce qui se lit, lu à voix haute.",
-        "pricing": "Essai gratuit · Achat unique",
+        "pricing": "Gratuit",
         "platform": "iPhone et iPad · iOS 17 ou version ultérieure",
         "intro": (
             "Partagez un article, ouvrez un PDF ou collez n'importe quel texte.",
@@ -69,7 +69,7 @@ L = {
             "d'abord, et leurs formules premium peuvent coûter 139 $ par an, ou 29 $ par "
             "mois, soit près de 350 $ par an. Aloud crée chaque voix directement sur votre "
             "iPhone : ce que vous lisez n'est jamais envoyé nulle part pour être lu. Et il "
-            "n'y a pas d'abonnement : un seul achat facultatif, à vous pour toujours.",
+            "n'y a pas d'abonnement, et toute l'app est gratuite en ce moment.",
         ),
         "access": (
             "Accessibilité",
@@ -105,8 +105,8 @@ L = {
     "faq": [
         ("Quelle app de synthèse vocale pour iPhone sans abonnement ?", [
             "Aloud lit à voix haute les articles, les PDF, les livres EPUB et n'importe quel "
-            "texte, d'une voix naturelle. L'app est gratuite, et un seul achat intégré lève "
-            "la limite pour toujours. Il n'y a pas d'abonnement et rien ne se renouvelle.",
+            "texte, d'une voix naturelle. L'app est gratuite en ce moment, sans limite : le "
+            "déverrouillage dans l'app ne coûte rien. Il n'y a pas d'abonnement et rien ne se renouvelle.",
             "Les voix sont créées sur votre iPhone ou iPad : ce que vous lisez n'est jamais "
             "envoyé pour être lu, et Aloud continue de lire sans connexion. Aucun compte, "
             "aucune pub, aucun pistage.",
@@ -165,9 +165,9 @@ L = {
         ]),
         ("Aloud est-il gratuit ?", [
             "Aloud est gratuit, avec toutes les voix et toutes les fonctions. L'étagère "
-            "gratuite contient trois textes à la fois. Un achat unique, **Déverrouiller "
-            "Aloud**, lève la limite. Il n'y a pas d'abonnement. [Voir sur l'App "
-            "Store](store).",
+            "gratuite contient trois textes à la fois, et **Déverrouiller Aloud** lève "
+            "la limite. En ce moment, le déverrouillage est gratuit. Il n'y a pas "
+            "d'abonnement. [Voir sur l'App Store](store).",
         ]),
         ("Puis-je importer ma liste de lecture depuis Pocket ou Instapaper ?", [
             "Oui. Exportez vos liens depuis Instapaper, Raindrop ou les favoris de votre "
@@ -176,7 +176,7 @@ L = {
             "en 2025 fonctionne aussi. Un fichier ZIP s'importe tel quel, sans le "
             "décompresser. Aloud met chaque lien en file d'attente et récupère "
             "les articles un par un. L'étagère gratuite contient trois textes, et les autres "
-            "attendent que vous déverrouilliez Aloud ou que vous retiriez un texte.",
+            "attendent que vous déverrouilliez Aloud (gratuit en ce moment) ou que vous retiriez un texte.",
         ]),
         ("Aloud envoie-t-il mes documents ?", [
             "Non. La voix est créée sur votre iPhone. Aloud télécharge chaque voix une fois "
@@ -250,14 +250,14 @@ L = {
              "Les liens d'Instapaper, de Raindrop, des favoris du navigateur ou d'un ancien "
              "export Pocket arrivent par **Réglages** › **Importer depuis un fichier**, "
              "même dans un fichier ZIP."),
-            ("Essai gratuit",
-             "L'étagère gratuite contient trois textes. Un seul achat lève la limite, et il "
-             "n'y a pas d'abonnement."),
+            ("Gratuit",
+             "L'étagère gratuite contient trois textes. Déverrouiller Aloud lève la limite et "
+             "est gratuit en ce moment. Il n'y a pas d'abonnement."),
         ],
         "updated": "Rédigé pour Aloud 3.4, novembre 2026.",
         "cta_title": "Écoutez votre liste de lecture",
         "cta_text": "Aloud lit les articles, les PDF et les livres EPUB d'une voix naturelle "
-                    "créée sur votre iPhone. Il fonctionne hors ligne, et vous payez une seule "
-                    "fois, sans abonnement.",
+                    "créée sur votre iPhone. Il fonctionne hors ligne, et il est gratuit, "
+                    "sans abonnement.",
     },
 }

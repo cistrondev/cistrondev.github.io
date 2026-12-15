@@ -37,7 +37,7 @@ L = {
     },
     "page": {
         "tagline": "Zobacz, kto przestał cię obserwować na Instagramie, bez logowania.",
-        "pricing": "Za darmo · Jednorazowy zakup",
+        "pricing": "Za darmo",
         "intro": (
             "Instagram nie pokazuje, kto przestał cię obserwować. Pokazuje to plik z danymi, "
             "który pobierasz z Instagrama.",
@@ -83,8 +83,8 @@ L = {
             "nieautoryzowanym aplikacjom naraża konto. Osoby, które regularnie z nich "
             "korzystają, piszą o zablokowanych, zawieszonych i ograniczonych kontach. "
             "Unfollowers nigdy nie prosi o hasło i nie loguje się na twoje konto. Odczytuje "
-            "eksport danych, który Instagram daje tobie. Nie ma subskrypcji: jeden "
-            "opcjonalny zakup odblokowuje wszystko.",
+            "eksport danych, który Instagram daje tobie. Nie ma subskrypcji, a teraz "
+            "cała aplikacja jest za darmo.",
         ),
         "shots": [
             "Mówimy ci to, czego nie mówi Instagram: kto nie obserwuje cię nawzajem, kto prawdopodobnie cię zablokował, kto przestał cię obserwować, kto usunął konto, czyje relacje lubisz najbardziej i kto nigdy nie zaakceptował twojej prośby o obserwowanie.",
@@ -144,10 +144,10 @@ L = {
             "Dla każdej osoby, z którą obserwujecie się nawzajem, aplikacja porównuje datę, od której ta osoba obserwuje ciebie, z datą, od której ty obserwujesz ją. Lista MUTUALS, która jest darmowa, pokazuje, kto zaczął pierwszy i ile czasu zajęło drugiej osobie odwzajemnienie. Po odblokowaniu aplikacji zakładka STATS pokazuje podział także na wykresie. Jeśli ktoś przestał obserwować i zaczął znowu, liczy się nowsza data.",
         ]),
         ("Czy Unfollowers jest za darmo?", [
-            "Unfollowers można pobrać za darmo. Wersja darmowa pokazuje twoich obserwujących, "
+            "Tak, Unfollowers jest za darmo. Bez odblokowania pokazuje twoich obserwujących, "
             "obserwowanych, kto nie obserwuje cię nawzajem, kogo ty nie obserwujesz nawzajem "
             "i wzajemne obserwowanie, z informacją, kto zaczął pierwszy. "
-            "Jednorazowy zakup odblokowuje całą resztę, w tym listy osób, które przestały "
+            "Odblokowanie, które teraz jest za darmo, otwiera całą resztę, w tym listy osób, które przestały "
             "cię obserwować i które prawdopodobnie cię zablokowały. Nie ma subskrypcji. "
             "Aplikacja działa na iPhonie z iOS 17 lub nowszym i jest w języku angielskim.",
         ]),

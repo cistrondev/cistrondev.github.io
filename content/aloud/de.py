@@ -23,7 +23,7 @@ L = {
         "video": None,   # the film is in English; it stays on the English page
         "shots_dir": "de",
         "tagline": "Alles, was du lesen kannst, vorgelesen.",
-        "pricing": "Kostenlos testen · Einmalig freischalten",
+        "pricing": "Kostenlos",
         "platform": "iPhone und iPad · iOS 17 oder neuer",
         "intro": (
             "Teile einen Artikel, öffne ein PDF oder setz einen Text ein.",
@@ -67,8 +67,8 @@ L = {
             "Artikel und Dokumente, die du hörst, werden also zuerst dorthin hochgeladen, "
             "und ihre Premium-Abos kosten bis zu 139 $ im Jahr oder 29 $ im Monat, fast "
             "350 $ im Jahr. Aloud erzeugt jede Stimme direkt auf deinem iPhone. Was du "
-            "liest, wird zum Vorlesen nirgendwohin geschickt. Und es gibt kein Abo: ein "
-            "einziger optionaler Kauf, der dir für immer gehört.",
+            "liest, wird zum Vorlesen nirgendwohin geschickt. Und es gibt kein Abo, und "
+            "die ganze App ist im Moment kostenlos.",
         ),
         "access": (
             "Bedienungshilfen",
@@ -104,8 +104,8 @@ L = {
     "faq": [
         ("Welche Vorlese-App fürs iPhone gibt es ohne Abo?", [
             "Aloud liest Artikel, PDFs, EPUB-Bücher und jeden Text mit einer natürlichen "
-            "Stimme vor. Die App ist kostenlos, und ein einziger In-App-Kauf hebt das Limit "
-            "für immer auf. Es gibt kein Abo, und nichts verlängert sich.",
+            "Stimme vor. Die App ist im Moment kostenlos und ohne Limit: Die Freischaltung "
+            "in der App kostet nichts. Es gibt kein Abo, und nichts verlängert sich.",
             "Die Stimmen entstehen auf deinem iPhone oder iPad. Was du liest, wird also nie "
             "zum Vorlesen hochgeladen, und Aloud liest auch ohne Internet. Es gibt kein "
             "Konto, keine Werbung und kein Tracking.",
@@ -165,9 +165,9 @@ L = {
         ]),
         ("Ist Aloud kostenlos?", [
             "Aloud ist kostenlos, mit allen Stimmen und Funktionen. Im kostenlosen Regal "
-            "haben drei Texte gleichzeitig Platz. Ein einmaliger Kauf, **Aloud "
-            "freischalten**, hebt das Limit auf. Es gibt kein Abo. [Im App Store "
-            "ansehen](store).",
+            "haben drei Texte gleichzeitig Platz, und **Aloud freischalten** hebt "
+            "das Limit auf. Im Moment ist die Freischaltung kostenlos. Es gibt kein Abo. "
+            "[Im App Store ansehen](store).",
         ]),
         ("Kann ich meine Leseliste aus Pocket oder Instapaper mitnehmen?", [
             "Ja. Exportiere deine gespeicherten Links aus Instapaper, Raindrop oder den "
@@ -177,7 +177,7 @@ L = {
             "so importieren, wie sie ist, ohne sie zu entpacken. Aloud stellt jeden Link "
             "in die Warteschlange und holt die Artikel nacheinander. Im kostenlosen Regal "
             "haben drei Texte Platz, und die übrigen warten, bis du Aloud freischaltest "
-            "oder einen Text entfernst.",
+            "(im Moment kostenlos) oder einen Text entfernst.",
         ]),
         ("Lädt Aloud meine Dokumente hoch?", [
             "Nein. Die Sprache entsteht auf deinem iPhone. Aloud lädt jede Stimme einmal von "
@@ -252,14 +252,14 @@ L = {
              "Gespeicherte Links aus Instapaper, Raindrop, Browser-Lesezeichen oder einem "
              "alten Pocket-Export kommen über **Einstellungen** › **Aus einer Datei "
              "importieren** in die App, auch als ZIP-Datei."),
-            ("Kostenlos testen",
-             "Im kostenlosen Regal haben drei Texte Platz. Ein einziger Kauf hebt das Limit "
-             "auf, und es gibt kein Abo."),
+            ("Kostenlos",
+             "Im kostenlosen Regal haben drei Texte Platz. Aloud freischalten hebt das Limit "
+             "auf und ist im Moment kostenlos. Es gibt kein Abo."),
         ],
         "updated": "Geschrieben für Aloud 3.4, November 2026.",
         "cta_title": "Hör dir deine Leseliste an",
         "cta_text": "Aloud liest Artikel, PDFs und EPUB-Bücher mit einer natürlichen Stimme "
-                    "vor, die auf deinem iPhone entsteht. Es funktioniert offline, und du zahlst "
-                    "einmal, ohne Abo.",
+                    "vor, die auf deinem iPhone entsteht. Es funktioniert offline, und es ist "
+                    "kostenlos, ohne Abo.",
     },
 }

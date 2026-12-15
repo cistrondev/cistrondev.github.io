@@ -37,7 +37,7 @@ L = {
     "page": {
         "shots_dir": "pt-BR",
         "tagline": "Veja quem parou de seguir você no Instagram, sem login.",
-        "pricing": "Grátis · Desbloqueio único",
+        "pricing": "Grátis",
         "intro": (
             "O Instagram não mostra quem parou de seguir você. O arquivo de dados que você "
             "baixa do Instagram mostra.",
@@ -89,8 +89,8 @@ L = {
             "entrar na sua conta coloca a conta em risco. Quem usa esses apps com frequência "
             "relata contas travadas, suspensas ou com ações bloqueadas. O Unfollowers nunca "
             "pede a sua senha e nunca entra na sua conta. Ele lê a exportação de dados que o "
-            "próprio Instagram dá a você. E não tem assinatura: uma compra única e opcional "
-            "desbloqueia tudo.",
+            "próprio Instagram dá a você. E não tem assinatura, e agora tudo no app é "
+            "grátis.",
         ),
         "shots": [
             "A gente conta o que o Instagram não conta: quem não te segue de volta, quem "
@@ -166,10 +166,10 @@ L = {
             "alguém deixou de seguir e seguiu de novo, vale a data mais recente.",
         ]),
         ("O Unfollowers é grátis?", [
-            "O download do Unfollowers é grátis. A versão grátis mostra os seus seguidores, "
+            "Sim, o Unfollowers é grátis. Sem o desbloqueio, ele mostra os seus seguidores, "
             "as contas que você segue, quem não segue você de volta, quem você não segue de "
-            "volta e os seus mútuos, incluindo quem seguiu primeiro. Uma compra única "
-            "desbloqueia todo o resto, incluindo as listas de quem parou de seguir você e "
+            "volta e os seus mútuos, incluindo quem seguiu primeiro. O desbloqueio, que agora é grátis, "
+            "abre todo o resto, incluindo as listas de quem parou de seguir você e "
             "de quem provavelmente bloqueou você. Não tem assinatura. O app funciona no "
             "iPhone com iOS 17 ou posterior.",
         ]),

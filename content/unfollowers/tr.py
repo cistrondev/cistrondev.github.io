@@ -37,7 +37,7 @@ L = {
     "page": {
         "shots_dir": "tr",
         "tagline": "Instagram'da seni kimin takipten çıktığını gör, giriş yapmadan.",
-        "pricing": "Ücretsiz · Tek seferlik kilit açma",
+        "pricing": "Ücretsiz",
         "intro": (
             "Instagram, seni kimin takipten çıktığını göstermez. Instagram'dan indirdiğin "
             "veri dosyası gösterir.",
@@ -83,8 +83,8 @@ L = {
             "hesabını riske attığı konusunda uyarır. Bu uygulamaları düzenli kullananlar "
             "kilitlenen, askıya alınan ya da işlem engeli alan hesaplardan bahsediyor. "
             "Unfollowers şifreni asla istemez ve hesabına asla giriş yapmaz. Instagram'ın "
-            "sana verdiği veri dışa aktarımını okur. Abonelik yoktur: isteğe bağlı tek bir "
-            "satın alma her şeyin kilidini açar.",
+            "sana verdiği veri dışa aktarımını okur. Abonelik yoktur ve şu anda uygulamadaki her şey "
+            "ücretsizdir.",
         ),
         "shots": [
             "Instagram'ın söylemediğini biz söyleriz: seni geri takip etmeyenler, muhtemelen seni engelleyenler, seni takipten çıkanlar, hesabını silenler, hikayelerine en çok tepki verdiklerin ve takip isteğini hiç kabul etmeyenler.",
@@ -143,11 +143,11 @@ L = {
             "Her karşılıklı takip için uygulama, onun seni takip ettiği tarihle senin onu takip ettiğin tarihi karşılaştırır. Ücretsiz olan KARŞILIKLI listesi, kimin önce takip ettiğini ve diğerinin geri takip etmesinin ne kadar sürdüğünü gösterir. Kilit açıldıktan sonra İSTATİSTİK sekmesi dağılımı grafikle de gösterir. Biri takibi bırakıp yeniden takip ettiyse daha yeni olan tarih sayılır.",
         ]),
         ("Unfollowers ücretsiz mi?", [
-            "Unfollowers'ı indirmek ücretsizdir. Ücretsiz sürüm, takipçilerini, takip "
+            "Evet, Unfollowers ücretsizdir. Kilit açılmadan önce takipçilerini, takip "
             "ettiğin hesapları, seni geri takip etmeyenleri, senin geri takip etmediklerini "
             "ve karşılıklı takipleri, kimin önce takip ettiğiyle birlikte gösterir. "
-            "Tek seferlik bir satın alma, seni takipten çıkanlar ve muhtemelen seni "
-            "engelleyenler listeleri dahil geri kalan her şeyin kilidini açar. Abonelik "
+            "Şu anda ücretsiz olan kilit açma, seni takipten çıkanlar ve muhtemelen seni "
+            "engelleyenler listeleri dahil geri kalan her şeyi açar. Abonelik "
             "yoktur. Uygulama, iOS 17 veya üzeri yüklü iPhone'da çalışır.",
         ]),
         ("iPhone'umdan bir şey çıkıyor mu?", [

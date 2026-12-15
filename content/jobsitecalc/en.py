@@ -17,11 +17,11 @@ L = {
     },
     "guide_link": "How to lay out a stair with Jobsite Calc",
     "faq": [
-        ("Is Jobsite Calc a one-time purchase?", [
-            "Yes. The app is free to download: the calculator, the conversions and the "
-            "tape cost nothing. One in-app purchase unlocks the tools, which are stairs, "
-            "rafters, roof, concrete, materials and angles. There is no subscription and "
-            "nothing renews. The unlock is shared with your family through Family Sharing.",
+        ("Is Jobsite Calc free?", [
+            "Yes. The calculator, the conversions and the tape cost nothing. The tools, "
+            "which are stairs, rafters, roof, concrete, materials and angles, open with one "
+            "unlock in the app, and right now that unlock is free. There is no subscription "
+            "and nothing renews. The unlock is shared with your family through Family Sharing.",
         ]),
         ("How do I enter feet, inches and fractions?", [
             "Type 12, Feet, 3, Inch, 1, /, 2 and the display reads 12' 3-1/2\". A number "
@@ -55,7 +55,7 @@ L = {
         ]),
         ("Does anything leave my iPhone?", [
             "No. The app has no network code and makes no network connections. There is "
-            "no account, no analytics and no ads. The one purchase goes through the App "
+            "no account, no analytics and no ads. The free unlock goes through the App "
             "Store, and Apple handles it. [Privacy policy](privacy).",
         ]),
     ],

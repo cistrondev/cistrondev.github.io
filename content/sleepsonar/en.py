@@ -16,9 +16,9 @@ L = {
             "morning you see how long you snored and can play the clips. Sleep Sonar is coming soon to the App Store.",
         ]),
         ("Is Sleep Sonar free?", [
-            "Yes. Sleep Sonar is free and keeps your last seven nights open. Sleep Sonar Plus, a one-time purchase, "
+            "Yes. Sleep Sonar keeps your last seven nights open, and Sleep Sonar Plus, which is free right now, "
             "opens every night you record, with its report and its clips. Nights older than a week stay on your "
-            "iPhone until you delete them, so Plus also opens the ones you recorded before buying it. There is no "
+            "iPhone until you delete them, so Plus also opens the ones you recorded before you got it. There is no "
             "subscription.",
         ]),
         ("Does it work if I don't snore?", [
@@ -53,7 +53,7 @@ L = {
             "see many pauses on most nights, or someone has noticed you stop breathing in your sleep, talk to a doctor.",
         ]),
         ("Does Sleep Sonar upload anything?", [
-            "No. Its only connection is the App Store, for the optional Sleep Sonar Plus purchase. The sonar, the sound "
+            "No. Its only connection is the App Store, for the free Sleep Sonar Plus unlock. The sonar, the sound "
             "recognition and every report run on "
             "your iPhone, and deleting the app deletes everything it saved. [Privacy policy](privacy).",
         ]),

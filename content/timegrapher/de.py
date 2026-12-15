@@ -24,7 +24,7 @@ L = {
     "page": {
         "shots_dir": "de",
         "tagline": "Die Zeitwaage eines Uhrmachers, in Ihrem iPhone.",
-        "pricing": "Erste Uhr kostenlos · Pro einmalig freischalten",
+        "pricing": "Kostenlos",
         "intro": (
             "Gangabweichung, Amplitude und Abfallfehler in etwa dreißig Sekunden.",
             "Timegrapher hört Ihre mechanische Uhr über das Mikrofon des iPhones ab und "
@@ -107,7 +107,7 @@ L = {
             "die Gangabweichung (Sekunden Vor- oder Nachgang pro Tag), die Amplitude (wie "
             "weit die Unruh ausschwingt) und den Abfallfehler (den Unterschied zwischen Tic "
             "und Tac).",
-            "Das funktioniert mit Automatik- und Handaufzugsuhren. Die erste Uhr ist "
+            "Das funktioniert mit Automatik- und Handaufzugsuhren. Es ist im Moment "
             "kostenlos, und es gibt kein Abo. [Im App Store ansehen](store).",
         ]),
         ("Wie messe ich meine Uhr mit Timegrapher?", [
@@ -216,10 +216,9 @@ L = {
             "Tage, an denen Sie sie getragen haben, bleiben im Kalender.",
         ]),
         ("Ist Timegrapher kostenlos?", [
-            "Ihre erste Uhr ist für immer kostenlos, mit allen Messungen. **Timegrapher Pro** "
-            "ist ein einmaliger Kauf und hebt die Grenze bei der Zahl der Uhren auf. Es gibt "
-            "kein Abo, und Käufe lassen sich auf jedem Gerät mit demselben Apple Account "
-            "wiederherstellen.",
+            "Ja. Alle Messungen sind kostenlos, und auch **Timegrapher Pro**, das die Grenze "
+            "bei der Zahl der Uhren aufhebt, ist im Moment kostenlos. Es gibt kein Abo, und "
+            "Pro lässt sich auf jedem Gerät mit demselben Apple Account wiederherstellen.",
         ]),
         ("Nimmt Timegrapher meinen Ton auf?", [
             "Nein. Der Ton wird live ausgewertet und nie aufgezeichnet, gespeichert oder "
@@ -250,7 +249,7 @@ L = {
         ],
         "steps": [
             ("Timegrapher laden",
-             "Laden Sie [Timegrapher im App Store](store). Ihre erste Uhr ist kostenlos. "
+             "Laden Sie [Timegrapher im App Store](store). Es ist kostenlos. "
              "Erlauben Sie den Zugriff auf das Mikrofon, wenn die App fragt."),
             ("Die Uhr aufziehen",
              "Ziehen Sie eine Handaufzugsuhr ganz auf, oder tragen Sie eine Automatikuhr "
@@ -300,13 +299,13 @@ L = {
             ("Was sie wert ist",
              "Die Preisabfrage holt aktuelle Chrono24-Angebotspreise für Ihre genaue "
              "Referenz und speichert den Median."),
-            ("Einmal zahlen",
-             "Die erste Uhr ist kostenlos. Timegrapher Pro schaltet unbegrenzt viele Uhren "
-             "mit einer einzigen Zahlung frei, ohne Abo."),
+            ("Kostenlos",
+             "Timegrapher Pro schaltet unbegrenzt viele Uhren frei und ist im Moment "
+             "kostenlos. Es gibt kein Abo."),
         ],
         "updated": "Geschrieben für Timegrapher 2.15, November 2026.",
         "cta_title": "Messen Sie Ihre Uhr noch heute",
         "cta_text": "Gangabweichung, Amplitude und Abfallfehler in 30 Sekunden, mit dem "
-                    "iPhone, das Sie schon haben. Erste Uhr kostenlos, kein Abo.",
+                    "iPhone, das Sie schon haben. Kostenlos, kein Abo.",
     },
 }

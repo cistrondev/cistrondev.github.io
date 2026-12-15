@@ -5,7 +5,7 @@
 ## Aloud — Text to Speech Reader
 
 Page: https://cistrondev.github.io/aloud/
-Price: Free to try · One-time unlock
+Price: Free
 App Store rating: 5.0 out of 5
 Runs on: iPhone and iPad · iOS 17 or later
 App Store: https://apps.apple.com/app/id6795773116
@@ -38,7 +38,7 @@ Many blind and low-vision readers listen with Aloud. If you are blind or low-vis
 
 **What is a good text-to-speech app for iPhone without a subscription?**
 
-Aloud reads articles, PDFs, EPUB books and any text aloud in a natural voice. It is free to download, and one in-app purchase removes the limit for good. There is no subscription and nothing renews.
+Aloud reads articles, PDFs, EPUB books and any text aloud in a natural voice. It is free right now, with no limits: the unlock in the app costs nothing. There is no subscription and nothing renews.
 
 The voices are made on your iPhone or iPad, so what you read is never uploaded to be spoken, and Aloud keeps reading without an internet connection. There is no account, no ads and no tracking.
 
@@ -78,11 +78,11 @@ From 0.5× to 3×, without the chipmunk sound. Shorten pauses trims the silence 
 
 **Is Aloud free?**
 
-Aloud is free to download, with every voice and feature. The free shelf holds three pieces at a time. A one-time purchase, Unlock Aloud, removes the limit. There is no subscription. See it on the App Store.
+Aloud is free to download, with every voice and feature. The free shelf holds three pieces at a time, and Unlock Aloud removes the limit. Right now the unlock is free. There is no subscription. See it on the App Store.
 
 **Can I bring my reading list from Pocket or Instapaper?**
 
-Yes. Export your saves from Instapaper, Raindrop or your browser's bookmarks, then in Aloud open Settings › Import from a file. An export you saved from Pocket before it closed in 2025 works too. A ZIP file can go in as it is, without unzipping. Aloud queues every link and fetches the articles one by one. The free shelf holds three pieces, and the rest wait until you unlock Aloud or remove a piece.
+Yes. Export your saves from Instapaper, Raindrop or your browser's bookmarks, then in Aloud open Settings › Import from a file. An export you saved from Pocket before it closed in 2025 works too. A ZIP file can go in as it is, without unzipping. Aloud queues every link and fetches the articles one by one. The free shelf holds three pieces, and the rest wait until you unlock Aloud (free right now) or remove a piece.
 
 **Does Aloud upload my documents?**
 
@@ -167,7 +167,7 @@ No. LifeTrends describes patterns in measurements you have already recorded. It 
 ## Timegrapher — Watch Accuracy
 
 Page: https://cistrondev.github.io/timegrapher/
-Price: First watch free · One-time Pro unlock
+Price: Free
 App Store rating: 4.9 out of 5
 Runs on: iPhone · iOS 17 or later
 App Store: https://apps.apple.com/app/id6788081843
@@ -203,7 +203,7 @@ Rate, amplitude, and beat error in about thirty seconds. Timegrapher listens to 
 
 Yes. Timegrapher listens to the watch through the iPhone's own microphone and works like a watchmaker's timing machine. In about 30 seconds it shows the rate (seconds gained or lost per day), the amplitude (how far the balance wheel swings) and the beat error (the difference between tick and tock).
 
-It works with automatic and hand-wound watches. The first watch is free, and there is no subscription. See it on the App Store.
+It works with automatic and hand-wound watches. It is free right now, and there is no subscription. See it on the App Store.
 
 **How do I measure my watch with Timegrapher?**
 
@@ -266,7 +266,7 @@ Swiping left no longer deletes a watch. To delete one, open it, tap Edit and tap
 
 **Is Timegrapher free?**
 
-Your first watch is free for good, with every measurement. Timegrapher Pro is a one-time purchase that removes the limit on watches. There is no subscription, and purchases restore on any device with the same Apple Account.
+Yes. Every measurement is free, and Timegrapher Pro, which removes the limit on watches, is free right now too. There is no subscription, and Pro restores on any device with the same Apple Account.
 
 **Does Timegrapher record my audio?**
 
@@ -282,7 +282,7 @@ Guide: https://cistrondev.github.io/timegrapher/check-watch-accuracy/
 
 A timing machine tells you how fast or slow a mechanical watch runs and how healthy its movement is. Timegrapher turns your iPhone into one, using the microphone. A quiet room and firm contact give the steadiest reading.
 
-1. **Install Timegrapher.** Download Timegrapher from the App Store. Your first watch is free. Allow microphone access when it asks.
+1. **Install Timegrapher.** Download Timegrapher from the App Store. It is free. Allow microphone access when it asks.
 2. **Wind the watch.** Give a hand-wound watch a full wind, or wear an automatic for a while first. Amplitude is lower on a watch that is nearly run down.
 3. **Add the watch.** Tap Add watch and enter the brand, reference and movement. Set the Lift angle for your calibre, because the amplitude depends on it. Identify from Photo can suggest the brand and model.
 4. **Find a quiet spot.** A fridge hum or traffic costs accuracy. Take off Bluetooth headphones so the iPhone's own microphone listens.
@@ -295,7 +295,7 @@ A timing machine tells you how fast or slow a mechanical watch runs and how heal
 ## Unfollowers Tracker: No Login
 
 Page: https://cistrondev.github.io/unfollowers/
-Price: Free · One-time unlock
+Price: Free
 App Store rating: 4.8 out of 5
 Runs on: iPhone · iOS 17 or later
 App Store: https://apps.apple.com/app/id6787521130
@@ -365,7 +365,7 @@ For each of your mutuals, the app compares the date they followed you with the d
 
 **Is Unfollowers free?**
 
-Unfollowers is free to download. The free version shows your followers, the accounts you follow, who doesn't follow you back, who you don't follow back, and your mutuals, with who followed first. A one-time purchase unlocks everything else, including the lists of who unfollowed you and who probably blocked you. There is no subscription. The app runs on iPhone with iOS 17 or later.
+Yes. Unfollowers is free. Without the unlock it shows your followers, the accounts you follow, who doesn't follow you back, who you don't follow back, and your mutuals, with who followed first. The unlock, which is free right now, opens everything else, including the lists of who unfollowed you and who probably blocked you. There is no subscription. The app runs on iPhone with iOS 17 or later.
 
 **Does anything leave my iPhone?**
 
@@ -686,14 +686,14 @@ No. Atlas reads the location and date of your photos on the phone, has no accoun
 ## Jobsite Calc: Feet Inch Math
 
 Page: https://cistrondev.github.io/jobsitecalc/
-Price: Free · One-time unlock
+Price: Free
 Runs on: iPhone and iPad · iOS 17 or later
 App Store: https://apps.apple.com/app/id6827232124
 Privacy policy: https://cistrondev.github.io/jobsitecalc/privacy/
-What it sends over the network: No network connections at all. The one purchase goes through the App Store.
+What it sends over the network: No network connections at all. The free unlock goes through the App Store.
 This page in other languages: Español https://cistrondev.github.io/jobsitecalc/es/
 
-A feet-inch-fraction calculator for framers, carpenters and contractors. Type a measurement the way you read it on the tape, see the whole calculation on screen, and lay out stairs, rafters and concrete from it. One purchase unlocks every tool for good, and the app needs no subscription, account or internet.
+A feet-inch-fraction calculator for framers, carpenters and contractors. Type a measurement the way you read it on the tape, see the whole calculation on screen, and lay out stairs, rafters and concrete from it. Every tool is free right now, and the app needs no subscription, account or internet.
 
 ### Features
 
@@ -709,15 +709,15 @@ A feet-inch-fraction calculator for framers, carpenters and contractors. Type a 
 - The app has no network code. Nothing is uploaded.
 - No account, no analytics, no tracking, no ads.
 - Your settings and your tape stay on your iPhone.
-- The one purchase goes through Apple, and the price never renews.
+- Every tool is free right now, and nothing renews.
 
 It has a dark screen, big keys and key clicks for gloves and sunlight, and it works with no signal.
 
 ### Questions and answers
 
-**Is Jobsite Calc a one-time purchase?**
+**Is Jobsite Calc free?**
 
-Yes. The app is free to download: the calculator, the conversions and the tape cost nothing. One in-app purchase unlocks the tools, which are stairs, rafters, roof, concrete, materials and angles. There is no subscription and nothing renews. The unlock is shared with your family through Family Sharing.
+Yes. The calculator, the conversions and the tape cost nothing. The tools, which are stairs, rafters, roof, concrete, materials and angles, open with one unlock in the app, and right now that unlock is free. There is no subscription and nothing renews. The unlock is shared with your family through Family Sharing.
 
 **How do I enter feet, inches and fractions?**
 
@@ -741,7 +741,7 @@ Yes. Turn on the metric keys in Settings for m, cm and mm, enter any mix of unit
 
 **Does anything leave my iPhone?**
 
-No. The app has no network code and makes no network connections. There is no account, no analytics and no ads. The one purchase goes through the App Store, and Apple handles it. Privacy policy.
+No. The app has no network code and makes no network connections. There is no account, no analytics and no ads. The free unlock goes through the App Store, and Apple handles it. Privacy policy.
 
 ### How to lay out a stair stringer: risers, treads and the code check
 
@@ -765,7 +765,7 @@ Page: https://cistrondev.github.io/sleepsonar/
 Price: not released yet
 Runs on: iPhone · iOS 17 or later
 Privacy policy: https://cistrondev.github.io/sleepsonar/privacy/
-What it sends over the network: Nothing about you. The App Store shows the price of Sleep Sonar Plus and handles the purchase.
+What it sends over the network: Nothing about you. The App Store handles the free Sleep Sonar Plus unlock.
 
 Sleep Sonar records your night from the nightstand. It listens for snoring and sleep talk, and follows your breathing with a sonar you can't hear, even if you make no sound. Everything is worked out on your iPhone. There is no account, nothing is uploaded, and the only audio it keeps are short clips of the sounds it recognised.
 
@@ -779,7 +779,7 @@ Sleep Sonar records your night from the nightstand. It listens for snoring and s
 - **Apple Health, if you want.** Turn on Save to Apple Health and each night's time in bed, sleep estimate and breathing rate go into the Health app on your iPhone. The app never reads anything from Health.
 - **Breathing pauses.** Stretches of ten seconds or more without a breath while you lie still are listed for your information. Sleep Sonar is not a medical device and does not diagnose sleep apnea.
 - **A placement check.** Lie down and breathe for 15 seconds: the app says whether it can find your breathing, how far away you are, and what to change if not.
-- **Free for a week of nights.** Sleep Sonar keeps your last seven nights for free. Sleep Sonar Plus, a one-time purchase, opens every night you record. There is no subscription.
+- **Free, with every night open.** Sleep Sonar Plus opens every night you record, and right now it is free. There is no subscription.
 - **A bedside clock on iPhone Duo.** Stand the phone half open on the nightstand. Folded into a tent, the cover screen becomes a large, dim clock with your breathing rate under it; set like a laptop, the clock takes the upright half and the night's details the flat half. The screen stays on, the clock drifts a little each minute to spare the display, and a tap dims it further.
 
 ### Privacy: Nothing leaves your iPhone.
@@ -798,7 +798,7 @@ Yes. Put the phone on the nightstand and start the night. Sleep Sonar listens al
 
 **Is Sleep Sonar free?**
 
-Yes. Sleep Sonar is free and keeps your last seven nights open. Sleep Sonar Plus, a one-time purchase, opens every night you record, with its report and its clips. Nights older than a week stay on your iPhone until you delete them, so Plus also opens the ones you recorded before buying it. There is no subscription.
+Yes. Sleep Sonar keeps your last seven nights open, and Sleep Sonar Plus, which is free right now, opens every night you record, with its report and its clips. Nights older than a week stay on your iPhone until you delete them, so Plus also opens the ones you recorded before you got it. There is no subscription.
 
 **Does it work if I don't snore?**
 
@@ -826,5 +826,5 @@ No. Sleep Sonar is not a medical device. It can show stretches of ten seconds or
 
 **Does Sleep Sonar upload anything?**
 
-No. Its only connection is the App Store, for the optional Sleep Sonar Plus purchase. The sonar, the sound recognition and every report run on your iPhone, and deleting the app deletes everything it saved. Privacy policy.
+No. Its only connection is the App Store, for the free Sleep Sonar Plus unlock. The sonar, the sound recognition and every report run on your iPhone, and deleting the app deletes everything it saved. Privacy policy.
 

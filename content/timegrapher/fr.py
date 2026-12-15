@@ -27,7 +27,7 @@ L = {
     "page": {
         "shots_dir": "fr",
         "tagline": "Le chronocomparateur de l'horloger, dans votre iPhone.",
-        "pricing": "Première montre gratuite · Pro en achat unique",
+        "pricing": "Gratuit",
         "intro": (
             "Marche, amplitude et erreur de repère en une trentaine de secondes.",
             "Timegrapher écoute votre montre mécanique avec le microphone de l'iPhone, "
@@ -112,8 +112,8 @@ L = {
             "secondes, il affiche la marche (secondes d'avance ou de retard par jour), "
             "l'amplitude (l'angle parcouru par le balancier) et l'erreur de repère "
             "(l'écart entre le tic et le tac).",
-            "Il fonctionne avec les montres automatiques et à remontage manuel. La première "
-            "montre est gratuite, et il n'y a pas d'abonnement. [Voir sur l'App Store](store).",
+            "Il fonctionne avec les montres automatiques et à remontage manuel. Il est "
+            "gratuit en ce moment, et il n'y a pas d'abonnement. [Voir sur l'App Store](store).",
         ]),
         ("Comment mesurer ma montre avec Timegrapher ?", [
             [
@@ -224,10 +224,10 @@ L = {
             "où vous l'avez portée restent dans le calendrier.",
         ]),
         ("Timegrapher est-il gratuit ?", [
-            "Votre première montre est gratuite pour toujours, avec toutes les mesures. "
-            "**Timegrapher Pro** est un achat unique qui supprime la limite du nombre de "
-            "montres. Il n'y a pas d'abonnement, et les achats se restaurent sur tout "
-            "appareil connecté au même compte Apple.",
+            "Oui. Toutes les mesures sont gratuites, et **Timegrapher Pro**, qui supprime la "
+            "limite du nombre de montres, est gratuit en ce moment aussi. Il n'y a pas "
+            "d'abonnement, et Pro se restaure sur tout appareil connecté au même compte "
+            "Apple.",
         ]),
         ("Timegrapher enregistre-t-il le son ?", [
             "Non. Le son est analysé en direct et n'est jamais enregistré, conservé ni "
@@ -259,8 +259,8 @@ L = {
         ],
         "steps": [
             ("Installer Timegrapher",
-             "Téléchargez [Timegrapher sur l'App Store](store). Votre première montre est "
-             "gratuite. Autorisez l'accès au microphone quand l'app le demande."),
+             "Téléchargez [Timegrapher sur l'App Store](store). Il est "
+             "gratuit. Autorisez l'accès au microphone quand l'app le demande."),
             ("Remonter la montre",
              "Remontez à fond une montre manuelle, ou portez une automatique un moment "
              "avant. L'amplitude est plus faible sur une montre presque arrêtée."),
@@ -308,13 +308,13 @@ L = {
             ("Ce qu'elle vaut",
              "Le contrôle de prix récupère les prix demandés sur Chrono24 pour votre "
              "référence exacte et garde la médiane."),
-            ("Un seul paiement",
-             "La première montre est gratuite. Timegrapher Pro ajoute un nombre illimité de "
-             "montres pour un paiement unique, sans abonnement."),
+            ("Gratuit",
+             "Timegrapher Pro ajoute un nombre illimité de montres, et il est gratuit en "
+             "ce moment. Il n'y a pas d'abonnement."),
         ],
         "updated": "Rédigé pour Timegrapher 2.15, novembre 2026.",
         "cta_title": "Mesurez votre montre ce soir",
         "cta_text": "Marche, amplitude et erreur de repère en 30 secondes, avec l'iPhone que "
-                    "vous avez déjà. Première montre gratuite, sans abonnement.",
+                    "vous avez déjà. Gratuit, sans abonnement.",
     },
 }

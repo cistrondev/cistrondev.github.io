@@ -37,15 +37,15 @@ L = {
     },
     "page": {
         "shots_dir": "es",
-        "tagline": "Pies, pulgadas y fracciones, con un solo pago.",
-        "pricing": "Gratis · Desbloqueo único",
+        "tagline": "Pies, pulgadas y fracciones.",
+        "pricing": "Gratis",
         "platform": "iPhone y iPad · iOS 17 o posterior",
         "intro": (
             "Una calculadora de pies, pulgadas y fracciones para carpinteros, armadores y "
             "contratistas.",
             "Escribe la medida como la lees en la cinta, mira toda la operación en pantalla "
-            "y saca de ahí escaleras, vigas y concreto. Una sola compra desbloquea todas las "
-            "herramientas para siempre, y la app no pide suscripción, cuenta ni internet.",
+            "y saca de ahí escaleras, vigas y concreto. Todas las herramientas son gratis "
+            "por ahora, y la app no pide suscripción, cuenta ni internet.",
         ),
         "features": [
             ("Pies, pulgadas y fracciones",
@@ -78,7 +78,7 @@ L = {
             "La app no tiene código de red. No sube nada.",
             "Sin cuenta, sin analíticas, sin rastreo, sin anuncios.",
             "Tus ajustes y tu cinta se quedan en tu iPhone.",
-            "La única compra pasa por Apple y el precio nunca se renueva.",
+            "Todas las herramientas son gratis por ahora, y nada se renueva.",
         ],
         "note": "Tiene pantalla oscura, teclas grandes y clics al teclear para guantes y "
                 "sol, y funciona sin señal.",
@@ -93,11 +93,11 @@ L = {
     },
     "guide_link": "Cómo trazar una escalera con Jobsite Calc",
     "faq": [
-        ("¿Jobsite Calc es una compra única?", [
-            "Sí. La app es gratis: la calculadora, las conversiones y la cinta no cuestan "
-            "nada. Una sola compra dentro de la app desbloquea las herramientas: escaleras, "
-            "vigas, techo, concreto, materiales y ángulos. No hay suscripción y nada se "
-            "renueva. La compra se comparte con tu familia con Compartir en familia.",
+        ("¿Jobsite Calc es gratis?", [
+            "Sí. La calculadora, las conversiones y la cinta no cuestan nada. Las "
+            "herramientas (escaleras, vigas, techo, concreto, materiales y ángulos) se abren "
+            "con un desbloqueo dentro de la app, y ahora mismo ese desbloqueo es gratis. No "
+            "hay suscripción y nada se renueva. El desbloqueo se comparte con tu familia con Compartir en familia.",
         ]),
         ("¿Cómo escribo pies, pulgadas y fracciones?", [
             "Teclea 12, Pies, 3, Pulg, 1, /, 2 y la pantalla muestra 12' 3-1/2\". Un número "
@@ -132,7 +132,7 @@ L = {
         ]),
         ("¿Algo sale de mi iPhone?", [
             "No. La app no tiene código de red y no hace ninguna conexión. No hay cuenta, "
-            "ni analíticas, ni anuncios. La única compra pasa por la App Store y la maneja "
+            "ni analíticas, ni anuncios. El desbloqueo gratuito pasa por la App Store y lo maneja "
             "Apple. [Política de privacidad](privacy), en inglés.",
         ]),
     ],
@@ -206,7 +206,7 @@ L = {
         "updated": "Escrito para Jobsite Calc 1.0, octubre de 2026.",
         "cta_title": "Traza la siguiente escalera en segundos",
         "cta_text": "Jobsite Calc calcula contrahuellas, huellas, zanca y revisión de código "
-                    "a partir de la altura total, en tu iPhone, sin internet. Pagas una vez, "
+                    "a partir de la altura total, en tu iPhone, sin internet. Es gratis, "
                     "sin suscripción.",
     },
 }
