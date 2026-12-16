@@ -90,7 +90,7 @@ L = {
             "O Pedometer é grátis, sem assinatura e sem conta. Ele mostra seus passos, a "
             "distância e os andares subidos em números e gráficos claros, e os coloca como "
             "widgets na Tela Bloqueada e na Tela de Início. Também registra caminhadas e "
-            "corridas com GPS. Uma gorjeta opcional não desbloqueia nada. [Ver na App "
+            "corridas com GPS. Não há nada para comprar. [Ver na App "
             "Store](store).",
         ]),
         ("Como mostro meus passos na Tela Bloqueada do iPhone?", [
@@ -129,9 +129,7 @@ L = {
             "nas suas metas.",
         ]),
         ("O Pedometer é grátis mesmo?", [
-            "Sim. Todos os recursos são grátis e não há assinatura. Em **Ajustes** › "
-            "**Apoiar o Pedometer** você pode deixar uma gorjeta, se quiser. Ela é opcional "
-            "e não desbloqueia nada.",
+            "Sim. Todos os recursos são grátis, não há assinatura e não há nada para comprar.",
         ]),
         ("O Pedometer envia meus dados de saúde?", [
             "Não. Tudo é contado e guardado no seu iPhone, e nada é enviado. O Pedometer lê "

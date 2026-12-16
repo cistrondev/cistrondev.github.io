@@ -89,7 +89,7 @@ L = {
             "Pedometer es gratis, sin suscripción y sin cuenta. Muestra tus pasos, la "
             "distancia y los pisos subidos en números y gráficos claros, y los pone como "
             "widgets en la pantalla de bloqueo y la pantalla de inicio. También registra "
-            "caminatas y carreras con GPS. Un bote de propinas opcional no desbloquea nada. "
+            "caminatas y carreras con GPS. No hay nada que comprar. "
             "[Ver en el App Store](store).",
         ]),
         ("¿Cómo muestro mis pasos en la pantalla de bloqueo del iPhone?", [
@@ -127,9 +127,7 @@ L = {
             "al llegar a tus objetivos.",
         ]),
         ("¿Pedometer es gratis de verdad?", [
-            "Sí. Todas las funciones son gratis y no hay suscripción. En **Ajustes** › "
-            "**Apoyar a Pedometer** puedes dejar una propina si quieres. Es opcional y no "
-            "desbloquea nada.",
+            "Sí. Todas las funciones son gratis, no hay suscripción y no hay nada que comprar.",
         ]),
         ("¿Pedometer sube mis datos de salud?", [
             "No. Todo se cuenta y se guarda en tu iPhone, y no se sube nada. Pedometer lee "

@@ -25,7 +25,7 @@ L = {
             "Pedometer is free, with no subscription and no account. It shows your steps, "
             "distance and flights climbed as plain numbers and charts, and puts them on "
             "your Lock Screen and Home Screen as widgets. It also records walks and runs "
-            "with GPS. An optional tip jar unlocks nothing. [See it on the App Store](store).",
+            "with GPS. There is nothing to buy. [See it on the App Store](store).",
         ]),
         ("How do I show my step count on the iPhone Lock Screen?", [
             [
@@ -66,9 +66,8 @@ L = {
             "flights climbed and walking speed.",
         ]),
         ("Is Pedometer really free?", [
-            "Yes. Every feature is free and there is no subscription. Under **Settings** › "
-            "**Support Pedometer** you can leave a tip if you like. Tips are optional and "
-            "unlock nothing.",
+            "Yes. Every feature is free, there is no subscription, and there is nothing "
+            "to buy.",
         ]),
         ("Does Pedometer upload my health data?", [
             "No. Everything is counted and stored on your iPhone, and nothing is uploaded. "

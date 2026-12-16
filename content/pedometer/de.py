@@ -90,7 +90,7 @@ L = {
             "Pedometer ist kostenlos, ohne Abo und ohne Konto. Die App zeigt Schritte, "
             "Strecke und Stockwerke als klare Zahlen und Diagramme und legt sie als Widgets "
             "auf den Sperrbildschirm und den Home-Bildschirm. Sie zeichnet auch Spaziergänge "
-            "und Läufe per GPS auf. Eine optionale Trinkgeldkasse schaltet nichts frei. "
+            "und Läufe per GPS auf. Es gibt nichts zu kaufen. "
             "[Im App Store ansehen](store).",
         ]),
         ("Wie zeige ich meine Schritte auf dem Sperrbildschirm des iPhones?", [
@@ -128,9 +128,7 @@ L = {
             "der Widgets schließen sich bei deinen Zielen.",
         ]),
         ("Ist Pedometer wirklich kostenlos?", [
-            "Ja. Alle Funktionen sind kostenlos, und es gibt kein Abo. Unter "
-            "**Einstellungen** › **Pedometer unterstützen** kannst du ein Trinkgeld geben, "
-            "wenn du möchtest. Es ist freiwillig und schaltet nichts frei.",
+            "Ja. Alle Funktionen sind kostenlos, es gibt kein Abo und nichts zu kaufen.",
         ]),
         ("Lädt Pedometer meine Gesundheitsdaten hoch?", [
             "Nein. Alles wird auf deinem iPhone gezählt und gespeichert, nichts wird "

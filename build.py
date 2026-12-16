@@ -222,7 +222,7 @@ APPS = [
         "network": (
             "Health data never leaves. If you tap Current Location outside the "
             "built-in city list, one approximate position goes to Apple to name the "
-            "city, and the App Store loads the prices of the optional tips."
+            "city. The app also asks the App Store about tips; none are on sale."
         ),
         "note": "LifeTrends is not a medical device and does not give medical advice.",
         "tile": [1, 2, 4],
@@ -476,10 +476,10 @@ APPS = [
         "privacy_title": "Nothing leaves your iPhone.",
         "privacy": [
             "Your Facebook export is read and stored only on your iPhone.",
-            "The app sends nothing of yours anywhere. Only the optional tips go through Apple.",
+            "The app sends nothing of yours anywhere.",
             "No login, no account, no analytics, no ads.",
         ],
-        "network": "Nothing about you. The App Store loads the prices of the optional tips.",
+        "network": "Nothing about you. The app asks the App Store about tips; none are on sale.",
         "note": "Unfriended is an independent app, not affiliated with Facebook or Meta.",
         "tile": [2, 5, 6],
         "languages": ["en"],
@@ -619,7 +619,7 @@ APPS = [
             "No account, no analytics, no tracking.",
         ],
         "network": "Only the one-time download of the voice model from Hugging "
-                   "Face, and the App Store for the prices of the optional tips. "
+                   "Face, and a question to the App Store about tips (none are on sale). "
                    "Nothing about you is sent.",
         "note": "Needs an iPhone 15 Pro or later, for its 8 GB of memory. Clone "
                 "only your own voice, or the voice of someone who agreed to it.",
@@ -712,7 +712,7 @@ APPS = [
             "No analytics, no ads, no tracking.",
             "Deleting the app deletes everything it saved.",
         ],
-        "network": "Nothing about you. The App Store loads the prices of the optional tips. "
+        "network": "Nothing about you. The app asks the App Store about tips; none are on sale. "
                    "A photo kept only in iCloud is downloaded by Photos when you open it, as "
                    "in the Photos app.",
         "note": "",

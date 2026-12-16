@@ -90,7 +90,7 @@ L = {
             "Pedometer is gratis, zonder abonnement en zonder account. De app toont je "
             "stappen, afstand en traplopen als duidelijke cijfers en grafieken, en zet ze "
             "als widgets op je toegangsscherm en beginscherm. Ook legt hij wandelingen en "
-            "hardlooprondjes vast met gps. Een vrijwillige fooi ontgrendelt niets. [Bekijk "
+            "hardlooprondjes vast met gps. Er valt niets te kopen. [Bekijk "
             "in de App Store](store).",
         ]),
         ("Hoe zet ik mijn stappen op het toegangsscherm van mijn iPhone?", [
@@ -128,9 +128,7 @@ L = {
             "widgets sluiten bij je doelen.",
         ]),
         ("Is Pedometer echt gratis?", [
-            "Ja. Alle functies zijn gratis en er is geen abonnement. Onder **Instellingen** "
-            "› **Steun Pedometer** kun je een fooi geven als je wilt. Die is vrijwillig en "
-            "ontgrendelt niets.",
+            "Ja. Alle functies zijn gratis, er is geen abonnement en er valt niets te kopen.",
         ]),
         ("Uploadt Pedometer mijn gezondheidsgegevens?", [
             "Nee. Alles wordt op je iPhone geteld en bewaard, en er wordt niets geüpload. "

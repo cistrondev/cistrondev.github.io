@@ -40,13 +40,12 @@ L = {
         ("Is LifeTrends free?", [
             "Yes. Every feature is free, including the Statistics tab, with every "
             "measurement charted and correlation plots, and analysis of your full history. "
-            "There is no subscription. Under Settings › Support LifeTrends you can leave an "
-            "optional tip, which unlocks nothing.",
+            "There is no subscription and nothing to buy.",
         ]),
         ("Does LifeTrends upload my health data?", [
             "No. Health data is read, analysed and kept on your iPhone. There is no account, "
-            "no server and no analytics. Apart from the optional tips, which go through Apple's "
-            "App Store, the only network request happens if you tap Current Location while "
+            "no server and no analytics. Apart from a check with Apple's App Store for tips "
+            "(none are on sale), the only network request happens if you tap Current Location while "
             "outside the built-in city list: then one approximate position goes to Apple to "
             "name the city. [Privacy policy](privacy).",
         ]),
