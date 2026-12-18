@@ -166,7 +166,9 @@ APPS = [
         "access": (
             "Accessibility",
             "Trusted by the blind community.",
-            "Many blind and low-vision readers listen with Aloud.",
+            "Many blind and low-vision readers listen with Aloud. If you are blind or "
+            "low-vision and would like the full app for free, just email us at "
+            "cistron.support@icloud.com.",
         ),
         "shots": [
             "Anything you can read, it reads to you. Articles, PDFs and notes, read in a natural voice, sentence by sentence.",

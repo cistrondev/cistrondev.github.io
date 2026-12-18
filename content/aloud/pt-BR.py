@@ -73,7 +73,7 @@ L = {
         "access": (
             "Acessibilidade",
             "A comunidade cega confia no Aloud.",
-            "Muitas pessoas cegas ou com baixa visão ouvem com o Aloud.",
+            "Muitas pessoas cegas ou com baixa visão ouvem com o Aloud. Se você é cego ou tem baixa visão e quer o app completo de graça, é só mandar um e-mail para cistron.support@icloud.com.",
         ),
         "shots": [
             "Tudo o que você lê, ele lê para você. Artigos, PDFs e notas, lidos por uma voz natural, frase a frase.",
