@@ -112,7 +112,7 @@ App Store rating: 5.0 out of 5
 Runs on: iPhone · iOS 17 or later
 App Store: https://apps.apple.com/app/id6787547184
 Privacy policy: https://cistrondev.github.io/lifetrends/privacy/
-What it sends over the network: Health data never leaves. If you tap Current Location outside the built-in city list, one approximate position goes to Apple to name the city. The app also asks the App Store about tips; none are on sale.
+What it sends over the network: Health data never leaves. If you tap Current Location outside the built-in city list, one approximate position goes to Apple to name the city, and the App Store loads the prices of the optional tips.
 
 You walk more on weekends. You sleep less on Sunday nights. LifeTrends reads the Apple Health history already on your iPhone, tells you in plain English what is in it, and shows the numbers behind every claim.
 
@@ -153,11 +153,11 @@ Yes. With optional photo access, LifeTrends reads the date and location saved wi
 
 **Is LifeTrends free?**
 
-Yes. Every feature is free, including the Statistics tab, with every measurement charted and correlation plots, and analysis of your full history. There is no subscription and nothing to buy.
+Yes. Every feature is free, including the Statistics tab, with every measurement charted and correlation plots, and analysis of your full history. There is no subscription. Under Settings › Support LifeTrends you can leave an optional tip, which unlocks nothing.
 
 **Does LifeTrends upload my health data?**
 
-No. Health data is read, analysed and kept on your iPhone. There is no account, no server and no analytics. Apart from a check with Apple's App Store for tips (none are on sale), the only network request happens if you tap Current Location while outside the built-in city list: then one approximate position goes to Apple to name the city. Privacy policy.
+No. Health data is read, analysed and kept on your iPhone. There is no account, no server and no analytics. Apart from the optional tips, which go through Apple's App Store, the only network request happens if you tap Current Location while outside the built-in city list: then one approximate position goes to Apple to name the city. Privacy policy.
 
 **Is it a medical app?**
 
@@ -397,7 +397,7 @@ App Store rating: 5.0 out of 5
 Runs on: iPhone · iOS 17 or later
 App Store: https://apps.apple.com/app/id6792587859
 Privacy policy: https://cistrondev.github.io/unfriended/privacy/
-What it sends over the network: Nothing about you. The app asks the App Store about tips; none are on sale.
+What it sends over the network: Nothing about you. The App Store loads the prices of the optional tips.
 
 Facebook friendship is mutual, so no single snapshot can show who left. Unfriended compares two of your own Facebook data exports, a few weeks apart, and shows what changed. It all happens on your iPhone, and the app has no network code of its own.
 
@@ -413,7 +413,7 @@ Facebook friendship is mutual, so no single snapshot can show who left. Unfriend
 ### Privacy: Nothing leaves your iPhone.
 
 - Your Facebook export is read and stored only on your iPhone.
-- The app sends nothing of yours anywhere.
+- The app sends nothing of yours anywhere. Only the optional tips go through Apple.
 - No login, no account, no analytics, no ads.
 
 Unfriended is an independent app, not affiliated with Facebook or Meta.
@@ -446,11 +446,11 @@ No. There is no login screen anywhere in the app, and it never contacts Facebook
 
 **Is Unfriended free?**
 
-Yes. Every list and chart is free, with no subscription, no ads and no account, and there is nothing to buy. See it on the App Store.
+Yes. Every list and chart is free, with no subscription, no ads and no account. At the bottom of THE TEA you can leave an optional tip, which unlocks nothing. See it on the App Store.
 
 **Is my Facebook data uploaded anywhere?**
 
-No. Your export is read and stored only on your iPhone, and deleting the app deletes it. The app sends nothing of yours anywhere; its only connection is Apple's App Store, which it asks about tips; none are on sale. Privacy policy.
+No. Your export is read and stored only on your iPhone, and deleting the app deletes it. The app sends nothing of yours anywhere; its only connection is Apple's App Store, for the optional tips. Privacy policy.
 
 ### How to download your Facebook friends list
 
@@ -509,7 +509,7 @@ Pedometer is not a medical device and does not give medical advice.
 
 **What is a free step counter app for iPhone without a subscription?**
 
-Pedometer is free, with no subscription and no account. It shows your steps, distance and flights climbed as plain numbers and charts, and puts them on your Lock Screen and Home Screen as widgets. It also records walks and runs with GPS. There is nothing to buy. See it on the App Store.
+Pedometer is free, with no subscription and no account. It shows your steps, distance and flights climbed as plain numbers and charts, and puts them on your Lock Screen and Home Screen as widgets. It also records walks and runs with GPS. An optional tip jar unlocks nothing. See it on the App Store.
 
 **How do I show my step count on the iPhone Lock Screen?**
 
@@ -542,7 +542,7 @@ Yes. History shows one chart per number for the last week, month or year, with t
 
 **Is Pedometer really free?**
 
-Yes. Every feature is free, there is no subscription, and there is nothing to buy.
+Yes. Every feature is free and there is no subscription. Under Settings › Support Pedometer you can leave a tip if you like. Tips are optional and unlock nothing.
 
 **Does Pedometer upload my health data?**
 
@@ -570,7 +570,7 @@ Price: Free
 Runs on: iPhone 15 Pro or later · iOS 18 or later
 App Store: https://apps.apple.com/app/id6826862088
 Privacy policy: https://cistrondev.github.io/voiceclone/privacy/
-What it sends over the network: Only the one-time download of the voice model from Hugging Face, and a question to the App Store about tips (none are on sale). Nothing about you is sent.
+What it sends over the network: Only the one-time download of the voice model from Hugging Face, and the App Store for the prices of the optional tips. Nothing about you is sent.
 
 Record a short sample of your voice, type any text in one of 22 languages, and hear it read in your voice. The voice model runs on your iPhone, so your recordings and clips stay with you. There is no account and nothing to buy.
 
@@ -627,7 +627,7 @@ App Store rating: 5.0 out of 5
 Runs on: iPhone · iOS 17 or later
 App Store: https://apps.apple.com/app/id6826944036
 Privacy policy: https://cistrondev.github.io/atlas/privacy/
-What it sends over the network: Nothing about you. The app asks the App Store about tips; none are on sale. A photo kept only in iCloud is downloaded by Photos when you open it, as in the Photos app.
+What it sends over the network: Nothing about you. The App Store loads the prices of the optional tips. A photo kept only in iCloud is downloaded by Photos when you open it, as in the Photos app.
 
 Atlas finds the countries and cities you've been to in the photos on your iPhone and puts them on a world map. It reads only the location and date saved with each photo, on the phone. There is no account, and nothing is uploaded.
 
@@ -676,11 +676,11 @@ Yes. Atlas makes a picture of your map and flags, or of a single country with it
 
 **Is Atlas free?**
 
-Yes. Atlas is free, with no ads, no account and no subscription, and there is nothing to buy.
+Yes. Atlas is free, with no ads, no account and no subscription. If you'd like to support it, you can leave an optional tip in the app. A tip unlocks nothing.
 
 **Does Atlas upload my photos?**
 
-No. Atlas reads the location and date of your photos on the phone, has no account, and deleting the app deletes everything it saved. Its only connection is Apple's App Store, which it asks about tips; none are on sale. Privacy policy.
+No. Atlas reads the location and date of your photos on the phone, has no account, and deleting the app deletes everything it saved. Its only connection is Apple's App Store, for the optional tips. Privacy policy.
 
 
 ## Jobsite Calc: Feet Inch Math

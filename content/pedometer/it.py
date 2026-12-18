@@ -89,7 +89,7 @@ L = {
             "Pedometer è gratis, senza abbonamento e senza account. Mostra passi, distanza "
             "e piani saliti in numeri e grafici chiari, e li mette come widget sulla "
             "schermata di blocco e nella schermata Home. Registra anche camminate e corse "
-            "con il GPS. Non c'è niente da comprare. [Vedi su App Store](store).",
+            "con il GPS. Una mancia facoltativa non sblocca nulla. [Vedi su App Store](store).",
         ]),
         ("Come mostro i miei passi sulla schermata di blocco dell'iPhone?", [
             [
@@ -127,7 +127,9 @@ L = {
             "chiudono ai tuoi obiettivi.",
         ]),
         ("Pedometer è davvero gratis?", [
-            "Sì. Tutte le funzioni sono gratis, non c'è abbonamento e non c'è niente da comprare.",
+            "Sì. Tutte le funzioni sono gratis e non c'è abbonamento. In **Impostazioni** › "
+            "**Sostieni Pedometer** puoi lasciare una mancia, se vuoi. È facoltativa e non "
+            "sblocca nulla.",
         ]),
         ("Pedometer carica i miei dati sanitari?", [
             "No. Tutto viene contato e salvato sul tuo iPhone, e non si carica nulla. "

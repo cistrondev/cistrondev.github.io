@@ -43,13 +43,13 @@ L = {
             "globe turning, and a line of flag emoji for your bio.",
         ]),
         ("Is Atlas free?", [
-            "Yes. Atlas is free, with no ads, no account and no subscription, and there is "
-            "nothing to buy.",
+            "Yes. Atlas is free, with no ads, no account and no subscription. If you'd like to "
+            "support it, you can leave an optional tip in the app. A tip unlocks nothing.",
         ]),
         ("Does Atlas upload my photos?", [
             "No. Atlas reads the location and date of your photos on the phone, has no account, "
             "and deleting the app deletes everything it saved. Its only connection is Apple's App "
-            "Store, which it asks about tips; none are on sale. [Privacy policy](privacy).",
+            "Store, for the optional tips. [Privacy policy](privacy).",
         ]),
     ],
 }

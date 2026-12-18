@@ -91,7 +91,8 @@ L = {
             "Pedometer est gratuit, sans abonnement et sans compte. Il affiche vos pas, la "
             "distance et les étages montés en chiffres et en graphiques clairs, et les "
             "place en widgets sur l'écran verrouillé et l'écran d'accueil. Il enregistre "
-            "aussi les marches et les courses en GPS. Il n'y a rien à acheter. [Voir sur l'App Store](store).",
+            "aussi les marches et les courses en GPS. Une cagnotte de pourboires facultative "
+            "ne débloque rien. [Voir sur l'App Store](store).",
         ]),
         ("Comment afficher mes pas sur l'écran verrouillé de l'iPhone ?", [
             [
@@ -129,7 +130,9 @@ L = {
             "widgets se ferment à vos objectifs.",
         ]),
         ("Pedometer est-il vraiment gratuit ?", [
-            "Oui. Toutes les fonctions sont gratuites, il n'y a pas d'abonnement et rien à acheter.",
+            "Oui. Toutes les fonctions sont gratuites et il n'y a pas d'abonnement. Dans "
+            "**Réglages** › **Soutenir Pedometer**, vous pouvez laisser un pourboire si vous "
+            "le souhaitez. Il est facultatif et ne débloque rien.",
         ]),
         ("Pedometer envoie-t-il mes données de santé ?", [
             "Non. Tout est compté et stocké sur votre iPhone, et rien n'est envoyé. "

@@ -53,12 +53,13 @@ L = {
         ]),
         ("Is Unfriended free?", [
             "Yes. Every list and chart is free, with no subscription, no ads and no "
-            "account, and there is nothing to buy. [See it on the App Store](store).",
+            "account. At the bottom of THE TEA you can leave an optional tip, which unlocks "
+            "nothing. [See it on the App Store](store).",
         ]),
         ("Is my Facebook data uploaded anywhere?", [
             "No. Your export is read and stored only on your iPhone, and deleting the app "
             "deletes it. The app sends nothing of yours anywhere; its only connection is "
-            "Apple's App Store, which it asks about tips; none are on sale. [Privacy policy](privacy).",
+            "Apple's App Store, for the optional tips. [Privacy policy](privacy).",
         ]),
     ],
     "guide": {
