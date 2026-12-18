@@ -1,6 +1,6 @@
 # Privacy Policy for Voice Clone
 
-**Last updated: 1 November 2026**
+**Last updated: 18 December 2026**
 
 Voice Clone ("the app") makes a copy of your voice on your iPhone. This policy explains, in plain
 language, what the app does and does not do with your information.
@@ -16,8 +16,11 @@ model and, for the optional tips, to Apple's App Store (see "The voice model dow
 
 With your permission, the app uses the microphone **only while you record a voice sample**. iOS shows the
 microphone indicator then. The app keeps one sample, in its own storage on your iPhone, and uses it to make
-your clips. Recording a new sample replaces the old one. The sample is never uploaded, transmitted, sold, or
-shared with the developer or any third party.
+your clips. The sample is never uploaded, transmitted, sold, or shared with the developer or any third party.
+
+You can also choose an audio file as the sample. The app reads the file you choose and keeps a copy of up to 30
+seconds of its sound, in its own storage. Your file is not changed, and nothing of it is sent anywhere. When you
+replace the sample, the app keeps the one before it until you open the app again, so that you can go back to it.
 
 You can turn off microphone access at any time in Settings › Privacy & Security › Microphone.
 
@@ -37,7 +40,7 @@ you send it. The app shares nothing on its own.
 
 ## The voice model download
 
-The first time you generate a clip, the app downloads the voice model (about 1.9 GB) from Hugging Face
+When you tap Download, the app downloads the voice model (about 1.9 GB) from Hugging Face
 (huggingface.co), where the model is published. The app sends nothing about you with this download. As with
 any web request, Hugging Face's servers receive your device's IP address; Hugging Face's privacy policy covers
 that. After the download, the app makes no network connections of its own, other than the App Store for the
@@ -66,7 +69,7 @@ the clips you make.
 Because all data stays on your device, you are always in control of it:
 
 - Delete a clip in the app (long-press it, then Delete) to remove it and its text.
-- Record a new sample to replace the old one.
+- Record a new sample, or choose another audio file, to replace the old one. The sample before it is deleted the next time you open the app.
 - Deleting the app from your iPhone permanently removes everything it saved, including the voice model.
 
 The developer holds no copy of your data and so cannot access, restore, or delete it for you.
