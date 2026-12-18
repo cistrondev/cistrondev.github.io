@@ -586,15 +586,16 @@ APPS = [
         "tagline": "Text to speech in your own voice.",
         "pricing": "Free",
         "intro": (
-            "Record a short sample of your voice, type any text in one of 22 "
-            "languages, and hear it read in your voice.",
+            "Record a short sample of your voice or choose an audio file, type "
+            "any text in one of 22 languages, and hear it read in your voice.",
             "The voice model runs on your iPhone, so your recordings and clips "
             "stay with you. There is no account and nothing to buy.",
         ),
         "features": [
             ("Your voice in 15 seconds",
-             "Talk for 10 to 15 seconds in your normal voice. The app learns "
-             "your voice from that one sample, on your iPhone."),
+             "Talk for 10 to 15 seconds in your normal voice, or use an audio "
+             "file. The app learns your voice from that one sample, on your "
+             "iPhone."),
             ("Type anything",
              "Type what it should say and tap Generate. A long text starts "
              "playing as soon as its first sentence is ready."),
@@ -605,7 +606,7 @@ APPS = [
              "Russian, Spanish, Swahili, Swedish or Turkish. When your text "
              "looks like another language, the app offers to switch."),
             ("Works offline",
-             "The first time, the app downloads the voice model, about 1.9 GB. "
+             "You download the voice model once, about 1.9 GB, with one button. "
              "After that it works in airplane mode."),
             ("Your clips",
              "Every clip is saved with its text and language. Play it, share "

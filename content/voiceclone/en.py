@@ -2,9 +2,10 @@
 #
 # Same keys as content/unfollowers/en.py, without a guide.
 # English page copy stays in APPS; this file adds the FAQ. Facts to keep true:
-# runs on the iPhone (iPhone 15 Pro or later, iOS 18); 10-15 second sample;
-# 22 languages (the list in ChatterboxCloneApp.swift `languages`); one-time ~1.9 GB model download from Hugging Face; clips are
-# labelled AI-generated in their file information; free, no account, no credits.
+# runs on the iPhone (iPhone 15 Pro or later, iOS 18); 10-15 second sample, or an audio file as the sample;
+# 22 languages (the list in ChatterboxCloneApp.swift `languages`); one-time ~1.9 GB model download from Hugging Face,
+# started with a button (since 1.3); clips are labelled AI-generated in their file information; free, no account,
+# no credits.
 
 L = {
     "name": "English",
@@ -13,16 +14,16 @@ L = {
     "faq": [
         ("Can I clone my voice on my iPhone without uploading it?", [
             "Yes. Voice Clone runs the voice model on the iPhone itself. Record 10 to 15 "
-            "seconds of your voice, type any text, and hear it read in your voice. Your "
-            "sample, your text and your clips never leave the phone. Voice Clone is free "
-            "on the App Store.",
+            "seconds of your voice or choose an audio file, type any text, and hear it read "
+            "in your voice. Your sample, your text and your clips never leave the phone. "
+            "Voice Clone is free on the App Store.",
         ]),
         ("Which iPhones can run it?", [
             "An iPhone 15 Pro or later, with iOS 18 or later. The voice model needs the 8 GB "
             "of memory those models have.",
         ]),
         ("Does it work offline?", [
-            "Yes. The first time, the app downloads the voice model once, about 1.9 GB. After "
+            "Yes. You download the voice model once, about 1.9 GB, with one button. After "
             "that it makes speech in airplane mode.",
         ]),
         ("Which languages can it speak?", [
