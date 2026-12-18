@@ -28,7 +28,7 @@ L = {
     "page": {
         "shots_dir": "pt-BR",
         "tagline": "O cronocomparador do relojoeiro, no seu iPhone.",
-        "pricing": "Grátis",
+        "pricing": "Primeiro relógio grátis · Pro com pagamento único",
         "intro": (
             "Marcha, amplitude e erro de batida em cerca de trinta segundos.",
             "O Timegrapher ouve o seu relógio mecânico pelo microfone do iPhone e reúne em "
@@ -108,8 +108,8 @@ L = {
             "marcha (os segundos que o relógio adianta ou atrasa por dia), a amplitude "
             "(quanto o balanço gira) e o erro de batida (a diferença entre o tique e o "
             "taque).",
-            "Funciona com relógios automáticos e de corda manual. Ele é grátis "
-            "agora, e não há assinatura. [Ver na App Store](store).",
+            "Funciona com relógios automáticos e de corda manual. O primeiro relógio é "
+            "grátis, e não há assinatura. [Ver na App Store](store).",
         ]),
         ("Como medir meu relógio com o Timegrapher?", [
             [
@@ -215,9 +215,10 @@ L = {
             "Os dias em que você o usou continuam no calendário.",
         ]),
         ("O Timegrapher é grátis?", [
-            "Sim. Todas as medições são grátis, e o **Timegrapher Pro**, que remove o limite "
-            "de relógios, também é grátis agora. Não há assinatura, e o Pro é restaurado em "
-            "qualquer aparelho com a mesma Conta Apple.",
+            "Seu primeiro relógio é grátis para sempre, com todas as medições. O "
+            "**Timegrapher Pro** é uma compra única que remove o limite de relógios. Não há "
+            "assinatura, e as compras são restauradas em qualquer aparelho com a mesma Conta "
+            "Apple.",
         ]),
         ("O Timegrapher grava meu áudio?", [
             "Não. O som é analisado ao vivo e nunca é gravado, salvo ou enviado. Sua coleção "
@@ -248,7 +249,7 @@ L = {
         ],
         "steps": [
             ("Instale o Timegrapher",
-             "Baixe o [Timegrapher na App Store](store). Ele é grátis. "
+             "Baixe o [Timegrapher na App Store](store). Seu primeiro relógio é grátis. "
              "Permita o acesso ao microfone quando o app pedir."),
             ("Dê corda no relógio",
              "Dê corda completa em um relógio manual, ou use um automático no pulso por um "
@@ -298,13 +299,13 @@ L = {
             ("Quanto vale",
              "A consulta de preços busca os preços atuais do Chrono24 para a sua referência "
              "exata e salva a mediana."),
-            ("Grátis",
-             "O Timegrapher Pro libera relógios ilimitados e é grátis agora. Não há "
-             "assinatura."),
+            ("Pague uma vez",
+             "O primeiro relógio é grátis. O Timegrapher Pro libera relógios ilimitados com "
+             "um único pagamento, sem assinatura."),
         ],
         "updated": "Escrito para o Timegrapher 2.15, novembro de 2026.",
         "cta_title": "Meça seu relógio hoje à noite",
         "cta_text": "Marcha, amplitude e erro de batida em 30 segundos, com o iPhone que você "
-                    "já tem. Grátis, sem assinatura.",
+                    "já tem. Primeiro relógio grátis, sem assinatura.",
     },
 }

@@ -34,7 +34,7 @@ L = {
     "page": {
         "shots_dir": "nl",
         "tagline": "Zie wie je ontvolgde op Instagram, zonder login.",
-        "pricing": "Gratis",
+        "pricing": "Gratis · Eenmalig ontgrendelen",
         "intro": (
             "Instagram vertelt je niet wie je ontvolgde. Je eigen data-export wel.",
             "Unfollowers leest de officiële export die je zelf bij Instagram downloadt en "
@@ -82,8 +82,8 @@ L = {
             "in je account een risico zijn. Wie ze vaak gebruikt, meldt vergrendelde of "
             "geschorste accounts en geblokkeerde acties. Unfollowers vraagt nooit om je "
             "wachtwoord en logt nooit in op je account. De app leest de data-export die "
-            "Instagram je zelf geeft. En er is geen abonnement, en op dit moment is alles in de app "
-            "gratis.",
+            "Instagram je zelf geeft. En er is geen abonnement: één optionele aankoop "
+            "ontgrendelt alles.",
         ),
         "shots": [
             "Wij zeggen je wat Instagram niet zegt: wie jou niet terugvolgt, wie jou "
@@ -158,10 +158,10 @@ L = {
             "datum.",
         ]),
         ("Is Unfollowers gratis?", [
-            "Ja, Unfollowers is gratis. Zonder ontgrendeling toont de app je volgers, de "
+            "Unfollowers downloaden is gratis. De gratis versie toont je volgers, de "
             "accounts die je volgt, wie jou niet terugvolgt, wie jij niet terugvolgt en je "
-            "mutuals, inclusief wie eerst volgde. De ontgrendeling, die nu gratis is, "
-            "opent de rest, ook de lijsten van wie je ontvolgde en wie je "
+            "mutuals, inclusief wie eerst volgde. Eén eenmalige aankoop "
+            "ontgrendelt de rest, ook de lijsten van wie je ontvolgde en wie je "
             "waarschijnlijk blokkeerde. Er is geen abonnement. De app werkt op iPhone met "
             "iOS 17 of nieuwer.",
         ]),

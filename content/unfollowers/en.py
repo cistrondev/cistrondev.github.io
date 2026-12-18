@@ -94,10 +94,10 @@ L = {
             "followed again, the newer date counts.",
         ]),
         ("Is Unfollowers free?", [
-            "Yes. Unfollowers is free. Without the unlock it shows your followers, the "
+            "Unfollowers is free to download. The free version shows your followers, the "
             "accounts you follow, who doesn't follow you back, who you don't follow back, "
-            "and your mutuals, with who followed first. The unlock, which is free right "
-            "now, opens everything else, including the lists of who unfollowed you and who probably "
+            "and your mutuals, with who followed first. A one-time purchase unlocks "
+            "everything else, including the lists of who unfollowed you and who probably "
             "blocked you. There is no subscription. The app runs on iPhone with iOS 17 or "
             "later.",
         ]),

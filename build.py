@@ -81,7 +81,7 @@ APPS = [
         "store_name": "Aloud — Text to Speech Reader",
         "id": "6795773116",
         "tagline": "Anything you can read, read aloud.",
-        "pricing": "Free",
+        "pricing": "Free to try · One-time unlock",
         "intro": (
             "Share an article, open a PDF, or paste any text.",
             "Aloud reads it to you in a natural voice generated on your iPhone, "
@@ -161,7 +161,7 @@ APPS = [
             "there first, and their premium plans can cost $139 a year, or $29 a "
             "month (nearly $350 a year). Aloud makes every voice right on your "
             "iPhone, so what you read is never sent anywhere to be spoken. There "
-            "is no subscription either, and right now the whole app is free.",
+            "is no subscription either: one optional purchase removes the limit for good.",
         ),
         "access": (
             "Accessibility",
@@ -257,7 +257,7 @@ APPS = [
         "store_name": "Timegrapher — Watch Accuracy",
         "id": "6788081843",
         "tagline": "A watchmaker's timing machine, in your iPhone.",
-        "pricing": "Free",
+        "pricing": "First watch free · One-time Pro unlock",
         "intro": (
             "Rate, amplitude, and beat error in about thirty seconds.",
             "Timegrapher listens to your mechanical watch through the iPhone's "
@@ -357,7 +357,7 @@ APPS = [
         "store_name": "Unfollowers Tracker: No Login",
         "id": "6787521130",
         "tagline": "See who unfollowed you on Instagram, with no login.",
-        "pricing": "Free",
+        "pricing": "Free · One-time unlock",
         "intro": (
             "Instagram doesn't tell you who unfollowed you, but your own data export shows it.",
             "Unfollowers reads the official export you download from Instagram "
@@ -429,7 +429,7 @@ APPS = [
             "use them regularly report locked, suspended, or “action blocked” "
             "accounts. Unfollowers never asks for your password and never signs "
             "in as you. It reads the data export that Instagram gives you. There "
-            "is no subscription, and right now everything in the app is free.",
+            "is no subscription, and one optional purchase unlocks everything.",
         ),
         "shots": [
             "We tell you what Instagram won't: who doesn't follow you back, who probably blocked you, "
@@ -740,13 +740,13 @@ APPS = [
         "platform": "iPhone and iPad · iOS 17 or later",
         "category": "UtilitiesApplication",
         "tagline": "Feet, inches and fractions.",
-        "pricing": "Free",
+        "pricing": "Free · One-time unlock",
         "intro": (
             "A feet-inch-fraction calculator for framers, carpenters and "
             "contractors.",
             "Type a measurement the way you read it on the tape, see the whole "
             "calculation on screen, and lay out stairs, rafters and concrete from "
-            "it. Every tool is free right now, and the app needs no "
+            "it. One purchase unlocks every tool for good, and the app needs no "
             "subscription, account or internet.",
         ),
         "features": [
@@ -781,9 +781,9 @@ APPS = [
             "The app has no network code. Nothing is uploaded.",
             "No account, no analytics, no tracking, no ads.",
             "Your settings and your tape stay on your iPhone.",
-            "Every tool is free right now, and nothing renews.",
+            "The one purchase goes through Apple, and the price never renews.",
         ],
-        "network": "No network connections at all. The free unlock goes through "
+        "network": "No network connections at all. The one purchase goes through "
                    "the App Store.",
         "note": "It has a dark screen, big keys and key clicks for gloves and "
                 "sunlight, and it works with no signal.",
@@ -805,7 +805,7 @@ APPS = [
         "id": "",
         "live": False,
         "tagline": "Your snoring, sleep talk and breathing, recorded from the nightstand.",
-        "pricing": "Free",
+        "pricing": "Free · One-time unlock",
         "intro": (
             "Sleep Sonar records your night from the nightstand. It listens for snoring and sleep talk, and "
             "follows your breathing with a sonar you can't hear, even if you make no sound.",
@@ -837,9 +837,9 @@ APPS = [
             ("A placement check",
              "Lie down and breathe for 15 seconds: the app says whether it can find your breathing, how far "
              "away you are, and what to change if not."),
-            ("Free, with every night open",
-             "Sleep Sonar Plus opens every night you record, and right now it is free. "
-             "There is no subscription."),
+            ("Free for a week of nights",
+             "Sleep Sonar keeps your last seven nights for free. Sleep Sonar Plus, a one-time purchase, opens "
+             "every night you record. There is no subscription."),
             ("A bedside clock on iPhone Duo",
              "Stand the phone half open on the nightstand. Folded into a tent, the cover screen becomes a large, "
              "dim clock with your breathing rate under it; set like a laptop, the clock takes the upright half "
@@ -883,7 +883,7 @@ APPS = [
             "Apple Health gets a night only if you turn that on, and the app reads nothing from it.",
             "Delete a night to delete its clips; deleting the app deletes everything.",
         ],
-        "network": "Nothing about you. The App Store handles the free Sleep Sonar Plus unlock.",
+        "network": "Nothing about you. The App Store shows the price of Sleep Sonar Plus and handles the purchase.",
         "note": "",
         "tile": [1, 2, 3],
         "languages": ["en"],
@@ -1893,7 +1893,8 @@ def llms_files(all_langs):
              "",
              f"> {BRAND} ({COMPANY}) makes minimal iPhone apps that work on the device. "
              "None of them has accounts, ads, analytics or tracking, and none is a "
-             "subscription: right now every app is free, with every feature.",
+             "subscription: each is free to download, and some have one optional "
+             "one-time purchase.",
              "",
              f"Contact: {EMAIL}" if EMAIL else "",
              "",

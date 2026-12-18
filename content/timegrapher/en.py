@@ -52,7 +52,7 @@ L = {
             "works like a watchmaker's timing machine. In about 30 seconds it shows the rate "
             "(seconds gained or lost per day), the amplitude (how far the balance wheel "
             "swings) and the beat error (the difference between tick and tock).",
-            "It works with automatic and hand-wound watches. It is free right now, and "
+            "It works with automatic and hand-wound watches. The first watch is free, and "
             "there is no subscription. [See it on the App Store](store).",
         ]),
         ("How do I measure my watch with Timegrapher?", [
@@ -148,9 +148,9 @@ L = {
             "calendar.",
         ]),
         ("Is Timegrapher free?", [
-            "Yes. Every measurement is free, and **Timegrapher Pro**, which removes the "
-            "limit on watches, is free right now too. There is no subscription, and Pro "
-            "restores on any device with the same Apple Account.",
+            "Your first watch is free for good, with every measurement. **Timegrapher Pro** "
+            "is a one-time purchase that removes the limit on watches. There is no "
+            "subscription, and purchases restore on any device with the same Apple Account.",
         ]),
         ("Does Timegrapher record my audio?", [
             "No. The sound is analysed live and never recorded, saved or uploaded. Your "
@@ -179,7 +179,7 @@ L = {
         ],
         "steps": [
             ("Install Timegrapher",
-             "Download [Timegrapher from the App Store](store). It is free. "
+             "Download [Timegrapher from the App Store](store). Your first watch is free. "
              "Allow microphone access when it asks."),
             ("Wind the watch",
              "Give a hand-wound watch a full wind, or wear an automatic for a while first. "
@@ -225,13 +225,13 @@ L = {
             ("What it's worth",
              "The price check gets current Chrono24 asking prices for your exact reference "
              "and keeps the median."),
-            ("Free",
-             "Timegrapher Pro adds unlimited watches, and right now it is free. There is "
-             "no subscription."),
+            ("Pay once",
+             "The first watch is free. Timegrapher Pro adds unlimited watches for one "
+             "payment, with no subscription."),
         ],
         "updated": "Written for Timegrapher 2.15, November 2026.",
         "cta_title": "Time your watch tonight",
         "cta_text": "Rate, amplitude and beat error in 30 seconds, with the iPhone you "
-                    "already have. Free, with no subscription.",
+                    "already have. First watch free, no subscription.",
     },
 }

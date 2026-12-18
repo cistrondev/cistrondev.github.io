@@ -35,7 +35,7 @@ L = {
     "page": {
         "shots_dir": "fr",
         "tagline": "Découvre qui a arrêté de te suivre sur Instagram, sans login.",
-        "pricing": "Gratuit",
+        "pricing": "Gratuit · Déblocage unique",
         "intro": (
             "Instagram ne te dit pas qui a arrêté de te suivre. Ton propre export de "
             "données, si.",
@@ -89,8 +89,8 @@ L = {
             "utilisent souvent parlent de comptes verrouillés, suspendus ou avec des actions "
             "bloquées. Unfollowers ne te demande jamais ton mot de passe et ne se connecte "
             "jamais à ton compte. L'app lit l'export de données qu'Instagram te donne "
-            "lui-même. Et il n'y a pas d'abonnement, et pour l'instant tout "
-            "est gratuit dans l'app.",
+            "lui-même. Et il n'y a pas d'abonnement : un seul achat facultatif débloque "
+            "tout.",
         ),
         "shots": [
             "On te dit ce qu'Instagram ne dit pas : qui ne te suit pas en retour, qui t'a "
@@ -168,10 +168,10 @@ L = {
             "la date la plus récente qui compte.",
         ]),
         ("Unfollowers est-il gratuit ?", [
-            "Oui, Unfollowers est gratuit. Sans le déblocage, l'app montre tes "
+            "Le téléchargement d'Unfollowers est gratuit. La version gratuite montre tes "
             "abonnés, les comptes que tu suis, qui ne te suit pas en retour, qui tu ne suis "
-            "pas en retour et tes mutuals, en indiquant qui a suivi en premier. Le déblocage, "
-            "gratuit pour l'instant, ouvre tout le reste, dont les listes de qui a arrêté de te suivre et "
+            "pas en retour et tes mutuals, en indiquant qui a suivi en premier. Un achat "
+            "unique débloque tout le reste, dont les listes de qui a arrêté de te suivre et "
             "de qui t'a probablement bloqué. Il n'y a pas d'abonnement. L'app fonctionne sur "
             "iPhone avec iOS 17 ou version ultérieure.",
         ]),

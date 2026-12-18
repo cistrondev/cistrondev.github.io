@@ -24,7 +24,7 @@ L = {
         "video": None,   # the film is in English; it stays on the English page
         "shots_dir": "pt-BR",
         "tagline": "Tudo o que você pode ler, lido em voz alta.",
-        "pricing": "Grátis",
+        "pricing": "Teste grátis · Desbloqueio único",
         "platform": "iPhone e iPad · iOS 17 ou posterior",
         "intro": (
             "Compartilhe um artigo, abra um PDF ou cole qualquer texto.",
@@ -67,8 +67,8 @@ L = {
             "então os artigos e documentos que você ouve são enviados para lá antes, e os "
             "planos premium podem custar US$ 139 por ano, ou US$ 29 por mês, quase US$ 350 "
             "por ano. O Aloud cria cada voz direto no seu iPhone, então o que você lê nunca "
-            "é enviado a lugar nenhum para ser falado. E não há assinatura, e o app inteiro "
-            "é grátis agora.",
+            "é enviado a lugar nenhum para ser falado. E não há assinatura: uma única compra "
+            "opcional, sua para sempre.",
         ),
         "access": (
             "Acessibilidade",
@@ -104,8 +104,8 @@ L = {
     "faq": [
         ("Qual app de texto para fala no iPhone não tem assinatura?", [
             "O Aloud lê em voz alta artigos, PDFs, livros EPUB e qualquer texto com uma voz "
-            "natural. Ele é grátis agora e sem limites: o desbloqueio dentro do app "
-            "não custa nada. Não há assinatura e nada se renova.",
+            "natural. Ele é grátis para baixar, e uma única compra dentro do app tira o "
+            "limite para sempre. Não há assinatura e nada se renova.",
             "As vozes são criadas no seu iPhone ou iPad, então o que você lê nunca é "
             "enviado para virar voz, e o Aloud continua lendo sem internet. Sem conta, sem "
             "anúncios e sem rastreamento.",
@@ -162,8 +162,8 @@ L = {
         ]),
         ("O Aloud é grátis?", [
             "O Aloud é grátis para baixar, com todas as vozes e funções. A estante grátis "
-            "guarda três textos por vez, e **Desbloquear o Aloud** tira o limite. Agora o "
-            "desbloqueio é grátis. Não há assinatura. [Ver na App Store](store).",
+            "guarda três textos por vez. Uma compra única, **Desbloquear o Aloud**, tira o "
+            "limite. Não há assinatura. [Ver na App Store](store).",
         ]),
         ("Posso trazer minha lista de leitura do Pocket ou do Instapaper?", [
             "Sim. Exporte seus links salvos do Instapaper, do Raindrop ou os favoritos do "
@@ -171,7 +171,7 @@ L = {
             "Uma exportação que você salvou do Pocket antes de ele fechar, em 2025, também "
             "funciona. Um arquivo ZIP entra do jeito que está, sem descompactar. O Aloud "
             "enfileira cada link e busca os artigos um por um. A estante "
-            "grátis guarda três textos, e o resto espera até você desbloquear o Aloud (grátis agora) ou "
+            "grátis guarda três textos, e o resto espera até você desbloquear o Aloud ou "
             "remover um texto.",
         ]),
         ("O Aloud envia meus documentos?", [
@@ -244,13 +244,13 @@ L = {
              "Links do Instapaper ou do Raindrop, favoritos do navegador ou uma exportação "
              "antiga do Pocket entram por **Ajustes** › **Importar de um arquivo**, mesmo "
              "num arquivo ZIP."),
-            ("Grátis",
-             "A estante grátis guarda três textos. Desbloquear o Aloud tira o limite e é "
-             "grátis agora. Não há assinatura."),
+            ("Teste grátis",
+             "A estante grátis guarda três textos. Uma única compra tira o limite, e não há "
+             "assinatura."),
         ],
         "updated": "Escrito para o Aloud 3.4, novembro de 2026.",
         "cta_title": "Ouça sua lista de leitura",
         "cta_text": "O Aloud lê artigos, PDFs e livros EPUB com uma voz natural criada no seu "
-                    "iPhone. Funciona offline e é grátis, sem assinatura.",
+                    "iPhone. Funciona offline. Pague uma vez, sem assinatura.",
     },
 }

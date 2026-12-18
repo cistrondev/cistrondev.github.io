@@ -23,7 +23,7 @@ L = {
         "video": None,   # the film is in English; it stays on the English page
         "shots_dir": "it",
         "tagline": "Tutto ciò che puoi leggere, letto ad alta voce.",
-        "pricing": "Gratis",
+        "pricing": "Prova gratis · Sblocco una tantum",
         "platform": "iPhone e iPad · iOS 17 o successivo",
         "intro": (
             "Condividi un articolo, apri un PDF o incolla un testo qualsiasi.",
@@ -67,8 +67,8 @@ L = {
             "articoli e i documenti che ascolti vengono prima caricati lì, e i loro piani "
             "premium possono costare 139 $ l'anno, oppure 29 $ al mese, quasi 350 $ l'anno. "
             "Aloud crea ogni voce direttamente sul tuo iPhone, quindi ciò che leggi non "
-            "viene mai inviato da nessuna parte per essere letto. E non c'è abbonamento, e "
-            "tutta l'app è gratis in questo momento.",
+            "viene mai inviato da nessuna parte per essere letto. E non c'è abbonamento: un "
+            "solo acquisto facoltativo, tuo per sempre.",
         ),
         "access": (
             "Accessibilità",
@@ -104,8 +104,8 @@ L = {
     "faq": [
         ("Quale app di sintesi vocale per iPhone non ha abbonamento?", [
             "Aloud legge ad alta voce articoli, PDF, libri EPUB e qualsiasi testo con una "
-            "voce naturale. È gratis in questo momento e senza limiti: lo sblocco nell'app "
-            "non costa nulla. Non c'è abbonamento e niente si rinnova.",
+            "voce naturale. Si scarica gratis, e un solo acquisto in-app toglie il limite per "
+            "sempre. Non c'è abbonamento e niente si rinnova.",
             "Le voci vengono create sul tuo iPhone o iPad, quindi ciò che leggi non viene mai "
             "caricato per essere letto, e Aloud continua a leggere senza connessione. Nessun "
             "account, nessuna pubblicità, nessun tracciamento.",
@@ -163,8 +163,8 @@ L = {
         ]),
         ("Aloud è gratis?", [
             "Aloud si scarica gratis, con tutte le voci e le funzioni. Lo scaffale gratuito "
-            "contiene tre testi alla volta, e **Sblocca Aloud** toglie il limite. In questo "
-            "momento lo sblocco è gratis. Non c'è abbonamento. [Vedi su App Store](store).",
+            "contiene tre testi alla volta. Un acquisto una tantum, **Sblocca Aloud**, toglie "
+            "il limite. Non c'è abbonamento. [Vedi su App Store](store).",
         ]),
         ("Posso portare la mia lista di lettura da Pocket o Instapaper?", [
             "Sì. Esporta i tuoi link da Instapaper, Raindrop o i segnalibri del browser, "
@@ -172,7 +172,7 @@ L = {
             "un'esportazione che hai salvato da Pocket prima che chiudesse nel 2025. Un "
             "file ZIP si importa così com'è, senza decomprimerlo. Aloud "
             "mette in coda ogni link e scarica gli articoli uno a uno. Lo scaffale gratuito "
-            "contiene tre testi, e gli altri aspettano finché non sblocchi Aloud (gratis in questo momento) o non "
+            "contiene tre testi, e gli altri aspettano finché non sblocchi Aloud o non "
             "rimuovi un testo.",
         ]),
         ("Aloud carica i miei documenti?", [
@@ -244,13 +244,13 @@ L = {
              "I link di Instapaper, Raindrop, i segnalibri del browser o una vecchia "
              "esportazione di Pocket entrano da **Impostazioni** › **Importare da un file**, "
              "anche in un file ZIP."),
-            ("Gratis",
-             "Lo scaffale gratuito contiene tre testi. Sblocca Aloud toglie il limite ed è "
-             "gratis in questo momento. Non c'è abbonamento."),
+            ("Prova gratis",
+             "Lo scaffale gratuito contiene tre testi. Un solo acquisto toglie il limite, e "
+             "non c'è abbonamento."),
         ],
         "updated": "Scritto per Aloud 3.4, novembre 2026.",
         "cta_title": "Ascolta la tua lista di lettura",
         "cta_text": "Aloud legge articoli, PDF e libri EPUB con una voce naturale creata sul "
-                    "tuo iPhone. Funziona offline ed è gratis, senza abbonamento.",
+                    "tuo iPhone. Funziona offline. Paghi una volta, senza abbonamento.",
     },
 }

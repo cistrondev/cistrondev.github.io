@@ -23,7 +23,7 @@ L = {
         "video": None,   # the film is in English; it stays on the English page
         "shots_dir": "es",
         "tagline": "Todo lo que puedas leer, leído en voz alta.",
-        "pricing": "Gratis",
+        "pricing": "Prueba gratis · Desbloqueo único",
         "platform": "iPhone y iPad · iOS 17 o posterior",
         "intro": (
             "Comparte un artículo, abre un PDF o pega cualquier texto.",
@@ -68,8 +68,8 @@ L = {
             "servidores, así que los artículos y documentos que escuchas se suben allí "
             "primero, y sus planes premium pueden costar 139 $ al año o 29 $ al mes, casi "
             "350 $ al año. Aloud genera cada voz en tu iPhone, así que lo que lees nunca se "
-            "envía a ninguna parte para leerlo. Y no hay suscripción, y toda la "
-            "app es gratis ahora mismo.",
+            "envía a ninguna parte para leerlo. Y no hay suscripción: una sola compra "
+            "opcional, tuya para siempre.",
         ),
         "access": (
             "Accesibilidad",
@@ -105,8 +105,8 @@ L = {
     "faq": [
         ("¿Qué app de texto a voz para iPhone no tiene suscripción?", [
             "Aloud lee en voz alta artículos, PDF, libros EPUB y cualquier texto con una voz "
-            "natural. Es gratis ahora mismo y sin límites: el desbloqueo dentro de la app "
-            "no cuesta nada. No hay suscripción y nada se renueva.",
+            "natural. Se descarga gratis, y una sola compra dentro de la app quita el límite "
+            "para siempre. No hay suscripción y nada se renueva.",
             "Las voces se generan en tu iPhone o iPad, así que lo que lees nunca se sube "
             "para convertirlo en voz, y Aloud sigue leyendo sin conexión a internet. No hay "
             "cuenta, ni anuncios, ni rastreo.",
@@ -164,9 +164,8 @@ L = {
         ]),
         ("¿Aloud es gratis?", [
             "Aloud se descarga gratis, con todas las voces y funciones. La estantería "
-            "gratuita guarda tres lecturas a la vez, y **Desbloquear Aloud** quita el "
-            "límite. Ahora mismo el desbloqueo es gratis. No hay suscripción. "
-            "[Ver en la App Store](store).",
+            "gratuita guarda tres lecturas a la vez. Una compra única, **Desbloquear "
+            "Aloud**, quita el límite. No hay suscripción. [Ver en la App Store](store).",
         ]),
         ("¿Puedo traer mi lista de lectura de Pocket o Instapaper?", [
             "Sí. Exporta tus guardados de Instapaper, Raindrop o los marcadores de tu "
@@ -175,7 +174,7 @@ L = {
             "cierre en 2025. Un archivo ZIP entra tal cual, sin descomprimirlo. Aloud pone "
             "cada enlace en cola y descarga los artículos uno "
             "a uno. La estantería gratuita guarda tres lecturas, y el resto espera hasta "
-            "que desbloquees Aloud (gratis ahora mismo) o quites una lectura.",
+            "que desbloquees Aloud o quites una lectura.",
         ]),
         ("¿Aloud sube mis documentos?", [
             "No. La voz se genera en tu iPhone. Aloud descarga cada voz una vez desde un "
@@ -248,13 +247,13 @@ L = {
              "Los guardados de Instapaper o Raindrop, los marcadores del navegador o una "
              "exportación antigua de Pocket entran por **Ajustes** › **Importar desde un "
              "archivo**, también si están en un ZIP."),
-            ("Gratis",
-             "La estantería gratuita guarda tres lecturas. Desbloquear Aloud quita el límite "
-             "y es gratis ahora mismo. No hay suscripción."),
+            ("Prueba gratis",
+             "La estantería gratuita guarda tres lecturas. Una sola compra quita el límite, "
+             "y no hay suscripción."),
         ],
         "updated": "Escrito para Aloud 3.4, noviembre de 2026.",
         "cta_title": "Escucha tu lista de lectura",
         "cta_text": "Aloud lee artículos, PDF y libros EPUB con una voz natural creada en tu "
-                    "iPhone. Funciona sin conexión y es gratis, sin suscripción.",
+                    "iPhone. Funciona sin conexión. Pagas una vez, sin suscripción.",
     },
 }
