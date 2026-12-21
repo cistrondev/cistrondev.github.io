@@ -591,7 +591,8 @@ APPS = [
             "GPX files are read on your iPhone.",
             "No account, no analytics, no tracking.",
         ],
-        "network": "Only the map, which Apple Maps draws. Nothing about you is sent.",
+        "network": "Only the map, which Apple Maps draws, and the optional tips, which "
+                   "the App Store handles. Nothing about you is sent.",
         "note": "Pedometer is not a medical device and does not give medical advice.",
         "tile": [1, 2, 3],
         "languages": ["en", "de", "es", "fr", "it", "nl", "pt-BR", "ja"],

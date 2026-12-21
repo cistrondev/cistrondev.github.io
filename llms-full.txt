@@ -476,7 +476,7 @@ App Store rating: 4.7 out of 5
 Runs on: iPhone · iOS 17 or later
 App Store: https://apps.apple.com/app/id6822166433
 Privacy policy: https://cistrondev.github.io/pedometer/privacy/
-What it sends over the network: Only the map, which Apple Maps draws. Nothing about you is sent.
+What it sends over the network: Only the map, which Apple Maps draws, and the optional tips, which the App Store handles. Nothing about you is sent.
 This page in other languages: Deutsch https://cistrondev.github.io/pedometer/de/, Español https://cistrondev.github.io/pedometer/es/, Français https://cistrondev.github.io/pedometer/fr/, Italiano https://cistrondev.github.io/pedometer/it/, Nederlands https://cistrondev.github.io/pedometer/nl/, Português (Brasil) https://cistrondev.github.io/pedometer/pt-br/, 日本語 https://cistrondev.github.io/pedometer/ja/
 
 Steps, distance, and flights climbed, as plain numbers and charts. Pedometer reads Apple Health and puts today's count on your Lock Screen and Home Screen. Your iPhone counts steps on its own, and Apple Watch steps are included if you wear one. It also records walks, runs, and hikes on your iPhone or your Apple Watch.
