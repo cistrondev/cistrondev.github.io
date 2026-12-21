@@ -843,23 +843,23 @@ APPS = [
         "pricing": "Free · One-time unlock",
         "intro": (
             "Sleep Sonar records your night from the nightstand. It listens for snoring and sleep talk, and "
-            "follows your breathing with a sonar you can't hear, even if you make no sound.",
-            "Everything is worked out on your iPhone. There is no account, nothing is uploaded, and the only "
-            "audio it keeps are short clips of the sounds it recognised.",
+            "follows your breathing with a sonar most adults can't hear, even if you make no sound.",
+            "Everything is worked out on your iPhone. There is no account, nothing is uploaded, and the app "
+            "keeps only short clips: the sounds it recognised and any breathing pauses.",
         ),
         "features": [
             ("How much you snore",
              "Every night's report shows the minutes of snoring, the number of sleep-talk moments and the "
              "sounds in between, on one timeline. Drag a finger across it to see any moment."),
             ("When you slept",
-             "The home screen shows when you fell asleep and woke up, how long you slept and how much you "
-             "snored, with a summary of your last seven nights."),
+             "The home screen shows an estimate of when you fell asleep, when you woke up and how long you "
+             "slept, how much you snored, and a summary of your last seven nights."),
             ("Hear it back",
-             "Each snore, each bit of sleep talk and each cough is kept as a short clip, from three seconds "
-             "before to two seconds after, so you can play it in the morning."),
+             "Each snore, each bit of sleep talk and each cough is kept as a short clip, with some of what came "
+             "before and after it, so you can play it in the morning."),
             ("Breathing by sonar",
-             "The phone plays a sweep between 18 and 20 kHz, above what adults can hear, and reads its echo from "
-             "your chest. That gives your breathing rate all night, whether or not you snore."),
+             "The phone plays a sweep between 18 and 20 kHz, above what most adults can hear, and reads its "
+             "echo from your chest. That gives your breathing rate through the night, whether or not you snore."),
             ("Restless or asleep",
              "The sonar also sees when you turn over or get up, so the report shows your restless minutes and "
              "an estimate of how long you slept."),
@@ -867,14 +867,14 @@ APPS = [
              "Turn on Save to Apple Health and each night's time in bed, sleep estimate and breathing rate go "
              "into the Health app on your iPhone. The app never reads anything from Health."),
             ("Breathing pauses",
-             "Stretches of ten seconds or more without a breath while you lie still are listed for your "
+             "Stretches of more than ten seconds without a breath while you lie still are listed for your "
              "information. Sleep Sonar is not a medical device and does not diagnose sleep apnea."),
             ("A placement check",
-             "Lie down and breathe for 15 seconds: the app says whether it can find your breathing, how far "
-             "away you are, and what to change if not."),
+             "Lie down and breathe: the app says, usually within 30 seconds, whether it can find your "
+             "breathing, how far away you are, and what to change if not."),
             ("Free for a week of nights",
-             "Sleep Sonar keeps your last seven nights for free. Sleep Sonar Plus, a one-time purchase, opens "
-             "every night you record. There is no subscription."),
+             "Sleep Sonar opens the nights of the last seven days for free. Older nights stay on your iPhone, "
+             "and Sleep Sonar Plus, a one-time purchase, opens them. There is no subscription."),
             ("A bedside clock on iPhone Duo",
              "Stand the phone half open on the nightstand. Folded into a tent, the cover screen becomes a large, "
              "dim clock with your breathing rate under it; set like a laptop, the clock takes the upright half "
@@ -913,10 +913,15 @@ APPS = [
         "privacy_title": "Nothing leaves your iPhone.",
         "privacy": [
             "The sonar, the sound recognition and every report run on the phone.",
-            "The night is analysed as it happens, not recorded: only short clips of recognised sounds are kept.",
+            "The app analyses the night as it happens and keeps only short clips: the sounds it recognised and "
+            "any breathing pauses. While the phone is locked or another app is open, it keeps the loud "
+            "stretches until you next open it, then saves a clip of each sound it recognises in them and "
+            "deletes the stretches.",
             "There is no account, and nothing is uploaded. No analytics, no ads, no tracking.",
-            "Apple Health gets a night only if you turn that on, and the app reads nothing from it.",
-            "Delete a night to delete its clips; deleting the app deletes everything.",
+            "Apple Health gets a night only if you turn that on or add it yourself, and the app reads nothing "
+            "from it.",
+            "Delete a night to delete its clips. Deleting the app deletes what it saved on the phone; an "
+            "earlier backup keeps its copy.",
         ],
         "network": "Nothing about you. The App Store shows the price of Sleep Sonar Plus and handles the purchase.",
         "note": "",

@@ -21,7 +21,7 @@ Contact: cistron.support@icloud.com
 - [Atlas: Travel Map From Photos](https://cistrondev.github.io/atlas/): Every country and city you've been to, from your photos. Atlas finds the countries and cities you've been to in the photos on your iPhone and puts them on a world map. Free. App Store: https://apps.apple.com/app/id6826944036.
 - [Jobsite Calc: Feet Inch Math](https://cistrondev.github.io/jobsitecalc/): Feet, inches and fractions. A feet-inch-fraction calculator for framers, carpenters and contractors. Free · One-time unlock. App Store: https://apps.apple.com/app/id6827232124.
   - Guide: [How to lay out a stair stringer: risers, treads and the code check](https://cistrondev.github.io/jobsitecalc/stair-layout/)
-- [Sleep Sonar: Snore Recorder](https://cistrondev.github.io/sleepsonar/): Your snoring, sleep talk and breathing, recorded from the nightstand. Sleep Sonar records your night from the nightstand. It listens for snoring and sleep talk, and follows your breathing with a sonar you can't hear, even if you make no sound. Coming soon to the App Store.
+- [Sleep Sonar: Snore Recorder](https://cistrondev.github.io/sleepsonar/): Your snoring, sleep talk and breathing, recorded from the nightstand. Sleep Sonar records your night from the nightstand. It listens for snoring and sleep talk, and follows your breathing with a sonar most adults can't hear, even if you make no sound. Coming soon to the App Store.
 
 ## More
 

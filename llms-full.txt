@@ -788,28 +788,28 @@ Runs on: iPhone · iOS 17 or later
 Privacy policy: https://cistrondev.github.io/sleepsonar/privacy/
 What it sends over the network: Nothing about you. The App Store shows the price of Sleep Sonar Plus and handles the purchase.
 
-Sleep Sonar records your night from the nightstand. It listens for snoring and sleep talk, and follows your breathing with a sonar you can't hear, even if you make no sound. Everything is worked out on your iPhone. There is no account, nothing is uploaded, and the only audio it keeps are short clips of the sounds it recognised.
+Sleep Sonar records your night from the nightstand. It listens for snoring and sleep talk, and follows your breathing with a sonar most adults can't hear, even if you make no sound. Everything is worked out on your iPhone. There is no account, nothing is uploaded, and the app keeps only short clips: the sounds it recognised and any breathing pauses.
 
 ### Features
 
 - **How much you snore.** Every night's report shows the minutes of snoring, the number of sleep-talk moments and the sounds in between, on one timeline. Drag a finger across it to see any moment.
-- **When you slept.** The home screen shows when you fell asleep and woke up, how long you slept and how much you snored, with a summary of your last seven nights.
-- **Hear it back.** Each snore, each bit of sleep talk and each cough is kept as a short clip, from three seconds before to two seconds after, so you can play it in the morning.
-- **Breathing by sonar.** The phone plays a sweep between 18 and 20 kHz, above what adults can hear, and reads its echo from your chest. That gives your breathing rate all night, whether or not you snore.
+- **When you slept.** The home screen shows an estimate of when you fell asleep, when you woke up and how long you slept, how much you snored, and a summary of your last seven nights.
+- **Hear it back.** Each snore, each bit of sleep talk and each cough is kept as a short clip, with some of what came before and after it, so you can play it in the morning.
+- **Breathing by sonar.** The phone plays a sweep between 18 and 20 kHz, above what most adults can hear, and reads its echo from your chest. That gives your breathing rate through the night, whether or not you snore.
 - **Restless or asleep.** The sonar also sees when you turn over or get up, so the report shows your restless minutes and an estimate of how long you slept.
 - **Apple Health, if you want.** Turn on Save to Apple Health and each night's time in bed, sleep estimate and breathing rate go into the Health app on your iPhone. The app never reads anything from Health.
-- **Breathing pauses.** Stretches of ten seconds or more without a breath while you lie still are listed for your information. Sleep Sonar is not a medical device and does not diagnose sleep apnea.
-- **A placement check.** Lie down and breathe for 15 seconds: the app says whether it can find your breathing, how far away you are, and what to change if not.
-- **Free for a week of nights.** Sleep Sonar keeps your last seven nights for free. Sleep Sonar Plus, a one-time purchase, opens every night you record. There is no subscription.
+- **Breathing pauses.** Stretches of more than ten seconds without a breath while you lie still are listed for your information. Sleep Sonar is not a medical device and does not diagnose sleep apnea.
+- **A placement check.** Lie down and breathe: the app says, usually within 30 seconds, whether it can find your breathing, how far away you are, and what to change if not.
+- **Free for a week of nights.** Sleep Sonar opens the nights of the last seven days for free. Older nights stay on your iPhone, and Sleep Sonar Plus, a one-time purchase, opens them. There is no subscription.
 - **A bedside clock on iPhone Duo.** Stand the phone half open on the nightstand. Folded into a tent, the cover screen becomes a large, dim clock with your breathing rate under it; set like a laptop, the clock takes the upright half and the night's details the flat half. The screen stays on, the clock drifts a little each minute to spare the display, and a tap dims it further.
 
 ### Privacy: Nothing leaves your iPhone.
 
 - The sonar, the sound recognition and every report run on the phone.
-- The night is analysed as it happens, not recorded: only short clips of recognised sounds are kept.
+- The app analyses the night as it happens and keeps only short clips: the sounds it recognised and any breathing pauses. While the phone is locked or another app is open, it keeps the loud stretches until you next open it, then saves a clip of each sound it recognises in them and deletes the stretches.
 - There is no account, and nothing is uploaded. No analytics, no ads, no tracking.
-- Apple Health gets a night only if you turn that on, and the app reads nothing from it.
-- Delete a night to delete its clips; deleting the app deletes everything.
+- Apple Health gets a night only if you turn that on or add it yourself, and the app reads nothing from it.
+- Delete a night to delete its clips. Deleting the app deletes what it saved on the phone; an earlier backup keeps its copy.
 
 ### Questions and answers
 
@@ -819,11 +819,11 @@ Yes. Put the phone on the nightstand and start the night. Sleep Sonar listens al
 
 **Is Sleep Sonar free?**
 
-Yes. Sleep Sonar is free and keeps your last seven nights open. Sleep Sonar Plus, a one-time purchase, opens every night you record, with its report and its clips. Nights older than a week stay on your iPhone until you delete them, so Plus also opens the ones you recorded before buying it. There is no subscription.
+Yes. Sleep Sonar is free and opens the nights of the last seven days. Older nights stay on your iPhone until you delete them, and Sleep Sonar Plus, a one-time purchase, opens them with their reports and clips, also the ones you recorded before buying it. There is no subscription.
 
 **Does it work if I don't snore?**
 
-Yes. Besides listening, the phone plays a sweep between 18 and 20 kHz, too high for adults to hear, and reads its echo from your chest. That shows your breathing rate, how restless you were and an estimate of how long you slept, whether or not you make a sound.
+Yes. Besides listening, the phone plays a sweep between 18 and 20 kHz, too high for most adults to hear, and reads its echo from your chest. That shows your breathing rate, how restless you were and an estimate of how long you slept, whether or not you make a sound.
 
 **Does it work with Apple Health?**
 
@@ -831,21 +831,21 @@ Yes, if you want it to. Turn on Save to Apple Health on the home screen and each
 
 **Does it record me all night?**
 
-No. The sound is analysed as it happens and discarded. The app keeps only short clips of the sounds it recognises, from three seconds before to two seconds after each one. Everything stays on your iPhone: there is no account and nothing is uploaded.
+It listens all night and keeps only short clips: each sound it recognises, with some of what came before and after it (40 seconds at most), and each breathing pause (66 seconds at most). Everything else is analysed and discarded as it happens. While the phone is locked or another app is open, iOS doesn't let the app recognise sounds, so it keeps the loud stretches until you next open it, saves a clip of each sound it recognises in them and deletes the stretches. There is no account and nothing is uploaded.
 
 **Can I hear the sonar? Can my dog?**
 
-Adults can't hear it: it sits between 18 and 20 kHz. Some dogs and cats can, so if a pet reacts, turn the sonar off on the home screen. The sound detection keeps working without it.
+Most adults can't hear it: it sits between 18 and 20 kHz. Children and some young adults may. Some dogs and cats can, so if a pet reacts, turn the sonar off on the home screen. The sound detection keeps working without it.
 
 **Where should the phone go?**
 
-On the nightstand on your side of the bed, an arm's length from your chest (30 to 70 cm), about mattress height and plugged in. Lay it face up with the bottom edge toward you, or stand it upright in a stand, vertical with the screen toward you. Not sideways: on its side the sonar finds your breathing far less often. The placement check tells you within 15 seconds whether it can find your breathing.
+On the nightstand on your side of the bed, an arm's length from your chest (30 to 70 cm), about mattress height and plugged in. Lay it face up with the bottom edge toward you, or stand it upright in a stand, vertical with the screen toward you. Not sideways: on its side the sonar finds your breathing far less often. The placement check tells you, usually within 30 seconds, whether it can find your breathing.
 
 **Does it detect sleep apnea?**
 
-No. Sleep Sonar is not a medical device. It can show stretches of ten seconds or more without a breath while you lie still, for your information, but it cannot diagnose sleep apnea or anything else. If you see many pauses on most nights, or someone has noticed you stop breathing in your sleep, talk to a doctor.
+No. Sleep Sonar is not a medical device. It can show stretches of more than ten seconds without a breath while you lie still, for your information, but it cannot diagnose sleep apnea or anything else. If you see many pauses on most nights, or someone has noticed you stop breathing in your sleep, talk to a doctor.
 
 **Does Sleep Sonar upload anything?**
 
-No. Its only connection is the App Store, for the optional Sleep Sonar Plus purchase. The sonar, the sound recognition and every report run on your iPhone, and deleting the app deletes everything it saved. Privacy policy.
+No. Its only connection is the App Store, for the optional Sleep Sonar Plus purchase. The sonar, the sound recognition and every report run on your iPhone, and deleting the app deletes what it saved on the phone. An earlier backup keeps its copy. Privacy policy.
 
