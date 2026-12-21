@@ -1,7 +1,10 @@
 # Pedometer in German ("du", as in the app and the App Store text). Keys are
 # explained in content/unfollowers/en.py; facts to keep true are in en.py.
-# App words from Shared/Localizable.xcstrings (Verbinden, Gehen, Laufen, Gehen
-# und Laufen, Tagesziele, Pedometer unterstützen); iOS words are Apple's German.
+# App words from Shared/Localizable.xcstrings (Verbinden, Gehen, Laufen, Wandern,
+# Trainings, Route, Aufzeichnen, Zugriff erlauben, In Apple Health sichern, Zu
+# Trainings hinzufügen, Als Route sichern, Abseits der Route, Tagesziele,
+# Pedometer unterstützen); iOS and watchOS words are Apple's German (Dateien,
+# Komplikationen, Zifferblatt; a hike is saved as Training „Wandern“).
 import runpy
 from pathlib import Path
 
@@ -20,25 +23,42 @@ L = {
             "Schritte, Strecke und Stockwerke, als klare Zahlen und Diagramme.",
             "Pedometer liest Apple Health und zeigt die heutigen Werte auf deinem "
             "Sperrbildschirm und Home-Bildschirm. Dein iPhone zählt deine Schritte selbst, "
-            "und wenn du eine Apple Watch trägst, zählen ihre Schritte mit.",
+            "und wenn du eine Apple Watch trägst, zählen ihre Schritte mit. Spaziergänge, "
+            "Läufe und Wanderungen zeichnest du mit dem iPhone oder der Apple Watch auf.",
         ),
         "features": [
             ("Heute",
              "Deine Schritte neben deinem Ziel, mit dem, was noch fehlt. Strecke und "
              "Stockwerke neben ihren Zielen, dazu Aktivitätsenergie und Gehtempo."),
-            ("Gehen und Laufen",
-             "Zeichne einen Spaziergang oder Lauf per GPS auf: deine Route auf der Karte, "
-             "mit Tempo oder Pace, Höhe, Anstieg und Kalorien. Jeder wird mit Route in "
-             "Apple Health gesichert."),
+            ("Gehen, Laufen und Wandern",
+             "Zeichne einen Spaziergang, einen Lauf oder eine Wanderung per GPS auf: deine "
+             "Route auf der Karte, mit Tempo oder Pace, Höhe, Anstieg und Kalorien. Jede "
+             "Aufzeichnung wird mit Route in Apple Health gesichert."),
+            ("Apple Watch",
+             "Deine heutigen Schritte neben deinem Ziel, mit Strecke, Stockwerken, "
+             "Aktivitätsenergie und deinem Tag Stunde für Stunde. Zeichne am Handgelenk "
+             "einen Spaziergang, einen Lauf oder eine Wanderung auf. Die Aufzeichnung wird "
+             "in Apple Health gesichert und erscheint auf deinem iPhone unter „Trainings“. "
+             "Komplikationen bringen deine Schritte, Strecke oder Stockwerke auf das "
+             "Zifferblatt."),
             ("Herzfrequenz live",
              "Mit AirPods Pro 3, Powerbeats Pro 2 oder einem Bluetooth-Brustgurt siehst du "
-             "deine Herzfrequenz live beim Gehen und Laufen (iOS 26)."),
+             "deine Herzfrequenz live beim Gehen, Laufen und Wandern (iOS 26)."),
             ("Auf dem Sperrbildschirm",
              "Unterwegs bleiben Zeit, Strecke, Tempo, Herzfrequenz und Kalorien auf dem "
              "Sperrbildschirm, mit einer Pausetaste."),
             ("Einen Spaziergang teilen",
-             "Ein Bild von jedem Spaziergang oder Lauf, mit der Karte und deinen Werten, "
-             "für jede App."),
+             "Ein Bild von jedem Spaziergang, Lauf oder jeder Wanderung, mit der Karte und "
+             "deinen Werten, für jede App."),
+            ("GPX-Dateien und Routen",
+             "Füge eine GPX-Datei mit Zeitangaben als Spaziergang, Lauf oder Wanderung zu "
+             "„Trainings“ hinzu, oder sichere eine beliebige GPX-Datei als Route. Auf dem "
+             "iPhone zeigt die Karte die Route beim Aufzeichnen, mit der verbleibenden "
+             "Strecke, sobald du auf der Route bist."),
+            ("Trainings aus Apple Health",
+             "Unter „Trainings“ siehst du auch die Spaziergänge, Läufe und Wanderungen, die "
+             "deine Apple Watch und andere Apps in Apple Health sichern. Öffne ein Training, "
+             "um seine Werte, Diagramme und, falls vorhanden, seine Route zu sehen."),
             ("Deine eigenen Ziele",
              "Lege ein Tagesziel für Schritte, Strecke und Stockwerke fest. Sie beginnen "
              "bei 10.000 Schritten, 8 km und 10 Stockwerken."),
@@ -47,10 +67,26 @@ L = {
              "Jahr, mit Tagesdurchschnitt und Vergleich zum Zeitraum davor."),
             ("Widgets für den Sperrbildschirm",
              "Schritte und Strecke, jeweils in einem Ring, der sich bei deinem Ziel "
-             "schließt, und Stockwerke mit einer Figur, die eine Treppe hinaufsteigt."),
-            ("Widget für den Home-Bildschirm",
-             "Dieselbe Karte wie in der App, klein, mittelgroß oder groß. Hell, dunkel oder "
-             "automatisch, und auf Wunsch nur mit den Schritten."),
+             "schließt, und Stockwerke mit einer Figur, die eine Treppe hinaufsteigt. Vier "
+             "weitere passen auch auf den Sperrbildschirm: Stundenbalken, Stempel, Zielzeit "
+             "und Letzter Spaziergang."),
+            ("Widgets für den Home-Bildschirm",
+             "Acht Widgets stehen zur Wahl, jedes hell, dunkel oder automatisch. „Heute“ ist "
+             "dieselbe Karte wie in der App, klein, mittelgroß oder groß, auf Wunsch nur mit "
+             "den Schritten. Die anderen gibt es klein und mittelgroß, „Stempel“ und "
+             "„Zielzeit“ auch groß."),
+            ("Widgets für dein Ziel",
+             "„Ring“ schließt sich, wenn deine Schritte dein Ziel erreichen. „Füllstand“ zeigt "
+             "deine Schritte als Pegel, der zu deinem Ziel hin steigt. „Stempel“ ist eine "
+             "Monatsseite mit einem Stempel für jeden Tag, an dem du dein Schrittziel "
+             "erreichst. „Zielzeit“ zeigt, wann du es wahrscheinlich erreichst, wenn der Rest "
+             "des Tages wie ein üblicher Tag verläuft."),
+            ("Widgets für deinen Tag",
+             "„Stundenbalken“ zeigt die heutigen Schritte Stunde für Stunde und den Rest eines "
+             "üblichen Tages in Grau. „Sky Line“ zeigt, wie viele Schritte heute noch fehlen, "
+             "unter einem Himmel, der der Sonne folgt. „Letzter Spaziergang“ zeigt, was du "
+             "zuletzt mit deinem iPhone aufgezeichnet hast, ob Spaziergang, Lauf oder "
+             "Wanderung, mit der Route."),
             ("Pro Stunde",
              "Die heutigen Schritte Stunde für Stunde, neben deinem üblichen Tag der "
              "letzten vier Wochen."),
@@ -59,29 +95,30 @@ L = {
              "Monate für Schritte, Stockwerke und Gehtempo."),
             ("Deine Farbe",
              "Graphit, Blau, Grün, Orange, Pink oder Lila für die Zielbalken, die "
-             "Diagramme und das Widget."),
+             "Diagramme und die Widgets auf dem Home-Bildschirm."),
         ],
-        "privacy_title": "Nichts verlässt dein iPhone.",
+        "privacy_title": "Nichts wird hochgeladen.",
         "privacy": [
-            "Liest Apple Health und schreibt nur die Spaziergänge und Läufe hinein, die du "
-            "aufzeichnest.",
+            "Liest Apple Health und schreibt nur die Spaziergänge, Läufe und Wanderungen "
+            "hinein, die du aufzeichnest, und auf Wunsch die Aktivitäten, die du importierst.",
             "Dein Standort wird nur während einer Aufzeichnung verwendet und bleibt auf "
-            "deinem iPhone.",
-            "Alles wird auf deinem iPhone gezählt und gespeichert. Nichts wird hochgeladen.",
+            "deinem iPhone und deiner Apple Watch.",
+            "Alles wird auf deinem iPhone und deiner Apple Watch gezählt und gespeichert, "
+            "und GPX-Dateien werden auf deinem iPhone gelesen.",
             "Kein Konto, keine Analyse, kein Tracking.",
         ],
         "note": "Pedometer ist kein Medizinprodukt und gibt keine medizinischen Ratschläge.",
         "shots": [
-            "Schritte auf dem Sperrbildschirm: ein Schrittzähler-Widget, daneben Strecke und Treppen.",
+            "Schritte auf dem Sperrbildschirm: ein Schrittzähler-Widget in drei Formen, daneben Strecke und Treppen.",
             "Jeder Schritt zählt: liest Apple Health, Schritte der Apple Watch zählen mit.",
-            "Gehen und Laufen auf der Karte: Tempo, Höhe, Kalorien und Herzfrequenz.",
-            "Live verfolgen, danach teilen: der Sperrbildschirm unterwegs, ein Bild danach.",
-            "Auch auf dem Home-Bildschirm: dieselbe Karte, klein oder mittelgroß.",
+            "Gehen, Laufen und Wandern: Zeichne deine Route per GPS auf oder folge der Route einer GPX-Datei.",
+            "Live verfolgen, danach teilen: Live-Werte auf dem Sperrbildschirm und ein Bild deiner Route für jede App.",
+            "Auch auf dem Home-Bildschirm: acht Widgets, darunter ein Zielring, Schritte pro Stunde und dein letzter Spaziergang.",
             "Dein Tag, Stunde für Stunde: die heutigen Schritte neben einem üblichen Tag.",
-            "Dein bester Tag, Woche und Monat: Summen für jeden Monat und jedes Jahr.",
-            "Wähle deine Farbe: sechs Farben für Zielbalken, Diagramme und Widget.",
+            "Ziel erreicht, Tag für Tag: Ein Kalender markiert jeden Tag, an dem du dein Schrittziel erreichst.",
+            "Wähle deine Farbe: sechs Farben für Zielbalken, Diagramme und Widgets.",
             "Deine Woche auf einen Blick: Tagesbalken, Durchschnitt und Veränderung.",
-            "Nichts verlässt dein iPhone: kein Konto, kein Tracking.",
+            "Nichts wird hochgeladen: kein Konto, kein Tracking.",
         ],
     },
     "guide_link": "So bringst du einen Schrittzähler auf den Sperrbildschirm deines iPhones",
@@ -89,8 +126,9 @@ L = {
         ("Gibt es einen kostenlosen Schrittzähler fürs iPhone ohne Abo?", [
             "Pedometer ist kostenlos, ohne Abo und ohne Konto. Die App zeigt Schritte, "
             "Strecke und Stockwerke als klare Zahlen und Diagramme und legt sie als Widgets "
-            "auf den Sperrbildschirm und den Home-Bildschirm. Sie zeichnet auch Spaziergänge "
-            "und Läufe per GPS auf. Eine optionale Trinkgeldkasse schaltet nichts frei. "
+            "auf den Sperrbildschirm und den Home-Bildschirm. Sie zeichnet auch Spaziergänge, "
+            "Läufe und Wanderungen per GPS auf und hat eine App für die Apple Watch. Eine "
+            "optionale Trinkgeldkasse schaltet nichts frei. "
             "[Im App Store ansehen](store).",
         ]),
         ("Wie zeige ich meine Schritte auf dem Sperrbildschirm des iPhones?", [
@@ -104,23 +142,62 @@ L = {
                 "Tippe auf **Fertig**.",
             ],
             "Die Widgets für Schritte und Strecke stehen in einem Ring, der sich bei deinem "
-            "Ziel schließt. [Schritt-für-Schritt-Anleitung](guide).",
+            "Ziel schließt. Vier weitere Widgets passen auch auf den Sperrbildschirm: "
+            "Stundenbalken, Stempel, Zielzeit und Letzter Spaziergang. "
+            "[Schritt-für-Schritt-Anleitung](guide).",
         ]),
         ("Brauche ich eine Apple Watch?", [
-            "Nein. Dein iPhone zählt deine Schritte selbst, wenn du es bei dir trägst. Wenn "
-            "du auch eine Apple Watch trägst, liest Pedometer Apple Health, das die Schritte "
-            "beider Geräte zusammenführt, ohne sie doppelt zu zählen.",
+            "Nein. Dein iPhone zählt deine Schritte selbst, wenn du es bei dir trägst, und "
+            "zeichnet Spaziergänge, Läufe und Wanderungen ohne Uhr auf. Wenn du auch eine "
+            "Apple Watch trägst, liest Pedometer Apple Health, das die Schritte beider "
+            "Geräte zusammenführt, ohne sie doppelt zu zählen.",
         ]),
-        ("Kann die App Spaziergänge und Läufe per GPS aufzeichnen?", [
-            "Ja. Tippe unter **Gehen und Laufen** auf **Gehen** oder **Laufen**. Die Karte "
-            "zeichnet deine Route und zeigt Zeit, Strecke, Tempo oder Pace, Kalorien, Höhe "
-            "und Anstieg. Unterwegs bleiben die Werte auf dem Sperrbildschirm, mit einer "
-            "Pausetaste. Jeder Spaziergang wird mit Route in Apple Health gesichert, und du "
-            "kannst ein Bild davon teilen.",
+        ("Gibt es Pedometer auch für die Apple Watch?", [
+            "Ja. Die App auf der Apple Watch zeigt deine heutigen Schritte neben deinem "
+            "Ziel, mit Strecke, Stockwerken und Aktivitätsenergie, und deinen Tag Stunde für "
+            "Stunde. Sie verwendet die Ziele und die Farbe, die du auf deinem iPhone "
+            "festgelegt hast. Um auf der Uhr einen Spaziergang, einen Lauf oder eine "
+            "Wanderung aufzuzeichnen, scrolle zu **Aufzeichnen** und tippe auf **Gehen**, "
+            "**Laufen** oder **Wandern**. Jede Aufzeichnung wird in Apple Health gesichert "
+            "und erscheint auf deinem iPhone unter **Trainings**. Komplikationen bringen "
+            "deine Schritte, Strecke oder Stockwerke auf das Zifferblatt.",
         ]),
-        ("Kann sie meine Herzfrequenz ohne Apple Watch zeigen?", [
+        ("Kann die App Spaziergänge, Läufe und Wanderungen per GPS aufzeichnen?", [
+            "Ja. Öffne **Trainings** und tippe auf **Gehen**, **Laufen** oder **Wandern**. "
+            "Die Karte zeichnet deine Route und zeigt Zeit, Strecke, Tempo oder Pace, "
+            "Kalorien, Höhe und Anstieg. Unterwegs bleiben die Werte auf dem "
+            "Sperrbildschirm, mit einer Pausetaste. Jede Aufzeichnung wird mit Route in "
+            "Apple Health gesichert, eine Wanderung als Training „Wandern“, und du kannst "
+            "ein Bild davon teilen.",
+        ]),
+        ("Zeigt Pedometer Trainings aus Apple Health?", [
+            "Ja. Unter **Trainings** siehst du auch die Spaziergänge, Läufe und Wanderungen, "
+            "die deine Apple Watch und andere Apps in Apple Health sichern. Wenn Pedometer "
+            "fragt, tippe auf **Zugriff erlauben**, damit die App sie lesen darf. Öffne ein "
+            "Training, um seine Werte, Diagramme und, falls vorhanden, seine Route zu sehen.",
+        ]),
+        ("Kann ich eine GPX-Datei importieren?", [
+            "Ja. Öffne eine GPX-Datei aus der App „Dateien“, aus „Mail“, per AirDrop oder "
+            "aus einer anderen App in Pedometer, oder tippe oben in **Trainings** auf die "
+            "Taste zum Importieren. Hat die Datei Zeitangaben, wähle **Gehen**, **Laufen** "
+            "oder **Wandern**, schalte **In Apple Health sichern** ein, wenn du sie auch "
+            "dort haben möchtest, und tippe auf **Zu Trainings hinzufügen**. Sie wird als "
+            "vergangene Aktivität hinzugefügt. Mit **Als Route sichern** wird jede GPX-Datei "
+            "zu einer Route. Eine Datei ohne Zeitangaben oder von einer Rad- oder Autofahrt "
+            "kann nur als Route gesichert werden.",
+        ]),
+        ("Kann ich mit Pedometer einer Route folgen?", [
+            "Ja, auf dem iPhone. Sichere zuerst eine GPX-Datei als Route. Tippe in "
+            "**Trainings** unter den Starttasten auf **Route**, wähle die Route und tippe "
+            "dann auf **Gehen**, **Laufen** oder **Wandern**. Die Karte zeigt die Route, "
+            "während du aufzeichnest. Eine Anzeige nennt die Strecke bis zum Start, dann die "
+            "verbleibende Strecke, sobald du auf der Route bist, oder **Abseits der Route**, "
+            "wenn du sie verlässt.",
+        ]),
+        ("Kann die App meine Herzfrequenz ohne Apple Watch zeigen?", [
             "Ja, mit iOS 26. Mit AirPods Pro 3, Powerbeats Pro 2 oder einem "
-            "Bluetooth-Brustgurt siehst du deine Herzfrequenz live beim Gehen und Laufen.",
+            "Bluetooth-Brustgurt siehst du deine Herzfrequenz live beim Gehen, Laufen und "
+            "Wandern.",
         ]),
         ("Kann ich mein tägliches Schrittziel ändern?", [
             "Ja. Unter **Tagesziele** legst du Ziele für Schritte, Strecke und Stockwerke "
@@ -133,10 +210,12 @@ L = {
             "wenn du möchtest. Es ist freiwillig und schaltet nichts frei.",
         ]),
         ("Lädt Pedometer meine Gesundheitsdaten hoch?", [
-            "Nein. Alles wird auf deinem iPhone gezählt und gespeichert, nichts wird "
-            "hochgeladen. Pedometer liest Apple Health und schreibt nur die Spaziergänge und "
-            "Läufe hinein, die du aufzeichnest. Dein Standort wird nur während einer "
-            "Aufzeichnung verwendet. Kein Konto, keine Analyse, kein Tracking. "
+            "Nein. Alles wird auf deinem iPhone und deiner Apple Watch gezählt und "
+            "gespeichert, nichts wird hochgeladen. Pedometer liest Apple Health und schreibt "
+            "nur die Spaziergänge, Läufe und Wanderungen hinein, die du aufzeichnest, und "
+            "auf Wunsch die Aktivitäten, die du importierst. GPX-Dateien werden auf deinem "
+            "iPhone gelesen. Dein Standort wird nur während einer Aufzeichnung verwendet. "
+            "Kein Konto, keine Analyse, kein Tracking. "
             "[Datenschutzerklärung (auf Englisch)](privacy).",
         ]),
     ],
@@ -171,33 +250,42 @@ L = {
             ("Das Widget hinzufügen",
              "Tippe auf den Bereich für Widgets unter der Uhr. Suche **Pedometer** in der "
              "Liste und tippe auf Schritte, Strecke oder Treppensteigen. Du kannst mehrere "
-             "hinzufügen."),
+             "hinzufügen. In derselben Liste stehen auch Stundenbalken, Stempel, Zielzeit und "
+             "Letzter Spaziergang."),
             ("Auf Fertig tippen",
              "Deine Schritte stehen jetzt auf dem Sperrbildschirm und werden über den Tag "
              "aktualisiert."),
             ("Auch auf den Home-Bildschirm",
              "Halte eine freie Stelle des Home-Bildschirms gedrückt, tippe auf "
-             "**Bearbeiten** und dann auf **Widget hinzufügen**. Suche Pedometer und wähle "
-             "klein, mittelgroß oder groß. Das große Widget zeigt dazu den Tag Stunde für "
-             "Stunde."),
+             "**Bearbeiten** und dann auf **Widget hinzufügen**. Suche Pedometer und wische zu "
+             "dem Widget und der Größe, die du möchtest. Es gibt acht Widgets: Heute, Ring, "
+             "Stundenbalken, Sky Line, Füllstand, Stempel, Zielzeit und Letzter Spaziergang. "
+             "Das große Widget „Heute“ zeigt dazu den Tag Stunde für Stunde."),
         ],
         "tips": [
             ("Hell, dunkel oder nur Schritte",
-             "Halte das Widget auf dem Home-Bildschirm gedrückt und wähle **Widget "
-             "bearbeiten**, um es hell oder dunkel zu machen oder nur die Schritte zu zeigen."),
+             "Halte ein Widget auf dem Home-Bildschirm gedrückt und wähle **Widget "
+             "bearbeiten**, um es hell oder dunkel zu machen. Das Widget „Heute“ kann auch nur "
+             "die Schritte zeigen."),
             ("Eine Farbe wählen",
              "Graphit, Blau, Grün, Orange, Pink oder Lila, für die Zielbalken, die "
-             "Diagramme und das Widget."),
+             "Diagramme und die Widgets auf dem Home-Bildschirm."),
             ("Unterwegs?",
-             "Tippe in der App auf **Gehen** oder **Laufen**, um deine Route per GPS "
-             "aufzuzeichnen. Die Werte bleiben unterwegs auf dem Sperrbildschirm."),
-            ("Nichts verlässt dein iPhone",
-             "Pedometer hat kein Konto und lädt nichts hoch. Die App liest Apple Health auf "
-             "deinem iPhone."),
+             "Öffne **Trainings** und tippe auf **Gehen**, **Laufen** oder **Wandern**, um "
+             "deine Route per GPS aufzuzeichnen. Die Werte bleiben unterwegs auf dem "
+             "Sperrbildschirm."),
+            ("Auch auf der Apple Watch",
+             "Die Komplikationen von Pedometer bringen deine Schritte, Strecke oder "
+             "Stockwerke auf das Zifferblatt. Füge eine hinzu, wenn du das Zifferblatt "
+             "bearbeitest."),
+            ("Nichts wird hochgeladen",
+             "Pedometer hat kein Konto. Die App liest Apple Health und speichert alles auf "
+             "deinem iPhone und deiner Apple Watch."),
         ],
-        "updated": "Geschrieben für Pedometer 1.5 unter iOS 26, Oktober 2026.",
+        "updated": "Geschrieben für Pedometer 1.9 unter iOS 26, Dezember 2026.",
         "cta_title": "Deine Schritte auf einen Blick",
-        "cta_text": "Ein kostenloser Schrittzähler für Sperrbildschirm und Home-Bildschirm, "
-                    "mit Spaziergängen und Läufen auf der Karte. Kein Konto, kein Abo.",
+        "cta_text": "Ein kostenloser Schrittzähler für Sperrbildschirm, Home-Bildschirm und "
+                    "Apple Watch, mit Spaziergängen, Läufen und Wanderungen auf der Karte. "
+                    "Kein Konto, kein Abo.",
     },
 }

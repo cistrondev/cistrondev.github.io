@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pedometer: Your steps, on your Lock Screen.</title>
-  <meta name="description" content="Steps, distance, and flights climbed, as plain numbers and charts. Pedometer reads Apple Health and puts today&#x27;s count on your Lock Screen and Home Screen. Your iPhone counts steps on its own, and Apple Watch steps are included if you wear one.">
+  <meta name="description" content="Steps, distance, and flights climbed, as plain numbers and charts. Pedometer reads Apple Health and puts today&#x27;s count on your Lock Screen and Home Screen. Your iPhone counts steps on its own, and Apple Watch steps are included if you wear one. It also records walks, runs, and hikes on your iPhone or your Apple Watch.">
   <meta name="theme-color" content="#ffffff">
   <meta name="google-site-verification" content="0HO-cftcZWuRyvlFjb1OlFsgFgWXaGyS6AsLK70I34Q">
   <meta name="toolradar-verify" content="toolradar-verify-rOrqezKzteNECKs2sFwvBf">
@@ -13,7 +13,7 @@
   <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png?v=98163ec7">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=97c86b02">
   <meta property="og:title" content="Pedometer: Your steps, on your Lock Screen.">
-  <meta property="og:description" content="Steps, distance, and flights climbed, as plain numbers and charts. Pedometer reads Apple Health and puts today&#x27;s count on your Lock Screen and Home Screen. Your iPhone counts steps on its own, and Apple Watch steps are included if you wear one.">
+  <meta property="og:description" content="Steps, distance, and flights climbed, as plain numbers and charts. Pedometer reads Apple Health and puts today&#x27;s count on your Lock Screen and Home Screen. Your iPhone counts steps on its own, and Apple Watch steps are included if you wear one. It also records walks, runs, and hikes on your iPhone or your Apple Watch.">
   <meta name="apple-itunes-app" content="app-id=6822166433">
   <link rel="stylesheet" href="../assets/site.css?v=1ee3f916">
   <script src="../assets/site.js?v=ddfd6725" defer></script>
@@ -39,7 +39,7 @@
    "alternateName": "Pedometer",
    "url": "https://cistrondev.github.io/pedometer/",
    "inLanguage": "en",
-   "description": "Steps, distance, and flights climbed, as plain numbers and charts. Pedometer reads Apple Health and puts today's count on your Lock Screen and Home Screen. Your iPhone counts steps on its own, and Apple Watch steps are included if you wear one.",
+   "description": "Steps, distance, and flights climbed, as plain numbers and charts. Pedometer reads Apple Health and puts today's count on your Lock Screen and Home Screen. Your iPhone counts steps on its own, and Apple Watch steps are included if you wear one. It also records walks, runs, and hikes on your iPhone or your Apple Watch.",
    "applicationCategory": "HealthApplication",
    "operatingSystem": "iOS 17.0 or later",
    "availableOnDevice": "iPhone",
@@ -61,14 +61,19 @@
    ],
    "featureList": [
     "Today",
-    "Walks and runs",
+    "Walks, runs, and hikes",
+    "Apple Watch",
     "Live heart rate",
     "On the Lock Screen",
     "Share a walk",
+    "GPX files and routes",
+    "Workouts from Apple Health",
     "Your own goals",
     "History",
     "Lock Screen widgets",
-    "Home Screen widget",
+    "Home Screen widgets",
+    "Widgets for your goal",
+    "Widgets for your day",
     "By hour",
     "Records",
     "Your color"
@@ -95,7 +100,7 @@
      "name": "What is a free step counter app for iPhone without a subscription?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Pedometer is free, with no subscription and no account. It shows your steps, distance and flights climbed as plain numbers and charts, and puts them on your Lock Screen and Home Screen as widgets. It also records walks and runs with GPS. An optional tip jar unlocks nothing. <a href=\"https://apps.apple.com/app/id6822166433\">See it on the App Store<\/a>.<\/p>"
+      "text": "<p>Pedometer is free, with no subscription and no account. It shows your steps, distance and flights climbed as plain numbers and charts, and puts them on your Lock Screen and Home Screen as widgets. It also records walks, runs and hikes with GPS, and it has an Apple Watch app. An optional tip jar unlocks nothing. <a href=\"https://apps.apple.com/app/id6822166433\">See it on the App Store<\/a>.<\/p>"
      }
     },
     {
@@ -103,7 +108,7 @@
      "name": "How do I show my step count on the iPhone Lock Screen?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<ol><li>Install Pedometer, open it and tap <strong>Connect<\/strong> to let it read Apple Health.<\/li><li>Touch and hold the Lock Screen, tap <strong>Customize<\/strong>, then choose the Lock Screen.<\/li><li>Tap the widget area under the clock, choose <strong>Pedometer<\/strong>, and add Steps, Distance or Flights climbed.<\/li><li>Tap <strong>Done<\/strong>.<\/li><\/ol><p>The steps and distance widgets sit in a ring that closes at your goal. <a href=\"https://cistrondev.github.io/pedometer/step-counter-lock-screen/\">Step-by-step guide<\/a>.<\/p>"
+      "text": "<ol><li>Install Pedometer, open it and tap <strong>Connect<\/strong> to let it read Apple Health.<\/li><li>Touch and hold the Lock Screen, tap <strong>Customize<\/strong>, then choose the Lock Screen.<\/li><li>Tap the widget area under the clock, choose <strong>Pedometer<\/strong>, and add Steps, Distance or Flights climbed.<\/li><li>Tap <strong>Done<\/strong>.<\/li><\/ol><p>The steps and distance widgets sit in a ring that closes at your goal. Four more widgets fit the Lock Screen too: Hour Bars, Stamps, Goal Time and Last Walk. <a href=\"https://cistrondev.github.io/pedometer/step-counter-lock-screen/\">Step-by-step guide<\/a>.<\/p>"
      }
     },
     {
@@ -111,15 +116,47 @@
      "name": "Do I need an Apple Watch?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>No. Your iPhone counts your steps on its own when you carry it. If you also wear an Apple Watch, Pedometer reads Apple Health, which combines the steps from both without counting them twice.<\/p>"
+      "text": "<p>No. Your iPhone counts your steps on its own when you carry it, and it records walks, runs and hikes without a watch. If you also wear an Apple Watch, Pedometer reads Apple Health, which combines the steps from both without counting them twice.<\/p>"
      }
     },
     {
      "@type": "Question",
-     "name": "Can it record walks and runs with GPS?",
+     "name": "Does Pedometer have an Apple Watch app?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Yes. Tap <strong>Walk<\/strong> or <strong>Run<\/strong> under <strong>Walks and runs<\/strong>. The map draws your route and shows time, distance, speed or pace, calories, elevation and climb. While you go, the numbers stay on the Lock Screen with a pause button. Each walk or run is saved to Apple Health with its route, and you can share a picture of it.<\/p>"
+      "text": "<p>Yes. It shows today's steps against your goal, with distance, flights climbed and active energy, and your day hour by hour. It uses the goals and color you set on your iPhone. To record a walk, run or hike on the watch, scroll to <strong>Record<\/strong> and tap <strong>Walk<\/strong>, <strong>Run<\/strong> or <strong>Hike<\/strong>. Each one is saved to Apple Health and shows in <strong>Workouts<\/strong> on your iPhone. Complications put your steps, distance or flights climbed on the watch face.<\/p>"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it record walks, runs and hikes with GPS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "<p>Yes. Open <strong>Workouts<\/strong> and tap <strong>Walk<\/strong>, <strong>Run<\/strong> or <strong>Hike<\/strong>. The map draws your route and shows time, distance, speed or pace, calories, elevation and climb. While you go, the numbers stay on the Lock Screen with a pause button. Each one is saved to Apple Health with its route, and a hike is saved as a hiking workout. You can also share a picture of it.<\/p>"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Pedometer show workouts from Apple Health?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "<p>Yes. <strong>Workouts<\/strong> also lists the walks, runs and hikes that your Apple Watch and other apps save in Apple Health. If Pedometer asks, tap <strong>Allow Access<\/strong> to let it read them. Open one for its numbers and charts, and its route when it has one.<\/p>"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I import a GPX file?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "<p>Yes. Open a GPX file in Pedometer from Files, Mail, AirDrop or another app, or tap the import button at the top of <strong>Workouts<\/strong>. If the file has times, choose <strong>Walk<\/strong>, <strong>Run<\/strong> or <strong>Hike<\/strong>, turn on <strong>Save to Apple Health<\/strong> if you want it there too, and tap <strong>Add to Workouts<\/strong>. It is added as a past activity. Any GPX file can also be saved with <strong>Save as Route<\/strong>. A file without times, or one from a ride or a drive, can be saved as a route only.<\/p>"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I follow a route with Pedometer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "<p>Yes, on your iPhone. First save a GPX file as a route. In <strong>Workouts<\/strong>, tap <strong>Route<\/strong> under the start buttons, choose the route, then tap <strong>Walk<\/strong>, <strong>Run<\/strong> or <strong>Hike<\/strong>. The map shows the route while you record. A label shows the distance to the start, then the distance left once you are on the route, or <strong>Off route<\/strong> if you leave it.<\/p>"
      }
     },
     {
@@ -127,7 +164,7 @@
      "name": "Can it show my heart rate without an Apple Watch?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Yes, on iOS 26. With AirPods Pro 3, Powerbeats Pro 2 or a Bluetooth heart rate strap, your heart rate shows live during a walk or run.<\/p>"
+      "text": "<p>Yes, on iOS 26. With AirPods Pro 3, Powerbeats Pro 2 or a Bluetooth heart rate strap, your heart rate shows live during a walk, run or hike.<\/p>"
      }
     },
     {
@@ -159,7 +196,7 @@
      "name": "Does Pedometer upload my health data?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>No. Everything is counted and stored on your iPhone, and nothing is uploaded. Pedometer reads Apple Health and writes to it only the walks and runs you record. Your location is used only while you record. There is no account, no analytics and no tracking. <a href=\"https://cistrondev.github.io/pedometer/privacy/\">Privacy policy<\/a>.<\/p>"
+      "text": "<p>No. Everything is counted and stored on your iPhone and Apple Watch, and nothing is uploaded. Pedometer reads Apple Health and writes to it only the walks, runs and hikes you record, and the activities you import when you ask it to. GPX files are read on your iPhone. Your location is used only while you record. There is no account, no analytics and no tracking. <a href=\"https://cistrondev.github.io/pedometer/privacy/\">Privacy policy<\/a>.<\/p>"
      }
     }
    ]
@@ -204,16 +241,16 @@
 
     <section class="gallery" data-gallery aria-label="Screenshots">
       <ul class="gallery-track" tabindex="0">
-          <li><img src="../assets/img/pedometer/01.webp?v=d868993d" width="642" height="1389" alt="Your steps on the Lock Screen: a step counter widget, with distance and stairs beside it." loading="eager" decoding="async"></li>
-          <li><img src="../assets/img/pedometer/02.webp?v=cdcea77c" width="642" height="1389" alt="Every step, counted: reads Apple Health, Apple Watch steps included." loading="eager" decoding="async"></li>
-          <li><img src="../assets/img/pedometer/03.webp?v=b05db5f0" width="642" height="1389" alt="Walks and runs, on a map: speed, elevation, calories, and heart rate." loading="eager" decoding="async"></li>
-          <li><img src="../assets/img/pedometer/04.webp?v=2b3428a0" width="642" height="1389" alt="Watch it live, share it after: the Lock Screen while you go, a picture after." loading="lazy" decoding="async"></li>
-          <li><img src="../assets/img/pedometer/05.webp?v=5347adaa" width="642" height="1389" alt="On your Home Screen, too: the same card, small or medium." loading="lazy" decoding="async"></li>
-          <li><img src="../assets/img/pedometer/06.webp?v=b6f9dcd9" width="642" height="1389" alt="Your day, hour by hour: today&#x27;s steps beside a usual day." loading="lazy" decoding="async"></li>
-          <li><img src="../assets/img/pedometer/07.webp?v=d83a29d4" width="642" height="1389" alt="Your best day, week, and month: totals for every month and year, and all time." loading="lazy" decoding="async"></li>
-          <li><img src="../assets/img/pedometer/08.webp?v=365517bc" width="642" height="1389" alt="Choose your color: six colors for the goal bars, the charts, and the widget." loading="lazy" decoding="async"></li>
-          <li><img src="../assets/img/pedometer/09.webp?v=dd3cff27" width="642" height="1389" alt="Your week, at a glance: daily bars, the average, and the change." loading="lazy" decoding="async"></li>
-          <li><img src="../assets/img/pedometer/10.webp?v=86426633" width="642" height="1389" alt="Nothing leaves your iPhone: no account, no tracking." loading="lazy" decoding="async"></li>
+          <li><img src="../assets/img/pedometer/01.webp?v=304e1d7f" width="642" height="1389" alt="Your steps on the Lock Screen: a step counter widget in three shapes, with distance and stairs beside it." loading="eager" decoding="async"></li>
+          <li><img src="../assets/img/pedometer/02.webp?v=c9959bcb" width="642" height="1389" alt="Every step, counted: reads Apple Health, Apple Watch steps included." loading="eager" decoding="async"></li>
+          <li><img src="../assets/img/pedometer/03.webp?v=1fb10848" width="642" height="1389" alt="Walks, runs, and hikes: track your route with GPS, or follow one from a GPX file." loading="eager" decoding="async"></li>
+          <li><img src="../assets/img/pedometer/04.webp?v=27c7f87f" width="642" height="1389" alt="Watch it live, share it after: live stats on the Lock Screen, and a picture of your route for any app." loading="lazy" decoding="async"></li>
+          <li><img src="../assets/img/pedometer/05.webp?v=4a04a4ab" width="642" height="1389" alt="On your Home Screen, too: eight widgets, with a goal ring, hourly steps, your last walk, and more." loading="lazy" decoding="async"></li>
+          <li><img src="../assets/img/pedometer/06.webp?v=3aacc129" width="642" height="1389" alt="Your day, hour by hour: today&#x27;s steps beside a usual day." loading="lazy" decoding="async"></li>
+          <li><img src="../assets/img/pedometer/07.webp?v=2f557c86" width="642" height="1389" alt="Goal reached, day after day: a calendar marks each day you reach your steps goal." loading="lazy" decoding="async"></li>
+          <li><img src="../assets/img/pedometer/08.webp?v=df6a34f6" width="642" height="1389" alt="Choose your color: six colors for the goal bars, the charts, and the widgets." loading="lazy" decoding="async"></li>
+          <li><img src="../assets/img/pedometer/09.webp?v=788a7b4b" width="642" height="1389" alt="Your week, at a glance: daily bars, the average, and the change." loading="lazy" decoding="async"></li>
+          <li><img src="../assets/img/pedometer/10.webp?v=7af6c0ef" width="642" height="1389" alt="Nothing is uploaded: no account, no tracking." loading="lazy" decoding="async"></li>
       </ul>
       <div class="gallery-controls">
         <div class="gallery-paddles">
@@ -224,24 +261,29 @@
     </section>
 
     <section class="intro">
-      <p><strong>Steps, distance, and flights climbed, as plain numbers and charts.</strong> Pedometer reads Apple Health and puts today&#x27;s count on your Lock Screen and Home Screen. Your iPhone counts steps on its own, and Apple Watch steps are included if you wear one.</p>
+      <p><strong>Steps, distance, and flights climbed, as plain numbers and charts.</strong> Pedometer reads Apple Health and puts today&#x27;s count on your Lock Screen and Home Screen. Your iPhone counts steps on its own, and Apple Watch steps are included if you wear one. It also records walks, runs, and hikes on your iPhone or your Apple Watch.</p>
       <p class="intro-link"><a class="more" href="../pedometer/step-counter-lock-screen/">How to put a step counter on your iPhone Lock Screen</a></p>
     </section>
 
     <section class="features">
       <ul>
         <li><h3>Today</h3><p>Your steps against your goal, with what is left to go. Distance and flights climbed against their goals, with active energy and walking speed beside them.</p></li>
-        <li><h3>Walks and runs</h3><p>Record a walk or run with GPS: your route on a map, with speed or pace, elevation, climb, and calories. Each one is saved to Apple Health with its route.</p></li>
-        <li><h3>Live heart rate</h3><p>With AirPods Pro 3, Powerbeats Pro 2, or a Bluetooth heart rate strap, your heart rate shows live during a walk or run (iOS 26).</p></li>
+        <li><h3>Walks, runs, and hikes</h3><p>Record a walk, run, or hike with GPS: your route on a map, with speed or pace, elevation, climb, and calories. Each one is saved to Apple Health with its route.</p></li>
+        <li><h3>Apple Watch</h3><p>Today&#x27;s steps against your goal, with distance, flights climbed, active energy, and your day hour by hour. Record a walk, run, or hike from your wrist. It is saved to Apple Health and shows in Workouts on your iPhone. Complications put your steps, distance, or flights climbed on the watch face.</p></li>
+        <li><h3>Live heart rate</h3><p>With AirPods Pro 3, Powerbeats Pro 2, or a Bluetooth heart rate strap, your heart rate shows live during a walk, run, or hike (iOS 26).</p></li>
         <li><h3>On the Lock Screen</h3><p>While you walk, the time, distance, speed, heart rate, and calories stay on the Lock Screen, with a pause button.</p></li>
-        <li><h3>Share a walk</h3><p>A picture of each walk or run, with the map and your numbers, for any app you like.</p></li>
+        <li><h3>Share a walk</h3><p>A picture of each walk, run, or hike, with the map and your numbers, for any app you like.</p></li>
+        <li><h3>GPX files and routes</h3><p>Add a GPX file with times as a past walk, run, or hike, or save any GPX file as a route. On your iPhone, the map shows the route while you record, with the distance left once you are on it.</p></li>
+        <li><h3>Workouts from Apple Health</h3><p>Workouts also lists the walks, runs, and hikes that your Apple Watch and other apps save in Apple Health. Open one for its numbers and charts, and its route when it has one.</p></li>
         <li><h3>Your own goals</h3><p>Set a daily goal for steps, distance, and flights climbed. They start at 10,000 steps, 8 km or 5 miles, and 10 flights.</p></li>
         <li><h3>History</h3><p>One chart per number, for the last week, month, or year, with the daily average and the change from the period before.</p></li>
-        <li><h3>Lock Screen widgets</h3><p>Steps and distance, each inside a ring that closes at your goal, and flights climbed, with a figure that climbs a staircase to your goal.</p></li>
-        <li><h3>Home Screen widget</h3><p>The same card as the app, small, medium, or large. Set it to light, dark, or automatic, and show the steps alone if you like.</p></li>
+        <li><h3>Lock Screen widgets</h3><p>Steps and distance, each inside a ring that closes at your goal, and flights climbed, with a figure that climbs a staircase to your goal. Four more fit the Lock Screen too: Hour Bars, Stamps, Goal Time, and Last Walk.</p></li>
+        <li><h3>Home Screen widgets</h3><p>Choose from eight widgets, each in light, dark, or automatic. Today is the same card as the app, small, medium, or large, and can show the steps alone. The others come in small and medium. Stamps and Goal Time also come in large.</p></li>
+        <li><h3>Widgets for your goal</h3><p>Ring closes as your steps reach your goal. Level shows your steps as a level that rises toward it. Stamps is a month page with a stamp for each day you reach your steps goal. Goal Time shows when you will probably reach it, if the rest of the day goes like a usual day.</p></li>
+        <li><h3>Widgets for your day</h3><p>Hour Bars shows today&#x27;s steps hour by hour, with the rest of a usual day in gray. Sky Line shows how many steps are left today, under a sky that follows the sun. Last Walk shows the latest walk, run, or hike you recorded on your iPhone, with its route.</p></li>
         <li><h3>By hour</h3><p>Today&#x27;s steps hour by hour, beside your usual day over the last four weeks.</p></li>
         <li><h3>Records</h3><p>Totals of steps, distance, and flights for every month and year, and your best day, week, and month for steps, flights climbed, and walking speed.</p></li>
-        <li><h3>Your color</h3><p>Choose graphite, blue, green, orange, pink, or purple for the goal bars, the charts, and the Home Screen widget.</p></li>
+        <li><h3>Your color</h3><p>Choose graphite, blue, green, orange, pink, or purple for the goal bars, the charts, and the Home Screen widgets.</p></li>
       </ul>
     </section>
 
@@ -251,32 +293,56 @@
         <div class="faq-item">
           <h3>What is a free step counter app for iPhone without a subscription?</h3>
           <div class="faq-answer">
-            <p>Pedometer is free, with no subscription and no account. It shows your steps, distance and flights climbed as plain numbers and charts, and puts them on your Lock Screen and Home Screen as widgets. It also records walks and runs with GPS. An optional tip jar unlocks nothing. <a href="https://apps.apple.com/app/id6822166433">See it on the App Store</a>.</p>
+            <p>Pedometer is free, with no subscription and no account. It shows your steps, distance and flights climbed as plain numbers and charts, and puts them on your Lock Screen and Home Screen as widgets. It also records walks, runs and hikes with GPS, and it has an Apple Watch app. An optional tip jar unlocks nothing. <a href="https://apps.apple.com/app/id6822166433">See it on the App Store</a>.</p>
           </div>
         </div>
         <div class="faq-item">
           <h3>How do I show my step count on the iPhone Lock Screen?</h3>
           <div class="faq-answer">
             <ol><li>Install Pedometer, open it and tap <strong>Connect</strong> to let it read Apple Health.</li><li>Touch and hold the Lock Screen, tap <strong>Customize</strong>, then choose the Lock Screen.</li><li>Tap the widget area under the clock, choose <strong>Pedometer</strong>, and add Steps, Distance or Flights climbed.</li><li>Tap <strong>Done</strong>.</li></ol>
-            <p>The steps and distance widgets sit in a ring that closes at your goal. <a href="../pedometer/step-counter-lock-screen/">Step-by-step guide</a>.</p>
+            <p>The steps and distance widgets sit in a ring that closes at your goal. Four more widgets fit the Lock Screen too: Hour Bars, Stamps, Goal Time and Last Walk. <a href="../pedometer/step-counter-lock-screen/">Step-by-step guide</a>.</p>
           </div>
         </div>
         <div class="faq-item">
           <h3>Do I need an Apple Watch?</h3>
           <div class="faq-answer">
-            <p>No. Your iPhone counts your steps on its own when you carry it. If you also wear an Apple Watch, Pedometer reads Apple Health, which combines the steps from both without counting them twice.</p>
+            <p>No. Your iPhone counts your steps on its own when you carry it, and it records walks, runs and hikes without a watch. If you also wear an Apple Watch, Pedometer reads Apple Health, which combines the steps from both without counting them twice.</p>
           </div>
         </div>
         <div class="faq-item">
-          <h3>Can it record walks and runs with GPS?</h3>
+          <h3>Does Pedometer have an Apple Watch app?</h3>
           <div class="faq-answer">
-            <p>Yes. Tap <strong>Walk</strong> or <strong>Run</strong> under <strong>Walks and runs</strong>. The map draws your route and shows time, distance, speed or pace, calories, elevation and climb. While you go, the numbers stay on the Lock Screen with a pause button. Each walk or run is saved to Apple Health with its route, and you can share a picture of it.</p>
+            <p>Yes. It shows today's steps against your goal, with distance, flights climbed and active energy, and your day hour by hour. It uses the goals and color you set on your iPhone. To record a walk, run or hike on the watch, scroll to <strong>Record</strong> and tap <strong>Walk</strong>, <strong>Run</strong> or <strong>Hike</strong>. Each one is saved to Apple Health and shows in <strong>Workouts</strong> on your iPhone. Complications put your steps, distance or flights climbed on the watch face.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>Can it record walks, runs and hikes with GPS?</h3>
+          <div class="faq-answer">
+            <p>Yes. Open <strong>Workouts</strong> and tap <strong>Walk</strong>, <strong>Run</strong> or <strong>Hike</strong>. The map draws your route and shows time, distance, speed or pace, calories, elevation and climb. While you go, the numbers stay on the Lock Screen with a pause button. Each one is saved to Apple Health with its route, and a hike is saved as a hiking workout. You can also share a picture of it.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>Does Pedometer show workouts from Apple Health?</h3>
+          <div class="faq-answer">
+            <p>Yes. <strong>Workouts</strong> also lists the walks, runs and hikes that your Apple Watch and other apps save in Apple Health. If Pedometer asks, tap <strong>Allow Access</strong> to let it read them. Open one for its numbers and charts, and its route when it has one.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>Can I import a GPX file?</h3>
+          <div class="faq-answer">
+            <p>Yes. Open a GPX file in Pedometer from Files, Mail, AirDrop or another app, or tap the import button at the top of <strong>Workouts</strong>. If the file has times, choose <strong>Walk</strong>, <strong>Run</strong> or <strong>Hike</strong>, turn on <strong>Save to Apple Health</strong> if you want it there too, and tap <strong>Add to Workouts</strong>. It is added as a past activity. Any GPX file can also be saved with <strong>Save as Route</strong>. A file without times, or one from a ride or a drive, can be saved as a route only.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>Can I follow a route with Pedometer?</h3>
+          <div class="faq-answer">
+            <p>Yes, on your iPhone. First save a GPX file as a route. In <strong>Workouts</strong>, tap <strong>Route</strong> under the start buttons, choose the route, then tap <strong>Walk</strong>, <strong>Run</strong> or <strong>Hike</strong>. The map shows the route while you record. A label shows the distance to the start, then the distance left once you are on the route, or <strong>Off route</strong> if you leave it.</p>
           </div>
         </div>
         <div class="faq-item">
           <h3>Can it show my heart rate without an Apple Watch?</h3>
           <div class="faq-answer">
-            <p>Yes, on iOS 26. With AirPods Pro 3, Powerbeats Pro 2 or a Bluetooth heart rate strap, your heart rate shows live during a walk or run.</p>
+            <p>Yes, on iOS 26. With AirPods Pro 3, Powerbeats Pro 2 or a Bluetooth heart rate strap, your heart rate shows live during a walk, run or hike.</p>
           </div>
         </div>
         <div class="faq-item">
@@ -300,7 +366,7 @@
         <div class="faq-item">
           <h3>Does Pedometer upload my health data?</h3>
           <div class="faq-answer">
-            <p>No. Everything is counted and stored on your iPhone, and nothing is uploaded. Pedometer reads Apple Health and writes to it only the walks and runs you record. Your location is used only while you record. There is no account, no analytics and no tracking. <a href="../pedometer/privacy/">Privacy policy</a>.</p>
+            <p>No. Everything is counted and stored on your iPhone and Apple Watch, and nothing is uploaded. Pedometer reads Apple Health and writes to it only the walks, runs and hikes you record, and the activities you import when you ask it to. GPX files are read on your iPhone. Your location is used only while you record. There is no account, no analytics and no tracking. <a href="../pedometer/privacy/">Privacy policy</a>.</p>
           </div>
         </div>
       </div>
@@ -310,13 +376,13 @@
     <section class="privacy-card">
       <div>
         <p class="eyebrow">Privacy</p>
-        <h2>Nothing leaves your iPhone.</h2>
+        <h2>Nothing is uploaded.</h2>
         <p><a class="more" href="privacy/">Read the privacy policy</a></p>
       </div>
       <ul class="checks">
-          <li>Reads Apple Health, and writes to it only the walks and runs you record.</li>
-          <li>Your location is used only while you record, and stays on your iPhone.</li>
-          <li>Everything is counted and stored on your iPhone. Nothing is uploaded.</li>
+          <li>Reads Apple Health, and writes to it only the walks, runs, and hikes you record, and the activities you import when you ask it to.</li>
+          <li>Your location is used only while you record, and stays on your iPhone and Apple Watch.</li>
+          <li>Everything is counted and stored on your iPhone and Apple Watch, and GPX files are read on your iPhone.</li>
           <li>No account, no analytics, no tracking.</li>
       </ul>
     </section>

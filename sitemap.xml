@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://cistrondev.github.io/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://cistrondev.github.io/privacy/</loc>
@@ -966,7 +966,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/"/>
@@ -980,7 +980,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/step-counter-lock-screen/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/step-counter-lock-screen/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/schrittzaehler-sperrbildschirm/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/contador-pasos-pantalla-bloqueo/"/>
@@ -994,7 +994,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/de/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/"/>
@@ -1008,7 +1008,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/de/schrittzaehler-sperrbildschirm/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/step-counter-lock-screen/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/schrittzaehler-sperrbildschirm/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/contador-pasos-pantalla-bloqueo/"/>
@@ -1022,7 +1022,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/es/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/"/>
@@ -1036,7 +1036,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/es/contador-pasos-pantalla-bloqueo/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/step-counter-lock-screen/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/schrittzaehler-sperrbildschirm/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/contador-pasos-pantalla-bloqueo/"/>
@@ -1050,7 +1050,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/fr/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/"/>
@@ -1064,7 +1064,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/fr/podometre-ecran-verrouille/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/step-counter-lock-screen/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/schrittzaehler-sperrbildschirm/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/contador-pasos-pantalla-bloqueo/"/>
@@ -1078,7 +1078,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/it/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/"/>
@@ -1092,7 +1092,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/it/contapassi-schermata-blocco/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/step-counter-lock-screen/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/schrittzaehler-sperrbildschirm/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/contador-pasos-pantalla-bloqueo/"/>
@@ -1106,7 +1106,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/nl/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/"/>
@@ -1120,7 +1120,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/nl/stappenteller-toegangsscherm/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/step-counter-lock-screen/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/schrittzaehler-sperrbildschirm/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/contador-pasos-pantalla-bloqueo/"/>
@@ -1134,7 +1134,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/pt-br/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/"/>
@@ -1148,7 +1148,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/pt-br/contador-de-passos-tela-bloqueada/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/step-counter-lock-screen/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/schrittzaehler-sperrbildschirm/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/contador-pasos-pantalla-bloqueo/"/>
@@ -1162,7 +1162,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/ja/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/"/>
@@ -1176,7 +1176,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/pedometer/ja/step-counter-lock-screen/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/pedometer/step-counter-lock-screen/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/pedometer/de/schrittzaehler-sperrbildschirm/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/pedometer/es/contador-pasos-pantalla-bloqueo/"/>

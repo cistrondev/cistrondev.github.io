@@ -507,26 +507,42 @@ APPS = [
             "Steps, distance, and flights climbed, as plain numbers and charts.",
             "Pedometer reads Apple Health and puts today's count on your Lock "
             "Screen and Home Screen. Your iPhone counts steps on its own, and "
-            "Apple Watch steps are included if you wear one.",
+            "Apple Watch steps are included if you wear one. It also records "
+            "walks, runs, and hikes on your iPhone or your Apple Watch.",
         ),
         "features": [
             ("Today",
              "Your steps against your goal, with what is left to go. Distance "
              "and flights climbed against their goals, with active energy and "
              "walking speed beside them."),
-            ("Walks and runs",
-             "Record a walk or run with GPS: your route on a map, with speed or "
-             "pace, elevation, climb, and calories. Each one is saved to Apple "
-             "Health with its route."),
+            ("Walks, runs, and hikes",
+             "Record a walk, run, or hike with GPS: your route on a map, with "
+             "speed or pace, elevation, climb, and calories. Each one is saved "
+             "to Apple Health with its route."),
+            ("Apple Watch",
+             "Today's steps against your goal, with distance, flights climbed, "
+             "active energy, and your day hour by hour. Record a walk, run, or "
+             "hike from your wrist. It is saved to Apple Health and shows in "
+             "Workouts on your iPhone. Complications put your steps, distance, "
+             "or flights climbed on the watch face."),
             ("Live heart rate",
              "With AirPods Pro 3, Powerbeats Pro 2, or a Bluetooth heart rate "
-             "strap, your heart rate shows live during a walk or run (iOS 26)."),
+             "strap, your heart rate shows live during a walk, run, or hike "
+             "(iOS 26)."),
             ("On the Lock Screen",
              "While you walk, the time, distance, speed, heart rate, and "
              "calories stay on the Lock Screen, with a pause button."),
             ("Share a walk",
-             "A picture of each walk or run, with the map and your numbers, for "
-             "any app you like."),
+             "A picture of each walk, run, or hike, with the map and your "
+             "numbers, for any app you like."),
+            ("GPX files and routes",
+             "Add a GPX file with times as a past walk, run, or hike, or save "
+             "any GPX file as a route. On your iPhone, the map shows the route "
+             "while you record, with the distance left once you are on it."),
+            ("Workouts from Apple Health",
+             "Workouts also lists the walks, runs, and hikes that your Apple "
+             "Watch and other apps save in Apple Health. Open one for its "
+             "numbers and charts, and its route when it has one."),
             ("Your own goals",
              "Set a daily goal for steps, distance, and flights climbed. They "
              "start at 10,000 steps, 8 km or 5 miles, and 10 flights."),
@@ -536,10 +552,24 @@ APPS = [
             ("Lock Screen widgets",
              "Steps and distance, each inside a ring that closes at your goal, "
              "and flights climbed, with a figure that climbs a staircase to "
-             "your goal."),
-            ("Home Screen widget",
-             "The same card as the app, small, medium, or large. Set it to light, "
-             "dark, or automatic, and show the steps alone if you like."),
+             "your goal. Four more fit the Lock Screen too: Hour Bars, Stamps, "
+             "Goal Time, and Last Walk."),
+            ("Home Screen widgets",
+             "Choose from eight widgets, each in light, dark, or automatic. Today "
+             "is the same card as the app, small, medium, or large, and can show "
+             "the steps alone. The others come in small and medium. Stamps and "
+             "Goal Time also come in large."),
+            ("Widgets for your goal",
+             "Ring closes as your steps reach your goal. Level shows your steps "
+             "as a level that rises toward it. Stamps is a month page with a "
+             "stamp for each day you reach your steps goal. Goal Time shows when "
+             "you will probably reach it, if the rest of the day goes like a "
+             "usual day."),
+            ("Widgets for your day",
+             "Hour Bars shows today's steps hour by hour, with the rest of a "
+             "usual day in gray. Sky Line shows how many steps are left today, "
+             "under a sky that follows the sun. Last Walk shows the latest walk, "
+             "run, or hike you recorded on your iPhone, with its route."),
             ("By hour",
              "Today's steps hour by hour, beside your usual day over the last "
              "four weeks."),
@@ -549,13 +579,16 @@ APPS = [
              "and walking speed."),
             ("Your color",
              "Choose graphite, blue, green, orange, pink, or purple for the goal "
-             "bars, the charts, and the Home Screen widget."),
+             "bars, the charts, and the Home Screen widgets."),
         ],
-        "privacy_title": "Nothing leaves your iPhone.",
+        "privacy_title": "Nothing is uploaded.",
         "privacy": [
-            "Reads Apple Health, and writes to it only the walks and runs you record.",
-            "Your location is used only while you record, and stays on your iPhone.",
-            "Everything is counted and stored on your iPhone. Nothing is uploaded.",
+            "Reads Apple Health, and writes to it only the walks, runs, and hikes "
+            "you record, and the activities you import when you ask it to.",
+            "Your location is used only while you record, and stays on your "
+            "iPhone and Apple Watch.",
+            "Everything is counted and stored on your iPhone and Apple Watch, and "
+            "GPX files are read on your iPhone.",
             "No account, no analytics, no tracking.",
         ],
         "network": "Only the map, which Apple Maps draws. Nothing about you is sent.",
@@ -564,16 +597,16 @@ APPS = [
         "languages": ["en", "de", "es", "fr", "it", "nl", "pt-BR", "ja"],
         "category": "HealthApplication",   # schema.org applicationCategory
         "shots": [
-            "Your steps on the Lock Screen: a step counter widget, with distance and stairs beside it.",
+            "Your steps on the Lock Screen: a step counter widget in three shapes, with distance and stairs beside it.",
             "Every step, counted: reads Apple Health, Apple Watch steps included.",
-            "Walks and runs, on a map: speed, elevation, calories, and heart rate.",
-            "Watch it live, share it after: the Lock Screen while you go, a picture after.",
-            "On your Home Screen, too: the same card, small or medium.",
+            "Walks, runs, and hikes: track your route with GPS, or follow one from a GPX file.",
+            "Watch it live, share it after: live stats on the Lock Screen, and a picture of your route for any app.",
+            "On your Home Screen, too: eight widgets, with a goal ring, hourly steps, your last walk, and more.",
             "Your day, hour by hour: today's steps beside a usual day.",
-            "Your best day, week, and month: totals for every month and year, and all time.",
-            "Choose your color: six colors for the goal bars, the charts, and the widget.",
+            "Goal reached, day after day: a calendar marks each day you reach your steps goal.",
+            "Choose your color: six colors for the goal bars, the charts, and the widgets.",
             "Your week, at a glance: daily bars, the average, and the change.",
-            "Nothing leaves your iPhone: no account, no tracking.",
+            "Nothing is uploaded: no account, no tracking.",
         ],
     },
     {

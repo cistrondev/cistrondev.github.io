@@ -1,8 +1,11 @@
 # Pedometer in Italian ("tu", as in the app and the App Store text). Keys are
 # explained in content/unfollowers/en.py; facts to keep true are in en.py.
 # App words from Shared/Localizable.xcstrings (Collega, Camminata, Corsa,
-# Camminate e corse, Obiettivi giornalieri, Sostieni Pedometer, Impostazioni);
-# iOS words are Apple's Italian.
+# Trekking, Allenamenti, Percorso, Registra, Consenti l'accesso, Salva in Apple
+# Salute, Aggiungi ad Allenamenti, Salva come percorso, Fuori percorso, Obiettivi
+# giornalieri, Sostieni Pedometer, Impostazioni); iOS and watchOS words are
+# Apple's Italian (app File, complicazioni, quadrante, "allenamento di
+# trekking").
 import runpy
 from pathlib import Path
 
@@ -21,16 +24,23 @@ L = {
             "Passi, distanza e piani saliti, in numeri e grafici chiari.",
             "Pedometer legge Apple Salute e mette il conteggio di oggi sulla schermata di "
             "blocco e nella schermata Home. Il tuo iPhone conta i passi da solo, e se porti "
-            "un Apple Watch anche i suoi passi vengono contati.",
+            "un Apple Watch anche i suoi passi vengono contati. Registra anche camminate, "
+            "corse e trekking sul tuo iPhone o sul tuo Apple Watch.",
         ),
         "features": [
             ("Oggi",
              "I tuoi passi rispetto all'obiettivo, con quanto manca. Distanza e piani "
              "rispetto ai loro obiettivi, con energia attiva e velocità di camminata."),
-            ("Camminate e corse",
-             "Registra una camminata o una corsa con il GPS: il percorso sulla mappa, con "
-             "velocità o passo, altitudine, dislivello e calorie. Ognuna viene salvata in "
-             "Apple Salute con il suo percorso."),
+            ("Camminate, corse e trekking",
+             "Registra una camminata, una corsa o un trekking con il GPS: il percorso sulla "
+             "mappa, con velocità o passo, altitudine, dislivello e calorie. Ogni "
+             "registrazione viene salvata in Apple Salute con il suo percorso."),
+            ("Apple Watch",
+             "I passi di oggi rispetto all'obiettivo, con distanza, piani saliti, energia "
+             "attiva e la tua giornata ora per ora. Registra una camminata, una corsa o un "
+             "trekking dal polso. La registrazione viene salvata in Apple Salute e compare in "
+             "Allenamenti sul tuo iPhone. Le complicazioni mettono sul quadrante i passi, la "
+             "distanza o i piani saliti."),
             ("Frequenza cardiaca in diretta",
              "Con AirPods Pro 3, Powerbeats Pro 2 o una fascia cardio Bluetooth vedi la "
              "frequenza cardiaca in diretta (iOS 26)."),
@@ -38,8 +48,17 @@ L = {
              "Mentre cammini, tempo, distanza, velocità, battito e calorie restano sulla "
              "schermata di blocco, con un pulsante di pausa."),
             ("Condividi una camminata",
-             "Un'immagine di ogni camminata o corsa, con la mappa e i tuoi dati, per "
-             "qualsiasi app."),
+             "Un'immagine di ogni camminata, corsa o trekking, con la mappa e i tuoi dati, "
+             "per qualsiasi app."),
+            ("File GPX e percorsi",
+             "Aggiungi un file GPX con orari ad Allenamenti, come camminata, corsa o "
+             "trekking, oppure salva qualsiasi file GPX come percorso. Sull'iPhone la mappa "
+             "mostra il percorso mentre registri, con la distanza rimanente una volta che "
+             "sei sul percorso."),
+            ("Allenamenti da Apple Salute",
+             "In Allenamenti trovi anche le camminate, le corse e i trekking che il tuo Apple "
+             "Watch e altre app salvano in Apple Salute. Aprine uno per vederne dati e "
+             "grafici, e il percorso quando c'è."),
             ("I tuoi obiettivi",
              "Imposta un obiettivo giornaliero per passi, distanza e piani. Si parte da "
              "10.000 passi, 8 km e 10 piani."),
@@ -48,10 +67,25 @@ L = {
              "anno, con la media giornaliera e la variazione rispetto al periodo prima."),
             ("Widget della schermata di blocco",
              "Passi e distanza, ognuno in un anello che si chiude all'obiettivo, e i piani, "
-             "con una figura che sale una scala."),
+             "con una figura che sale una scala. Altri quattro widget si possono aggiungere "
+             "anche alla schermata di blocco: Barre orarie, Timbri, Ora dell'obiettivo e "
+             "Ultima camminata."),
             ("Widget della schermata Home",
-             "La stessa scheda dell'app, piccola, media o grande. Chiara, scura o "
-             "automatica, e solo con i passi se preferisci."),
+             "Puoi scegliere tra otto widget, ognuno chiaro, scuro o automatico. “Oggi” è la "
+             "stessa scheda dell'app, piccola, media o grande, e solo con i passi se "
+             "preferisci. Gli altri sono disponibili nel formato piccolo e medio. “Timbri” e "
+             "“Ora dell'obiettivo” sono disponibili anche in quello grande."),
+            ("Widget per il tuo obiettivo",
+             "“Anello” si chiude quando i tuoi passi raggiungono l'obiettivo. “Livello” mostra "
+             "i passi come un livello che sale verso l'obiettivo. “Timbri” è una pagina del "
+             "mese con un timbro per ogni giorno in cui raggiungi l'obiettivo di passi. “Ora "
+             "dell'obiettivo” mostra quando probabilmente lo raggiungerai, se il resto della "
+             "giornata va come una giornata tipo."),
+            ("Widget per la tua giornata",
+             "“Barre orarie” mostra i passi di oggi ora per ora, con il resto di una giornata "
+             "tipo in grigio. “Sky Line” mostra quanti passi mancano oggi, sotto un cielo che "
+             "segue il sole. “Ultima camminata” mostra la tua ultima registrazione con "
+             "l'iPhone, che sia una camminata, una corsa o un trekking, insieme al percorso."),
             ("Per ora",
              "I passi di oggi ora per ora, accanto alla tua giornata tipo delle ultime "
              "quattro settimane."),
@@ -60,27 +94,30 @@ L = {
              "passi, piani e velocità di camminata."),
             ("Il tuo colore",
              "Grafite, blu, verde, arancione, rosa o viola per le barre degli obiettivi, i "
-             "grafici e il widget."),
+             "grafici e i widget della schermata Home."),
         ],
-        "privacy_title": "Niente lascia il tuo iPhone.",
+        "privacy_title": "Nulla viene caricato.",
         "privacy": [
-            "Legge Apple Salute e vi scrive solo le camminate e le corse che registri.",
-            "La tua posizione si usa solo durante la registrazione e resta sul tuo iPhone.",
-            "Tutto viene contato e salvato sul tuo iPhone. Non si carica nulla.",
+            "Legge Apple Salute e vi scrive solo le camminate, le corse e i trekking che "
+            "registri e, se lo chiedi, le attività che importi.",
+            "La tua posizione si usa solo durante la registrazione e resta sul tuo iPhone e "
+            "sul tuo Apple Watch.",
+            "Tutto viene contato e salvato sul tuo iPhone e sul tuo Apple Watch, e i file "
+            "GPX vengono letti sul tuo iPhone.",
             "Nessun account, nessuna analisi, nessun tracciamento.",
         ],
         "note": "Pedometer non è un dispositivo medico e non dà consigli medici.",
         "shots": [
-            "I tuoi passi sulla schermata di blocco: un widget contapassi, con distanza e piani accanto.",
+            "I tuoi passi sulla schermata di blocco: un widget contapassi in tre formati, con distanza e piani accanto.",
             "Ogni passo conta: legge Apple Salute, include i passi di Apple Watch.",
-            "Camminate e corse sulla mappa: velocità, altitudine, calorie e frequenza cardiaca.",
-            "In diretta, poi da condividere: la schermata di blocco mentre cammini, un'immagine dopo.",
-            "Anche nella schermata Home: la stessa scheda, piccola o media.",
+            "Camminate, corse e trekking: registra il percorso con il GPS o seguine uno da un file GPX.",
+            "In diretta, poi da condividere: i dati in diretta sulla schermata di blocco e un'immagine del percorso per ogni app.",
+            "Anche nella schermata Home: otto widget, tra cui un anello dell'obiettivo, i passi ora per ora e l'ultima camminata.",
             "La tua giornata, ora per ora: i passi di oggi accanto a una giornata tipo.",
-            "I tuoi record: il giorno, la settimana e il mese migliori, e i totali.",
-            "Scegli il tuo colore: sei colori per le barre, i grafici e il widget.",
+            "Obiettivo raggiunto, giorno dopo giorno: un calendario segna ogni giorno in cui raggiungi l'obiettivo di passi.",
+            "Scegli il tuo colore: sei colori per le barre, i grafici e i widget.",
             "La tua settimana a colpo d'occhio: barre giornaliere, la media e la variazione.",
-            "Niente lascia il tuo iPhone: nessun account, nessun tracciamento.",
+            "Nulla viene caricato: nessun account, nessun tracciamento.",
         ],
     },
     "guide_link": "Come mettere un contapassi sulla schermata di blocco dell'iPhone",
@@ -88,8 +125,9 @@ L = {
         ("Esiste un contapassi gratis per iPhone senza abbonamento?", [
             "Pedometer è gratis, senza abbonamento e senza account. Mostra passi, distanza "
             "e piani saliti in numeri e grafici chiari, e li mette come widget sulla "
-            "schermata di blocco e nella schermata Home. Registra anche camminate e corse "
-            "con il GPS. Una mancia facoltativa non sblocca nulla. [Vedi su App Store](store).",
+            "schermata di blocco e nella schermata Home. Registra anche camminate, corse e "
+            "trekking con il GPS, e ha un'app per Apple Watch. Una mancia facoltativa non "
+            "sblocca nulla. [Vedi su App Store](store).",
         ]),
         ("Come mostro i miei passi sulla schermata di blocco dell'iPhone?", [
             [
@@ -102,24 +140,60 @@ L = {
                 "Tocca **Fine**.",
             ],
             "I widget di passi e distanza stanno in un anello che si chiude all'obiettivo. "
-            "[La guida passo passo](guide).",
+            "Altri quattro widget si possono aggiungere anche alla schermata di blocco: Barre "
+            "orarie, Timbri, Ora dell'obiettivo e Ultima camminata. [La guida passo "
+            "passo](guide).",
         ]),
         ("Serve un Apple Watch?", [
-            "No. Il tuo iPhone conta i passi da solo quando lo porti con te. Se porti anche "
-            "un Apple Watch, Pedometer legge Apple Salute, che unisce i passi dei due senza "
-            "contarli due volte.",
+            "No. Il tuo iPhone conta i passi da solo quando lo porti con te, e registra "
+            "camminate, corse e trekking senza orologio. Se porti anche un Apple Watch, "
+            "Pedometer legge Apple Salute, che unisce i passi dei due senza contarli due "
+            "volte.",
         ]),
-        ("Può registrare camminate e corse con il GPS?", [
-            "Sì. Tocca **Camminata** o **Corsa** in **Camminate e corse**. La mappa disegna "
-            "il percorso e mostra tempo, distanza, velocità o passo, calorie, altitudine e "
-            "dislivello. Mentre cammini, i dati restano sulla schermata di blocco con un "
-            "pulsante di pausa. Ognuna viene salvata in Apple Salute con il percorso, e puoi "
+        ("Pedometer ha un'app per Apple Watch?", [
+            "Sì. Mostra i passi di oggi rispetto all'obiettivo, con distanza, piani saliti ed "
+            "energia attiva, oltre alla tua giornata ora per ora. Usa gli obiettivi e il "
+            "colore impostati sul tuo iPhone. Per registrare una camminata, una corsa o un "
+            "trekking sull'orologio, scorri fino a **Registra** e tocca **Camminata**, "
+            "**Corsa** o **Trekking**. Ogni registrazione viene salvata in Apple Salute e "
+            "compare in **Allenamenti** sul tuo iPhone. Le complicazioni mettono sul "
+            "quadrante i passi, la distanza o i piani saliti.",
+        ]),
+        ("Può registrare camminate, corse e trekking con il GPS?", [
+            "Sì. Apri **Allenamenti** e tocca **Camminata**, **Corsa** o **Trekking**. La "
+            "mappa disegna il percorso e mostra tempo, distanza, velocità o passo, calorie, "
+            "altitudine e dislivello. Mentre cammini, i dati restano sulla schermata di "
+            "blocco con un pulsante di pausa. Ogni registrazione viene salvata in Apple "
+            "Salute con il percorso, un trekking come allenamento di trekking, e puoi "
             "condividerne un'immagine.",
+        ]),
+        ("Pedometer mostra gli allenamenti di Apple Salute?", [
+            "Sì. In **Allenamenti** trovi anche le camminate, le corse e i trekking che il "
+            "tuo Apple Watch e altre app salvano in Apple Salute. Se Pedometer lo chiede, "
+            "tocca **Consenti l'accesso** per permettergli di leggerli. Aprine uno per "
+            "vederne dati e grafici, e il percorso quando c'è.",
+        ]),
+        ("Posso importare un file GPX?", [
+            "Sì. Apri un file GPX in Pedometer dall'app File, da Mail, tramite AirDrop o da "
+            "un'altra app, oppure tocca il pulsante di importazione in alto in "
+            "**Allenamenti**. Se il file contiene orari, scegli **Camminata**, **Corsa** o "
+            "**Trekking**, attiva **Salva in Apple Salute** se lo vuoi anche lì e tocca "
+            "**Aggiungi ad Allenamenti**. Viene aggiunto come attività passata. Qualsiasi "
+            "file GPX si può anche salvare con **Salva come percorso**. Un file senza orari, "
+            "o di un giro in bici o in auto, si può salvare solo come percorso.",
+        ]),
+        ("Posso seguire un percorso con Pedometer?", [
+            "Sì, sull'iPhone. Prima salva un file GPX come percorso. In **Allenamenti**, "
+            "tocca **Percorso** sotto i pulsanti Camminata, Corsa e Trekking, scegli il "
+            "percorso e poi avvia una camminata, una corsa o un trekking. La mappa mostra il "
+            "percorso mentre registri. Un'etichetta indica la distanza dall'inizio del "
+            "percorso, poi la distanza rimanente una volta che sei sul percorso, oppure "
+            "**Fuori percorso** se lo lasci.",
         ]),
         ("Può mostrare la frequenza cardiaca senza Apple Watch?", [
             "Sì, con iOS 26. Con AirPods Pro 3, Powerbeats Pro 2 o una fascia cardio "
-            "Bluetooth vedi la frequenza cardiaca in diretta durante una camminata o una "
-            "corsa.",
+            "Bluetooth vedi la frequenza cardiaca in diretta durante una camminata, una "
+            "corsa o un trekking.",
         ]),
         ("Posso cambiare l'obiettivo giornaliero di passi?", [
             "Sì. In **Obiettivi giornalieri** imposti un obiettivo per passi, distanza e "
@@ -132,11 +206,12 @@ L = {
             "sblocca nulla.",
         ]),
         ("Pedometer carica i miei dati sanitari?", [
-            "No. Tutto viene contato e salvato sul tuo iPhone, e non si carica nulla. "
-            "Pedometer legge Apple Salute e vi scrive solo le camminate e le corse che "
-            "registri. La posizione si usa solo durante la registrazione. Nessun account, "
-            "nessuna analisi, nessun tracciamento. [Informativa sulla privacy (in "
-            "inglese)](privacy).",
+            "No. Tutto viene contato e salvato sul tuo iPhone e sul tuo Apple Watch, e non "
+            "si carica nulla. Pedometer legge Apple Salute e vi scrive solo le camminate, le "
+            "corse e i trekking che registri e, se lo chiedi, le attività che importi. I "
+            "file GPX vengono letti sul tuo iPhone. La posizione si usa solo durante la "
+            "registrazione. Nessun account, nessuna analisi, nessun tracciamento. "
+            "[Informativa sulla privacy (in inglese)](privacy).",
         ]),
     ],
     "guide": {
@@ -168,31 +243,40 @@ L = {
              "**Personalizza** e scegli la schermata di blocco."),
             ("Aggiungi il widget",
              "Tocca l'area dei widget sotto l'ora. Trova **Pedometer** nell'elenco e tocca "
-             "passi, distanza o piani saliti. Puoi aggiungerne più di uno."),
+             "passi, distanza o piani saliti. Puoi aggiungerne più di uno. Nello stesso elenco "
+             "ci sono anche Barre orarie, Timbri, Ora dell'obiettivo e Ultima camminata."),
             ("Tocca Fine",
              "I tuoi passi ora sono sulla schermata di blocco e si aggiornano durante il "
              "giorno."),
             ("Anche nella schermata Home",
              "Tieni premuta un'area vuota della schermata Home, tocca **Modifica** e poi "
-             "**Aggiungi widget**. Cerca Pedometer e scegli piccolo, medio o grande. Il "
-             "grande aggiunge la giornata ora per ora."),
+             "**Aggiungi widget**. Cerca Pedometer e scorri fino al widget e alla dimensione "
+             "che vuoi. I widget sono otto: Oggi, Anello, Barre orarie, Sky Line, Livello, "
+             "Timbri, Ora dell'obiettivo e Ultima camminata. Il widget “Oggi” grande aggiunge "
+             "la giornata ora per ora."),
         ],
         "tips": [
             ("Chiaro, scuro o solo passi",
-             "Tieni premuto il widget della schermata Home e scegli **Modifica widget** per "
-             "renderlo chiaro o scuro, o mostrare solo i passi."),
+             "Tieni premuto un widget della schermata Home e scegli **Modifica widget** per "
+             "renderlo chiaro o scuro. Nel widget “Oggi” puoi anche lasciare solo i passi."),
             ("Scegli un colore",
              "Grafite, blu, verde, arancione, rosa o viola, per le barre degli obiettivi, i "
-             "grafici e il widget."),
+             "grafici e i widget della schermata Home."),
             ("Esci a camminare?",
-             "Tocca **Camminata** o **Corsa** nell'app per registrare il percorso con il "
-             "GPS. I dati restano sulla schermata di blocco mentre cammini."),
-            ("Niente lascia il tuo iPhone",
-             "Pedometer non ha account e non carica nulla. Legge Apple Salute sul tuo iPhone."),
+             "Apri **Allenamenti** e tocca **Camminata**, **Corsa** o **Trekking** per "
+             "registrare il percorso con il GPS. I dati restano sulla schermata di blocco "
+             "mentre cammini."),
+            ("Anche su Apple Watch",
+             "Le complicazioni di Pedometer mettono sul quadrante i passi, la distanza o i "
+             "piani saliti. Aggiungine una quando modifichi il quadrante."),
+            ("Nulla viene caricato",
+             "Pedometer non ha account. Legge Apple Salute e tiene tutto sul tuo iPhone e "
+             "sul tuo Apple Watch."),
         ],
-        "updated": "Scritto per Pedometer 1.5 su iOS 26, ottobre 2026.",
+        "updated": "Scritto per Pedometer 1.9 su iOS 26, dicembre 2026.",
         "cta_title": "I tuoi passi, a colpo d'occhio",
-        "cta_text": "Un contapassi gratis per la schermata di blocco e la schermata Home, con "
-                    "camminate e corse sulla mappa. Nessun account, nessun abbonamento.",
+        "cta_text": "Un contapassi gratis per la schermata di blocco, la schermata Home e "
+                    "Apple Watch, con camminate, corse e trekking sulla mappa. Nessun "
+                    "account, nessun abbonamento.",
     },
 }
