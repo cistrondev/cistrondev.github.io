@@ -1,6 +1,6 @@
 # Privacy Policy for Pedometer
 
-**Last updated: 18 December 2026**
+**Last updated: 22 December 2026**
 
 Pedometer ("the app") is designed to work entirely on your devices. This policy
 explains, in plain language, what the app does and does not do with your
@@ -74,11 +74,12 @@ Pedometer lists it in the Workouts tab. If you discard a recording on Apple
 Watch, measurements already in Apple Health, such as heart rate and steps, can
 stay there. You can delete them in the Health app.
 
-The iPhone app sends your goals, your color and today's totals to the watch
-app through Apple's Watch Connectivity, which passes them between your own
-devices. The watch app keeps them, with your steps hour by hour and your usual
-day, in storage on the watch that only it and its complications use. Nothing
-from the watch is sent to the developer or anyone else.
+The iPhone app sends your goals, your choice of kilometers or miles, your color
+and today's totals to the watch app through Apple's Watch Connectivity, which
+passes them between your own devices. The watch app keeps them, with your steps
+hour by hour and your usual day, in storage on the watch that only it and its
+complications use. Nothing from the watch is sent to the developer or anyone
+else.
 
 ## Location
 
@@ -145,9 +146,9 @@ your devices.
 
 In storage shared only between the app and its own widgets on your iPhone, the
 app keeps today's totals and steps hour by hour, your steps for each of the
-last 400 days, your usual day, your goals, color and reminder settings, and
-when it last sent you a notification. It keeps your last five walks, runs and
-hikes there too: their kind, time and numbers, and the shape of each route
+last 400 days, your usual day, your goals, units, color and reminder settings,
+and when it last sent you a notification. It keeps your last five walks, runs
+and hikes there too: their kind, time and numbers, and the shape of each route
 without its location. It saves the walks, runs and hikes you record and the
 activities you import (their route, times and numbers, and their heart rate
 readings if they have any), and the routes you save, in its own storage on
@@ -158,8 +159,8 @@ recording ended, for the walk reminder. To decide when to ask you to rate the
 app, it keeps the days you reached your steps goal with the app open and the
 times you finished a recording of ten minutes or more, each for 90 days, and
 the dates it asked you, for a year. The Apple Watch app keeps your goals, your
-color, today's totals, your steps hour by hour and your usual day in storage
-on the watch that only it and its complications use. None of this is sent
+units, your color, today's totals, your steps hour by hour and your usual day
+in storage on the watch that only it and its complications use. None of this is sent
 anywhere except between your iPhone and your Apple Watch, and none of it is
 accessible to the developer. If you back up your iPhone, the backup includes
 what Pedometer saved on it. Apple's privacy policy covers the backup, and the
