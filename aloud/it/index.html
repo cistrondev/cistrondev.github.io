@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aloud: Tutto ciò che puoi leggere, letto ad alta voce.</title>
-  <meta name="description" content="Condividi un articolo, apri un PDF o incolla un testo qualsiasi. Aloud te lo legge con una voce naturale creata sul tuo iPhone, frase per frase, e ricorda sempre dove eri arrivato.">
+  <meta name="description" content="Condividi un articolo, apri un PDF, scansiona una pagina o incolla un testo qualsiasi. Aloud te lo legge con una voce naturale creata sul tuo iPhone, frase per frase, e ricorda sempre dove eri arrivato.">
   <meta name="theme-color" content="#ffffff">
   <meta name="google-site-verification" content="0HO-cftcZWuRyvlFjb1OlFsgFgWXaGyS6AsLK70I34Q">
   <meta name="toolradar-verify" content="toolradar-verify-rOrqezKzteNECKs2sFwvBf">
@@ -13,7 +13,7 @@
   <link rel="icon" type="image/png" sizes="48x48" href="../../assets/favicon-48.png?v=98163ec7">
   <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png?v=97c86b02">
   <meta property="og:title" content="Aloud: Tutto ciò che puoi leggere, letto ad alta voce.">
-  <meta property="og:description" content="Condividi un articolo, apri un PDF o incolla un testo qualsiasi. Aloud te lo legge con una voce naturale creata sul tuo iPhone, frase per frase, e ricorda sempre dove eri arrivato.">
+  <meta property="og:description" content="Condividi un articolo, apri un PDF, scansiona una pagina o incolla un testo qualsiasi. Aloud te lo legge con una voce naturale creata sul tuo iPhone, frase per frase, e ricorda sempre dove eri arrivato.">
   <meta name="apple-itunes-app" content="app-id=6795773116">
   <link rel="stylesheet" href="../../assets/site.css?v=1ee3f916">
   <script src="../../assets/site.js?v=ddfd6725" defer></script>
@@ -25,6 +25,8 @@
   <link rel="alternate" hreflang="it" href="https://cistrondev.github.io/aloud/it/">
   <link rel="alternate" hreflang="pt-BR" href="https://cistrondev.github.io/aloud/pt-br/">
   <link rel="alternate" hreflang="pt" href="https://cistrondev.github.io/aloud/pt-br/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://cistrondev.github.io/aloud/zh-hans/">
+  <link rel="alternate" hreflang="zh" href="https://cistrondev.github.io/aloud/zh-hans/">
   <link rel="alternate" hreflang="x-default" href="https://cistrondev.github.io/aloud/">
   <script type="application/ld+json">
 {
@@ -37,7 +39,7 @@
    "alternateName": "Aloud",
    "url": "https://cistrondev.github.io/aloud/it/",
    "inLanguage": "it",
-   "description": "Condividi un articolo, apri un PDF o incolla un testo qualsiasi. Aloud te lo legge con una voce naturale creata sul tuo iPhone, frase per frase, e ricorda sempre dove eri arrivato.",
+   "description": "Condividi un articolo, apri un PDF, scansiona una pagina o incolla un testo qualsiasi. Aloud te lo legge con una voce naturale creata sul tuo iPhone, frase per frase, e ricorda sempre dove eri arrivato.",
    "applicationCategory": "ProductivityApplication",
    "operatingSystem": "iOS 17.0 or later",
    "availableOnDevice": "iPhone",
@@ -115,6 +117,14 @@
     },
     {
      "@type": "Question",
+     "name": "Può leggere una pagina stampata o una foto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "<p>Sì. In Aloud, tocca <strong>+<\/strong> › <strong>Scansiona pagine<\/strong> e tieni la fotocamera sopra la pagina, oppure tocca <strong>+<\/strong> › <strong>Leggi una foto<\/strong> e scegli foto o screenshot. Aloud riconosce il testo e te lo legge. Più pagine diventano un unico testo.<\/p><p>Il testo viene riconosciuto sul tuo iPhone, e Aloud non conserva le immagini. Alcune lingue, come il greco, non si possono ancora leggere nelle immagini.<\/p>"
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Aloud funziona offline?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -166,7 +176,7 @@
      "name": "Aloud carica i miei documenti?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>No. La voce viene creata sul tuo iPhone. Aloud scarica ogni voce una volta da un server pubblico e prende gli articoli che condividi dal loro sito, come un browser. <strong>Sincronizza con iCloud<\/strong> è facoltativo e salva lo scaffale come semplici file di testo nel tuo iCloud Drive. <a href=\"https://cistrondev.github.io/aloud/privacy/\">Informativa sulla privacy<\/a>.<\/p>"
+      "text": "<p>No. La voce viene creata sul tuo iPhone. Anche il testo delle pagine scansionate e delle foto viene riconosciuto lì, e le immagini non vengono conservate. Aloud scarica ogni voce una volta da un server pubblico e prende gli articoli che condividi dal loro sito, come un browser. <strong>Sincronizza con iCloud<\/strong> è facoltativo e salva lo scaffale come semplici file di testo nel tuo iCloud Drive. <a href=\"https://cistrondev.github.io/aloud/privacy/\">Informativa sulla privacy<\/a>.<\/p>"
      }
     }
    ]
@@ -261,14 +271,14 @@
     </section>
 
     <section class="intro">
-      <p><strong>Condividi un articolo, apri un PDF o incolla un testo qualsiasi.</strong> Aloud te lo legge con una voce naturale creata sul tuo iPhone, frase per frase, e ricorda sempre dove eri arrivato.</p>
+      <p><strong>Condividi un articolo, apri un PDF, scansiona una pagina o incolla un testo qualsiasi.</strong> Aloud te lo legge con una voce naturale creata sul tuo iPhone, frase per frase, e ricorda sempre dove eri arrivato.</p>
       <p class="intro-link"><a class="more" href="../../aloud/it/ascoltare-articoli-e-libri/">Come ascoltare articoli, PDF e libri EPUB su iPhone</a></p>
     </section>
 
     <section class="features">
       <ul>
         <li><h3>Voci naturali, sul dispositivo</h3><p>Dieci voci per l&#x27;inglese e quattro che leggono altre trenta lingue, tra cui l&#x27;italiano. Nessun server parla al posto tuo, quindi Aloud continua a leggere anche in modalità aereo.</p></li>
-        <li><h3>Articoli, PDF, libri</h3><p>Condividi da qualsiasi browser, apri PDF e libri EPUB da File, anche PDF scansionati, oppure incolla il tuo testo.</p></li>
+        <li><h3>Articoli, PDF, libri</h3><p>Condividi da qualsiasi browser, apri PDF e libri EPUB da File, scansiona pagine stampate con la fotocamera, oppure incolla il tuo testo.</p></li>
         <li><h3>Per seguire la lettura</h3><p>La frase che viene letta è evidenziata. Tieni premuta la barra sul margine per scorrere tutto il documento.</p></li>
         <li><h3>Più veloce, se vuoi</h3><p>Da 0,5× a 3× senza voce da cartone animato, con le pause accorciate a ogni punto, se preferisci.</p></li>
         <li><h3>Per quando sei in giro</h3><p>Continua a leggere a schermo bloccato, con i comandi nella schermata di blocco e sugli AirPods, e un timer di stop che abbassa piano il volume.</p></li>
@@ -318,6 +328,13 @@
           </div>
         </div>
         <div class="faq-item">
+          <h3>Può leggere una pagina stampata o una foto?</h3>
+          <div class="faq-answer">
+            <p>Sì. In Aloud, tocca <strong>+</strong> › <strong>Scansiona pagine</strong> e tieni la fotocamera sopra la pagina, oppure tocca <strong>+</strong> › <strong>Leggi una foto</strong> e scegli foto o screenshot. Aloud riconosce il testo e te lo legge. Più pagine diventano un unico testo.</p>
+            <p>Il testo viene riconosciuto sul tuo iPhone, e Aloud non conserva le immagini. Alcune lingue, come il greco, non si possono ancora leggere nelle immagini.</p>
+          </div>
+        </div>
+        <div class="faq-item">
           <h3>Aloud funziona offline?</h3>
           <div class="faq-answer">
             <p>Sì. Ogni voce si scarica una volta, la prima volta che la usi. Poi la voce viene creata sul tuo iPhone, quindi Aloud legge in modalità aereo, in metropolitana o in volo. Per prendere un nuovo articolo serve internet; per ciò che è già sullo scaffale, no.</p>
@@ -356,7 +373,7 @@
         <div class="faq-item">
           <h3>Aloud carica i miei documenti?</h3>
           <div class="faq-answer">
-            <p>No. La voce viene creata sul tuo iPhone. Aloud scarica ogni voce una volta da un server pubblico e prende gli articoli che condividi dal loro sito, come un browser. <strong>Sincronizza con iCloud</strong> è facoltativo e salva lo scaffale come semplici file di testo nel tuo iCloud Drive. <a href="../../aloud/privacy/">Informativa sulla privacy</a>.</p>
+            <p>No. La voce viene creata sul tuo iPhone. Anche il testo delle pagine scansionate e delle foto viene riconosciuto lì, e le immagini non vengono conservate. Aloud scarica ogni voce una volta da un server pubblico e prende gli articoli che condividi dal loro sito, come un browser. <strong>Sincronizza con iCloud</strong> è facoltativo e salva lo scaffale come semplici file di testo nel tuo iCloud Drive. <a href="../../aloud/privacy/">Informativa sulla privacy</a>.</p>
           </div>
         </div>
       </div>
@@ -385,6 +402,7 @@
         <li><a href="../../aloud/fr/" hreflang="fr" lang="fr">Français</a></li>
         <li><a href="../../aloud/it/" hreflang="it" lang="it" aria-current="page">Italiano</a></li>
         <li><a href="../../aloud/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a></li>
+        <li><a href="../../aloud/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
       </ul>
     </nav>
 

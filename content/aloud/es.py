@@ -26,7 +26,7 @@ L = {
         "pricing": "Prueba gratis · Desbloqueo único",
         "platform": "iPhone y iPad · iOS 17 o posterior",
         "intro": (
-            "Comparte un artículo, abre un PDF o pega cualquier texto.",
+            "Comparte un artículo, abre un PDF, escanea una página o pega cualquier texto.",
             "Aloud te lo lee con una voz natural creada en tu iPhone, frase a frase, y "
             "siempre recuerda por dónde ibas.",
         ),
@@ -37,7 +37,7 @@ L = {
              "avión."),
             ("Artículos, PDF, libros",
              "Comparte desde cualquier navegador, abre PDF y libros EPUB desde Archivos, "
-             "incluso PDF escaneados, o pega tu propio texto."),
+             "escanea páginas impresas con la cámara o pega tu propio texto."),
             ("Para leer mientras escuchas",
              "La frase que se está leyendo se ilumina. Mantén pulsada la barra del margen "
              "para recorrer todo el documento."),
@@ -141,6 +141,13 @@ L = {
             "orden, y en un PDF escaneado reconoce primero el texto en el propio "
             "dispositivo.",
         ]),
+        ("¿Puede leer una página impresa o una foto?", [
+            "Sí. En Aloud, toca **+** › **Escanear páginas** y coloca la cámara sobre la "
+            "página, o toca **+** › **Leer una foto** y elige fotos o capturas de pantalla. "
+            "Aloud reconoce el texto y te lo lee. Varias páginas forman una sola lectura.",
+            "El texto se reconoce en tu iPhone, y Aloud no guarda las imágenes. Algunos "
+            "idiomas, como el griego, todavía no se pueden leer en imágenes.",
+        ]),
         ("¿Aloud funciona sin conexión?", [
             "Sí. Cada voz se descarga una vez, la primera vez que la usas. Después la voz se "
             "genera en tu iPhone, así que Aloud lee en modo avión, en el metro o en un "
@@ -177,7 +184,8 @@ L = {
             "que desbloquees Aloud o quites una lectura.",
         ]),
         ("¿Aloud sube mis documentos?", [
-            "No. La voz se genera en tu iPhone. Aloud descarga cada voz una vez desde un "
+            "No. La voz se genera en tu iPhone. Allí se reconoce también el texto de las "
+            "páginas escaneadas y de las fotos, y las imágenes no se guardan. Aloud descarga cada voz una vez desde un "
             "servidor público y obtiene los artículos que compartes de su propia web, como "
             "un navegador. **Sincronizar con iCloud** es opcional y guarda tu estantería "
             "como archivos de texto normales en tu propio iCloud Drive. [Política de "
@@ -188,15 +196,16 @@ L = {
         "slug": "escuchar-articulos-y-libros",
         "title": "Cómo escuchar artículos, PDF y libros EPUB en el iPhone",
         "description": "Paso a paso: comparte un artículo desde Safari, abre un PDF o un "
-                       "EPUB, pega cualquier texto y deja que Aloud te lo lea con una voz "
+                       "EPUB, escanea una página o pega cualquier texto, y deja que Aloud te lo lea con una voz "
                        "natural creada en tu iPhone, a tu velocidad, sin conexión.",
         "lead": "Aloud lee todo lo que puedes leer: un artículo de la web, un PDF, un libro "
-                "EPUB o un texto que pegues. La voz se crea en tu iPhone, así que funciona "
+                "EPUB, una página impresa o un texto que pegues. La voz se crea en tu iPhone, así que funciona "
                 "sin conexión y nada de lo que lees se sube para convertirlo en voz. "
                 "Así se añade cada tipo de texto y así se escucha.",
         "choose": [
             ("Artículos", "Compártelos desde Safari o cualquier app"),
             ("PDF y EPUB", "Compártelos desde Archivos"),
+            ("Páginas impresas", "Escanéalas con la cámara"),
             ("Cualquier texto", "Pégalo"),
         ],
         "steps": [
@@ -216,6 +225,11 @@ L = {
              "**Aloud**. Otra opción es tocar **+** › **Importar un archivo** en Aloud. Los PDF "
              "escaneados se reconocen en el dispositivo, y los libros EPUB conservan su "
              "portada y sus capítulos."),
+            ("Escanea una página impresa",
+             "Toca **+** › **Escanear páginas** y coloca la cámara sobre la página. Puedes "
+             "escanear varias páginas seguidas, y forman una sola lectura. **Leer una foto** "
+             "sirve para las fotos y capturas de pantalla que ya tienes. El texto se "
+             "reconoce en tu iPhone, y las imágenes no se guardan."),
             ("Pega cualquier texto",
              "Toca **+** › **Pegar texto** para notas, correos o cualquier cosa que hayas "
              "copiado. **Pegar un enlace** acepta una dirección web."),
@@ -251,7 +265,7 @@ L = {
              "La estantería gratuita guarda tres lecturas. Una sola compra quita el límite, "
              "y no hay suscripción."),
         ],
-        "updated": "Escrito para Aloud 3.4, noviembre de 2026.",
+        "updated": "Escrito para Aloud 3.6, diciembre de 2026.",
         "cta_title": "Escucha tu lista de lectura",
         "cta_text": "Aloud lee artículos, PDF y libros EPUB con una voz natural creada en tu "
                     "iPhone. Funciona sin conexión. Pagas una vez, sin suscripción.",

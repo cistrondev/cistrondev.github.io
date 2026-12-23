@@ -19,6 +19,10 @@
 # export works; imports past the three-piece free shelf wait for the unlock;
 # with Sync with iCloud on, the shelf goes to the user's own iCloud Drive, so write
 # "never uploaded to be spoken", not "never uploaded".
+# Since 3.6: + › Scan pages (Apple's page scanner) and + › Read a photo (photos and
+# screenshots, up to 50 at once). One scan or one choice of photos becomes one piece.
+# The text is recognised on the device and the pictures are not kept. Greek and a few
+# other languages cannot be recognised in pictures.
 
 L = {
     "name": "English",
@@ -64,6 +68,13 @@ L = {
             "file** in Aloud. Aloud reads the text in order, and for a scanned PDF it "
             "recognises the text on the device first.",
         ]),
+        ("Can it read a printed page or a photo?", [
+            "Yes. In Aloud, tap **+** › **Scan pages** and hold the camera over the page, "
+            "or tap **+** › **Read a photo** and choose photos or screenshots. Aloud "
+            "recognises the text and reads it to you. Several pages become one piece.",
+            "The text is recognised on your iPhone, and Aloud does not keep the pictures. "
+            "A few languages, such as Greek, can't be read from pictures yet.",
+        ]),
         ("Does Aloud work offline?", [
             "Yes. Each voice downloads once, the first time you use it. After that the "
             "speech is made on your iPhone, so Aloud reads in airplane mode, on the "
@@ -100,7 +111,8 @@ L = {
             "rest wait until you unlock Aloud or remove a piece.",
         ]),
         ("Does Aloud upload my documents?", [
-            "No. Speech is made on your iPhone. Aloud downloads each voice once from a "
+            "No. Speech is made on your iPhone. The text in scanned pages and photos is "
+            "recognised there too, and the pictures are not kept. Aloud downloads each voice once from a "
             "public host, and fetches articles you share from their own websites, as a "
             "browser would. **Sync with iCloud** is optional and keeps your shelf as plain "
             "text files in your own iCloud Drive. [Privacy policy](privacy).",
@@ -110,14 +122,15 @@ L = {
         "slug": "listen-to-articles-and-books",
         "title": "How to listen to articles, PDFs and EPUB books on iPhone",
         "description": "Step by step: share an article from Safari, open a PDF or an "
-                       "EPUB, paste any text, and have Aloud read it aloud in a natural "
+                       "EPUB, scan a page or paste any text, and have Aloud read it aloud in a natural "
                        "voice made on your iPhone, at your speed, offline.",
-        "lead": "Aloud reads anything you can read: a web article, a PDF, an EPUB book or "
-                "text you paste. The voice is made on your iPhone, so it works offline and "
+        "lead": "Aloud reads anything you can read: a web article, a PDF, an EPUB book, a "
+                "printed page or text you paste. The voice is made on your iPhone, so it works offline and "
                 "nothing you read is uploaded to be spoken. The steps below cover each kind of text.",
         "choose": [
             ("Articles", "Share from Safari or any app"),
             ("PDFs and EPUBs", "Share from Files"),
+            ("Printed pages", "Scan with the camera"),
             ("Any text", "Paste it in"),
         ],
         "steps": [
@@ -135,6 +148,11 @@ L = {
              "or later, **Open With** › **Aloud** works for an EPUB too. You can also tap "
              "**+** › **Import a file** inside Aloud. Scanned PDFs are recognised on the "
              "device, and EPUB books keep their cover and chapters."),
+            ("Scan a printed page",
+             "Tap **+** › **Scan pages** and hold the camera over the page. You can scan "
+             "several pages in a row, and they become one piece. **Read a photo** takes "
+             "photos and screenshots you already have. The text is recognised on your "
+             "iPhone, and the pictures are not kept."),
             ("Paste any text",
              "Tap **+** › **Paste text** for notes, emails or anything you copied. "
              "**Paste a link** takes a web address."),
@@ -168,7 +186,7 @@ L = {
              "The free shelf holds three pieces. One purchase removes the limit, and there "
              "is no subscription."),
         ],
-        "updated": "Written for Aloud 3.4, November 2026.",
+        "updated": "Written for Aloud 3.6, December 2026.",
         "cta_title": "Listen to your reading list",
         "cta_text": "Aloud reads articles, PDFs and EPUB books in a natural voice made on "
                     "your iPhone. It works offline, and you pay once, with no subscription.",

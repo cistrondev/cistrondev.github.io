@@ -83,7 +83,7 @@ APPS = [
         "tagline": "Anything you can read, read aloud.",
         "pricing": "Free to try · One-time unlock",
         "intro": (
-            "Share an article, open a PDF, or paste any text.",
+            "Share an article, open a PDF, scan a page, or paste any text.",
             "Aloud reads it to you in a natural voice generated on your iPhone, "
             "sentence by sentence, and always keeps your place.",
         ),
@@ -92,8 +92,8 @@ APPS = [
              "Ten voices for English and four that read thirty more languages. No "
              "server does the talking, so Aloud keeps reading in airplane mode."),
             ("Articles, PDFs, books",
-             "Share from any browser, open PDFs and EPUB books from Files, even "
-             "scanned PDFs, or paste your own text."),
+             "Share from any browser, open PDFs and EPUB books from Files, scan "
+             "printed pages with the camera, or paste your own text."),
             ("Read along",
              "The sentence being spoken is lit. Hold the margin rail to scrub "
              "through the whole document."),
@@ -140,7 +140,7 @@ APPS = [
                      "shared to Aloud and read sentence by sentence, the speed dial going to 2×, books, two "
                      "languages and the voices, and the line 'No subscription. No ads. No tracking.'",
         },
-        "languages": ["en", "de", "es", "fr", "it", "pt-BR"],
+        "languages": ["en", "de", "es", "fr", "it", "pt-BR", "zh-Hans"],
         "category": "ProductivityApplication",   # schema.org applicationCategory
         "duo": {
             "sub": "The cover screen is a player, and the open phone shows two pages.",
@@ -1591,7 +1591,7 @@ def app_structured_data(app, L, url, links):
         "alternateName": app["name"],
         "url": url,
         "inLanguage": L["code"],
-        "description": f"{lead} {rest}",
+        "description": f"{lead}{'' if L['code'].startswith('zh') else ' '}{rest}",
         "applicationCategory": app.get("category", "UtilitiesApplication"),
         "operatingSystem": "iOS {}.0 or later".format(
             (re.findall(r"iOS (\d+)", base_platform(app)) or ["17"])[0]),
@@ -1677,6 +1677,7 @@ def app_page(base, langs=(), L=None):
 
 """
     lead, rest = app["intro"]
+    gap = "" if L.get("code", "").startswith("zh") else " "   # no space after a Chinese full stop
     if is_live(app):
         meta = app["pricing"]
         store = f'<a class="pill pill-large" href="{store_url(app)}">{esc(ui["view_on_store"])}</a>'
@@ -1739,7 +1740,7 @@ def app_page(base, langs=(), L=None):
     </section>
 
     <section class="intro">
-      <p><strong>{esc(lead)}</strong> {esc(rest)}</p>{guide_link}
+      <p><strong>{esc(lead)}</strong>{gap}{esc(rest)}</p>{guide_link}
     </section>
 {promo}
     <section class="features">
@@ -1769,7 +1770,7 @@ def app_page(base, langs=(), L=None):
 
     write(f"{folder}index.html", page(
         prefix=p, title=f"{app['name']}: {app['tagline']}",
-        description=f"{lead} {rest}", body=body,
+        description=f"{lead}{gap}{rest}", body=body,
         local_nav=local_nav(base, p, "overview", ui, folder),
         app_id=app["id"] if is_live(app) else None, scripts=True,
         lang=L.get("code", "en"), ui=ui, head=head))

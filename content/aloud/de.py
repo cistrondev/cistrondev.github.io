@@ -26,7 +26,7 @@ L = {
         "pricing": "Kostenlos testen · Einmalig freischalten",
         "platform": "iPhone und iPad · iOS 17 oder neuer",
         "intro": (
-            "Teile einen Artikel, öffne ein PDF oder setz einen Text ein.",
+            "Teile einen Artikel, öffne ein PDF, scanne eine Seite oder setz einen Text ein.",
             "Aloud liest ihn dir mit einer natürlichen Stimme vor, die auf deinem iPhone "
             "entsteht, Satz für Satz, und merkt sich immer, wo du warst.",
         ),
@@ -36,8 +36,8 @@ L = {
              "darunter Deutsch. Kein Server spricht mit, deshalb liest Aloud auch im "
              "Flugmodus weiter."),
             ("Artikel, PDFs, Bücher",
-             "Teile aus jedem Browser, öffne PDFs und EPUB-Bücher aus „Dateien“, "
-             "auch eingescannte PDFs, oder setz deinen eigenen Text ein."),
+             "Teile aus jedem Browser, öffne PDFs und EPUB-Bücher aus „Dateien“, scanne "
+             "gedruckte Seiten mit der Kamera oder setz deinen eigenen Text ein."),
             ("Zum Mitlesen",
              "Der Satz, der gerade gesprochen wird, ist hervorgehoben. Halte die Leiste am "
              "Rand gedrückt, um durch den ganzen Text zu springen."),
@@ -140,6 +140,15 @@ L = {
             "in der richtigen Reihenfolge. Bei einem eingescannten PDF erkennt es den Text "
             "vorher auf dem Gerät.",
         ]),
+        ("Kann Aloud eine gedruckte Seite oder ein Foto vorlesen?", [
+            "Ja. Tippe in Aloud auf **+** › **Seiten scannen** und halte die Kamera über die "
+            "Seite. Oder tippe auf **+** › **Ein Foto vorlesen** und wähle Fotos oder "
+            "Bildschirmfotos aus. Aloud erkennt den Text und liest ihn dir vor. Mehrere "
+            "Seiten werden zu einem Text.",
+            "Der Text wird auf deinem iPhone erkannt, und Aloud behält die Bilder nicht. "
+            "Einige Sprachen, zum Beispiel Griechisch, lassen sich auf Bildern noch nicht "
+            "erkennen.",
+        ]),
         ("Funktioniert Aloud offline?", [
             "Ja. Jede Stimme wird einmal geladen, wenn du sie zum ersten Mal nutzt. Danach "
             "entsteht die Sprache auf deinem iPhone, und Aloud liest im Flugmodus, in der "
@@ -180,7 +189,8 @@ L = {
             "oder einen Text entfernst.",
         ]),
         ("Lädt Aloud meine Dokumente hoch?", [
-            "Nein. Die Sprache entsteht auf deinem iPhone. Aloud lädt jede Stimme einmal von "
+            "Nein. Die Sprache entsteht auf deinem iPhone. Auch der Text auf gescannten Seiten "
+            "und Fotos wird dort erkannt, und die Bilder werden nicht aufbewahrt. Aloud lädt jede Stimme einmal von "
             "einem öffentlichen Server und holt geteilte Artikel von ihrer eigenen Website, "
             "wie ein Browser. **Mit iCloud synchronisieren** ist optional und legt dein "
             "Regal als einfache Textdateien in dein eigenes iCloud Drive. "
@@ -191,17 +201,18 @@ L = {
         "slug": "artikel-und-buecher-anhoeren",
         "title": "So hörst du Artikel, PDFs und EPUB-Bücher auf dem iPhone",
         "description": "Schritt für Schritt: einen Artikel aus Safari teilen, ein PDF oder "
-                       "EPUB öffnen, beliebigen Text einsetzen und ihn dir von Aloud mit "
+                       "EPUB öffnen, eine Seite scannen oder beliebigen Text einsetzen und ihn dir von Aloud mit "
                        "einer natürlichen Stimme vorlesen lassen, auf dem iPhone erzeugt, "
                        "in deinem Tempo, offline.",
         "lead": "Aloud liest alles vor, was du lesen kannst: einen Artikel, ein PDF, ein "
-                "EPUB-Buch oder Text, den du einsetzt. Die Stimme entsteht auf deinem "
+                "EPUB-Buch, eine gedruckte Seite oder Text, den du einsetzt. Die Stimme entsteht auf deinem "
                 "iPhone, deshalb funktioniert sie offline, und nichts wird zum Vorlesen "
                 "hochgeladen. So bekommst du jede Art von Text in die App und hörst ihn "
                 "dir an.",
         "choose": [
             ("Artikel", "Aus Safari oder jeder App teilen"),
             ("PDFs und EPUBs", "Aus „Dateien“ teilen"),
+            ("Gedruckte Seiten", "Mit der Kamera scannen"),
             ("Jeder Text", "Einsetzen"),
         ],
         "steps": [
@@ -221,6 +232,12 @@ L = {
              "**Aloud**. Oder tippe in Aloud auf **+** › **Datei importieren**. Eingescannte "
              "PDFs werden auf dem Gerät erkannt, und EPUB-Bücher behalten ihr Cover und ihre "
              "Kapitel."),
+            ("Eine gedruckte Seite scannen",
+             "Tippe auf **+** › **Seiten scannen** und halte die Kamera über die Seite. Du "
+             "kannst mehrere Seiten nacheinander scannen, sie werden zu einem Text. Mit "
+             "**Ein Foto vorlesen** wählst du Fotos und Bildschirmfotos aus, die du schon "
+             "hast. Der Text wird auf deinem iPhone erkannt, und die Bilder werden nicht "
+             "aufbewahrt."),
             ("Beliebigen Text einsetzen",
              "Tippe auf **+** › **Text einsetzen** für Notizen, E-Mails oder alles, was du "
              "kopiert hast. **Link einsetzen** nimmt eine Webadresse."),
@@ -256,7 +273,7 @@ L = {
              "Im kostenlosen Regal haben drei Texte Platz. Ein einziger Kauf hebt das Limit "
              "auf, und es gibt kein Abo."),
         ],
-        "updated": "Geschrieben für Aloud 3.4, November 2026.",
+        "updated": "Geschrieben für Aloud 3.6, Dezember 2026.",
         "cta_title": "Hör dir deine Leseliste an",
         "cta_text": "Aloud liest Artikel, PDFs und EPUB-Bücher mit einer natürlichen Stimme "
                     "vor, die auf deinem iPhone entsteht. Es funktioniert offline, und du zahlst "

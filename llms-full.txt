@@ -11,14 +11,14 @@ Runs on: iPhone and iPad · iOS 17 or later
 App Store: https://apps.apple.com/app/id6795773116
 Privacy policy: https://cistrondev.github.io/aloud/privacy/
 What it sends over the network: Downloads each voice once from Hugging Face, and fetches articles you share from their own websites. Optional iCloud sync keeps your shelf in your own iCloud Drive. Nothing else is uploaded.
-This page in other languages: Deutsch https://cistrondev.github.io/aloud/de/, Español https://cistrondev.github.io/aloud/es/, Français https://cistrondev.github.io/aloud/fr/, Italiano https://cistrondev.github.io/aloud/it/, Português https://cistrondev.github.io/aloud/pt-br/
+This page in other languages: Deutsch https://cistrondev.github.io/aloud/de/, Español https://cistrondev.github.io/aloud/es/, Français https://cistrondev.github.io/aloud/fr/, Italiano https://cistrondev.github.io/aloud/it/, Português https://cistrondev.github.io/aloud/pt-br/, 简体中文 https://cistrondev.github.io/aloud/zh-hans/
 
-Share an article, open a PDF, or paste any text. Aloud reads it to you in a natural voice generated on your iPhone, sentence by sentence, and always keeps your place.
+Share an article, open a PDF, scan a page, or paste any text. Aloud reads it to you in a natural voice generated on your iPhone, sentence by sentence, and always keeps your place.
 
 ### Features
 
 - **Natural voices, on device.** Ten voices for English and four that read thirty more languages. No server does the talking, so Aloud keeps reading in airplane mode.
-- **Articles, PDFs, books.** Share from any browser, open PDFs and EPUB books from Files, even scanned PDFs, or paste your own text.
+- **Articles, PDFs, books.** Share from any browser, open PDFs and EPUB books from Files, scan printed pages with the camera, or paste your own text.
 - **Read along.** The sentence being spoken is lit. Hold the margin rail to scrub through the whole document.
 - **Faster, if you like.** From 0.5× to 3× without the chipmunk voice, with pauses trimmed at every full stop if you want them.
 - **With the screen locked.** Keeps reading with the screen locked, with lock-screen and AirPods controls and a sleep timer that fades out.
@@ -60,6 +60,12 @@ Books bought with copy protection cannot be opened by other apps, Aloud included
 
 Yes. Share a PDF to Aloud from the Files app, or tap + › Import a file in Aloud. Aloud reads the text in order, and for a scanned PDF it recognises the text on the device first.
 
+**Can it read a printed page or a photo?**
+
+Yes. In Aloud, tap + › Scan pages and hold the camera over the page, or tap + › Read a photo and choose photos or screenshots. Aloud recognises the text and reads it to you. Several pages become one piece.
+
+The text is recognised on your iPhone, and Aloud does not keep the pictures. A few languages, such as Greek, can't be read from pictures yet.
+
 **Does Aloud work offline?**
 
 Yes. Each voice downloads once, the first time you use it. After that the speech is made on your iPhone, so Aloud reads in airplane mode, on the underground or on a flight. Fetching a new article still needs the internet; anything already on your shelf does not.
@@ -86,22 +92,23 @@ Yes. Export your saves from Instapaper, Raindrop or your browser's bookmarks, th
 
 **Does Aloud upload my documents?**
 
-No. Speech is made on your iPhone. Aloud downloads each voice once from a public host, and fetches articles you share from their own websites, as a browser would. Sync with iCloud is optional and keeps your shelf as plain text files in your own iCloud Drive. Privacy policy.
+No. Speech is made on your iPhone. The text in scanned pages and photos is recognised there too, and the pictures are not kept. Aloud downloads each voice once from a public host, and fetches articles you share from their own websites, as a browser would. Sync with iCloud is optional and keeps your shelf as plain text files in your own iCloud Drive. Privacy policy.
 
 ### How to listen to articles, PDFs and EPUB books on iPhone
 
 Guide: https://cistrondev.github.io/aloud/listen-to-articles-and-books/
 
-Aloud reads anything you can read: a web article, a PDF, an EPUB book or text you paste. The voice is made on your iPhone, so it works offline and nothing you read is uploaded to be spoken. The steps below cover each kind of text.
+Aloud reads anything you can read: a web article, a PDF, an EPUB book, a printed page or text you paste. The voice is made on your iPhone, so it works offline and nothing you read is uploaded to be spoken. The steps below cover each kind of text.
 
 1. **Install Aloud.** Download Aloud from the App Store. It runs on iPhone and iPad with iOS 17 or later. The first time you press play, the voice downloads once. After that it works offline.
 2. **Share an article.** Open the article in Safari or another app, tap Share, then Aloud. The article goes on your shelf without menus, ads or comments. From Safari, Aloud reads the page as you see it, so articles you are signed in to work.
 3. **Open a PDF or an EPUB.** In the Files app, touch and hold the PDF or EPUB, then tap Share and Aloud. The file is on your shelf the next time you open Aloud. On iOS 26 or later, Open With › Aloud works for an EPUB too. You can also tap + › Import a file inside Aloud. Scanned PDFs are recognised on the device, and EPUB books keep their cover and chapters.
-4. **Paste any text.** Tap + › Paste text for notes, emails or anything you copied. Paste a link takes a web address.
-5. **Press play.** Open a piece and press play. The sentence being read is lit, and the rest stays dim. Hold the rail in the margin to move through the whole piece. In a book, tap Chapters in the ••• menu to start from any chapter.
-6. **Set the speed.** Tap the speed button and choose anything from 0.5× to 3×. Turn on Shorten pauses to trim the silence between sentences.
-7. **Lock your iPhone.** Aloud keeps reading with the screen locked. Use the lock-screen or AirPods controls, and set the Sleep timer if you listen in bed: the voice fades out at the end.
-8. **Translate it, if you like.** On iOS 18 or later, tap the translate button and pick a language under Translate into. Each sentence appears with its translation, and Read the translation aloud switches the voice to the other language.
+4. **Scan a printed page.** Tap + › Scan pages and hold the camera over the page. You can scan several pages in a row, and they become one piece. Read a photo takes photos and screenshots you already have. The text is recognised on your iPhone, and the pictures are not kept.
+5. **Paste any text.** Tap + › Paste text for notes, emails or anything you copied. Paste a link takes a web address.
+6. **Press play.** Open a piece and press play. The sentence being read is lit, and the rest stays dim. Hold the rail in the margin to move through the whole piece. In a book, tap Chapters in the ••• menu to start from any chapter.
+7. **Set the speed.** Tap the speed button and choose anything from 0.5× to 3×. Turn on Shorten pauses to trim the silence between sentences.
+8. **Lock your iPhone.** Aloud keeps reading with the screen locked. Use the lock-screen or AirPods controls, and set the Sleep timer if you listen in bed: the voice fades out at the end.
+9. **Translate it, if you like.** On iOS 18 or later, tap the translate button and pick a language under Translate into. Each sentence appears with its translation, and Read the translation aloud switches the voice to the other language.
 
 
 ## LifeTrends: Health Insights
