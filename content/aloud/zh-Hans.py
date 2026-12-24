@@ -28,7 +28,7 @@ UI = {
     "prev": "上一组截屏",
     "next": "下一组截屏",
     "privacy_eyebrow": "隐私",
-    "read_policy": "阅读隐私政策（英文）",
+    "read_policy": "阅读隐私政策",
     "what_people_say": "用户评价",
     "more_apps": "更多 App",
     "languages": "语言",
@@ -81,7 +81,7 @@ L = {
         "privacy": [
             "语音在你的 iPhone 上生成。你的文档绝不会为了朗读而上传。",
             "语音从公共服务器下载一次。你共享的文章从原网站获取，和浏览器一样。",
-            "没有账户，没有分析，没有广告，没有跟踪。",
+            "没有账户，没有数据分析，没有广告，没有跟踪。",
         ],
         "note": "",
         "reviews": [],
@@ -121,6 +121,15 @@ L = {
                  "打开的 iPhone Duo 上的 Aloud：左页是西班牙语原文，右页是英语译文，逐行对应。"),
             ],
         },
+    },
+    # The frame of content/privacy/aloud.zh-Hans.md, a translation of aloud.md:
+    # change both together.
+    "policy": {
+        "title": "Aloud 隐私政策",
+        "heading": "隐私政策",
+        "description": "Aloud 如何处理你的信息：不收集任何数据，没有账户，没有数据分析。文档留在你的 iPhone "
+                       "上，网络只用来下载语音和获取你添加的文章。",
+        "note": "本页是[英文版隐私政策](english)的中文译文。如有出入，以英文版为准。",
     },
     "guide_link": "如何在 iPhone 上听文章、PDF 和 EPUB 图书",
     "faq": [

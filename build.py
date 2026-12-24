@@ -4,7 +4,8 @@
     python3 build.py
 
 Writes index.html, privacy/index.html, and <slug>/index.html plus
-<slug>/privacy/index.html for every app. The output is plain HTML with
+<slug>/privacy/index.html for every app (and <slug>/<language>/privacy/ where
+content/privacy/<slug>.<language>.md holds a translation). The output is plain HTML with
 relative links, so it works on GitHub Pages at a user site
 (name.github.io) or a project site (name.github.io/repo) alike.
 No dependencies beyond the Python standard library.
@@ -1048,12 +1049,18 @@ def icon(app):
 def inline_md(text):
     text = esc(text, quote=False)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
-    text = re.sub(r"(https?://[^\s)<]+)", r'<a href="\1">\1</a>', text)
+    # An address ends where Chinese text or its marks begin; there is no space.
+    text = re.sub(r"(https?://[^\s)<\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]+)", r'<a href="\1">\1</a>', text)
     text = re.sub(r"(?<![\w/])([\w.+-]+@[\w-]+(?:\.[\w-]+)+)", r'<a href="mailto:\1">\1</a>', text)
     return text
 
 
 LIST_ITEM = re.compile(r"^(- |\d+\. )")
+
+
+# The line that dates a policy: "**Last updated: …**", or the same words in
+# the language of a translated one.
+POLICY_DATE = re.compile(r"\*\*(Effective date|Last updated|最近更新)[:：] ?.+\*\*")
 
 
 def md_to_html(source):
@@ -1071,7 +1078,7 @@ def md_to_html(source):
             title = first[2:].strip()
         elif first.startswith("## "):
             out.append(f"<h2>{inline_md(first[3:].strip())}</h2>")
-        elif re.fullmatch(r"\*\*(Effective date|Last updated): .+\*\*", first.strip()):
+        elif POLICY_DATE.fullmatch(first.strip()):
             date = first.strip().strip("*")
         elif LIST_ITEM.match(first):
             tag = "ol" if first[0].isdigit() else "ul"
@@ -1268,11 +1275,28 @@ def page(*, prefix, title, description, body, local_nav="", app_id=None, scripts
 """
 
 
-def local_nav(app, prefix, current, ui=UI_EN, home=None):
+def policy_source(app, L=None):
+    """The app's privacy policy: content/privacy/<slug>.md, or its translation
+    <slug>.<code>.md for a language that has one (None if it hasn't)."""
+    code = (L or {}).get("code", "en")
+    path = ROOT / "content/privacy" / (f"{app['slug']}.md" if code == "en" else f"{app['slug']}.{code}.md")
+    return path if path.exists() else None
+
+
+def policy_dir(app, L=None):
+    """Folder of the policy a page in this language leads to: the translation
+    where there is one, the English page otherwise."""
+    if L and policy_source(app, L):
+        return f"{lang_dir(app, L)}privacy/"
+    return f"{app['slug']}/privacy/"
+
+
+def local_nav(app, prefix, current, ui=UI_EN, home=None, policy=None):
     """`home` is the folder of the app page this nav leads back to (the
-    page in the reader's language); the privacy policy is English only."""
+    page in the reader's language), `policy` that of the privacy policy."""
     here = ' aria-current="page"'
     home = home or f"{app['slug']}/"
+    policy = policy or policy_dir(app)
     store = (f'\n        <li><a class="pill pill-small" href="{store_url(app)}">{esc(ui["app_store"])}</a></li>'
              if is_live(app) else "")
     return f"""  <nav class="localnav" aria-label="{esc(app['name'])}">
@@ -1280,7 +1304,7 @@ def local_nav(app, prefix, current, ui=UI_EN, home=None):
       <a class="localnav-title" href="{prefix}{home}">{esc(app['name'])}</a>
       <ul>
         <li><a href="{prefix}{home}"{here if current == 'overview' else ''}>{esc(ui["overview"])}</a></li>
-        <li><a href="{prefix}{app['slug']}/privacy/"{here if current == 'privacy' else ''}>{esc(ui["privacy"])}</a></li>{store}
+        <li><a href="{prefix}{policy}"{here if current == 'privacy' else ''}>{esc(ui["privacy"])}</a></li>{store}
       </ul>
     </div>
   </nav>"""
@@ -1684,13 +1708,14 @@ def app_page(base, langs=(), L=None):
     else:
         meta = ui["soon"]
         store = f'<span class="pill pill-large pill-soon">{esc(ui["coming_soon"])}</span>'
-    privacy_href = "privacy/" if folder == f"{base['slug']}/" else f"{p}{base['slug']}/privacy/"
+    policy = policy_dir(base, L)
+    privacy_href = "privacy/" if policy == f"{folder}privacy/" else f"{p}{policy}"
     hero_rating = rating_line(app, ui)
     hero_rating = f"\n      {hero_rating}" if hero_rating else ""
 
     guide_link = faq = languages = head = ""
     if L:
-        links = {"store": store_url(base), "privacy": f"{p}{base['slug']}/privacy/"}
+        links = {"store": store_url(base), "privacy": f"{p}{policy}"}
         if "guide" in L:
             links["guide"] = f"{p}{guide_dir(base, L)}"
             guide_link = (f'\n      <p class="intro-link"><a class="more" href="{links["guide"]}">'
@@ -1701,7 +1726,7 @@ def app_page(base, langs=(), L=None):
         url = SITE_URL + folder
         cluster = alternates(langs, lambda x: SITE_URL + lang_dir(base, x))
         ALTERNATES[url] = cluster
-        absolute = {"store": store_url(base), "privacy": f"{SITE_URL}{base['slug']}/privacy/"}
+        absolute = {"store": store_url(base), "privacy": f"{SITE_URL}{policy}"}
         if "guide" in L:
             absolute["guide"] = SITE_URL + guide_dir(base, L)
         head = "\n".join([f'  <meta property="og:locale" content="{L["og_locale"]}">',
@@ -1771,7 +1796,7 @@ def app_page(base, langs=(), L=None):
     write(f"{folder}index.html", page(
         prefix=p, title=f"{app['name']}: {app['tagline']}",
         description=f"{lead}{gap}{rest}", body=body,
-        local_nav=local_nav(base, p, "overview", ui, folder),
+        local_nav=local_nav(base, p, "overview", ui, folder, policy),
         app_id=app["id"] if is_live(app) else None, scripts=True,
         lang=L.get("code", "en"), ui=ui, head=head))
 
@@ -1785,7 +1810,7 @@ def guide_page(base, langs, L):
     home = lang_dir(base, L)
     p = up(folder)
     store = store_url(base)
-    links = {"app": f"{p}{home}", "store": store, "privacy": f"{p}{base['slug']}/privacy/"}
+    links = {"app": f"{p}{home}", "store": store, "privacy": f"{p}{policy_dir(base, L)}"}
     store_pill = (f'<a class="pill" href="{store}">{esc(ui["view_on_store"])}</a>' if is_live(base)
                   else f'<span class="pill pill-soon">{esc(ui["coming_soon"])}</span>')
 
@@ -1848,7 +1873,7 @@ def guide_page(base, langs, L):
                       hreflang_links(cluster), howto])
     write(f"{folder}index.html", page(
         prefix=p, title=g["title"], description=g["description"], body=body,
-        local_nav=local_nav(base, p, "guide", ui, home),
+        local_nav=local_nav(base, p, "guide", ui, home, policy_dir(base, L)),
         app_id=base["id"] if is_live(base) else None,
         lang=L["code"], ui=ui, head=head))
 
@@ -1864,25 +1889,44 @@ def privacy_description(app):
     return text
 
 
-def privacy_page(app):
-    p = "../../"
-    source = (ROOT / "content/privacy" / f"{app['slug']}.md").read_text(encoding="utf-8")
+def privacy_page(app, langs=(), L=None):
+    """The English policy, or with `L` its translation. A translated policy
+    says that the English text is the original; the texts around it are the
+    language file's `policy` (title, heading, description, note)."""
+    L = L or {}
+    t = L.get("policy", {})
+    ui = {**UI_EN, **L.get("ui", {})}
+    folder = policy_dir(app, L)
+    p = up(folder)
+    source = policy_source(app, L).read_text(encoding="utf-8")
     if EMAIL:
         source = source.replace("{{email}}", EMAIL)
     else:
-        source = re.sub(r"\n## Contact\n.*?(?=\n## |\Z)", "\n", source, flags=re.S)
+        source = re.sub(r"\n## (?:Contact|联系方式)\n.*?(?=\n## |\Z)", "\n", source, flags=re.S)
     _, date, content = md_to_html(source)
+    english = f"{p}{app['slug']}/privacy/"
+    note = f'<br>{rich(t["note"], {"english": english})}' if t else ""
+    # The languages the policy can be read in, once there are two of them.
+    versions = [x for x in langs if policy_source(app, x)]
+    languages = head = ""
+    if len(versions) > 1:
+        here = next(x for x in versions if x["code"] == L.get("code", "en"))
+        cluster = alternates(versions, lambda x: SITE_URL + policy_dir(app, x))
+        ALTERNATES[SITE_URL + folder] = cluster
+        languages = "\n" + language_nav(versions, here, p, lambda x: policy_dir(app, x))
+        head = f'  <meta property="og:locale" content="{here["og_locale"]}">\n' + hreflang_links(cluster)
     body = f"""    <article class="policy">
       <p class="eyebrow"><a href="../">{esc(app['name'])}</a></p>
-      <h1>Privacy Policy</h1>
-      <p class="policy-date">{esc(date)}</p>
+      <h1>{esc(t.get("heading", "Privacy Policy"))}</h1>
+      <p class="policy-date">{esc(date)}{note}</p>
 {content}
-    </article>"""
-    write(f"{app['slug']}/privacy/index.html", page(
-        prefix=p, title=f"{app['name']} Privacy Policy",
-        description=privacy_description(app),
-        body=body, local_nav=local_nav(app, p, "privacy"),
-        app_id=app["id"] if is_live(app) else None))
+    </article>{languages}"""
+    write(f"{folder}index.html", page(
+        prefix=p, title=t.get("title", f"{app['name']} Privacy Policy"),
+        description=t.get("description") or privacy_description(app),
+        body=body, local_nav=local_nav(app, p, "privacy", ui, lang_dir(app, L) if L else None, folder),
+        app_id=app["id"] if is_live(app) else None,
+        lang=L.get("code", "en"), ui=ui, head=head))
 
 
 def privacy_index():
@@ -2004,7 +2048,10 @@ if __name__ == "__main__":
                 guide_page(app, langs, L)
         if not langs:
             app_page(app)
-        privacy_page(app)
+        privacy_page(app, langs)
+        for L in langs:
+            if L["code"] != "en" and policy_source(app, L):
+                privacy_page(app, langs, L)
     llms_files(all_langs)
     write(f"{INDEXNOW_KEY}.txt", INDEXNOW_KEY)
     search_files()

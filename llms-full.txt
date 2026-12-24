@@ -72,7 +72,7 @@ Yes. Each voice downloads once, the first time you use it. After that the speech
 
 **Which languages can it read?**
 
-Ten natural voices read English, and four more read thirty other languages, including German, Spanish, French, Italian and Portuguese. The app itself is in English, German, Spanish, French, Italian and Portuguese.
+Ten natural voices read English, and four more read thirty other languages, including German, Spanish, French, Italian and Portuguese. The app itself is in English, German, Spanish, French, Italian, Portuguese and Simplified Chinese.
 
 **Can it translate what I'm reading?**
 

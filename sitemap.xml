@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/aloud/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/aloud/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/aloud/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/aloud/es/"/>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/aloud/de/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/aloud/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/aloud/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/aloud/es/"/>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/aloud/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/aloud/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/aloud/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/aloud/es/"/>
@@ -94,7 +94,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/aloud/fr/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/aloud/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/aloud/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/aloud/es/"/>
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/aloud/it/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/aloud/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/aloud/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/aloud/es/"/>
@@ -150,7 +150,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/aloud/pt-br/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/aloud/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/aloud/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/aloud/es/"/>
@@ -178,7 +178,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/aloud/zh-hans/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/aloud/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/aloud/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/aloud/es/"/>
@@ -192,7 +192,7 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/aloud/zh-hans/listen-to-articles-and-books/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/aloud/listen-to-articles-and-books/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cistrondev.github.io/aloud/de/artikel-und-buecher-anhoeren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://cistrondev.github.io/aloud/es/escuchar-articulos-y-libros/"/>
@@ -206,7 +206,19 @@
   </url>
   <url>
     <loc>https://cistrondev.github.io/aloud/privacy/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/aloud/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cistrondev.github.io/aloud/zh-hans/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://cistrondev.github.io/aloud/zh-hans/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cistrondev.github.io/aloud/privacy/"/>
+  </url>
+  <url>
+    <loc>https://cistrondev.github.io/aloud/zh-hans/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cistrondev.github.io/aloud/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cistrondev.github.io/aloud/zh-hans/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://cistrondev.github.io/aloud/zh-hans/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cistrondev.github.io/aloud/privacy/"/>
   </url>
   <url>
     <loc>https://cistrondev.github.io/lifetrends/</loc>

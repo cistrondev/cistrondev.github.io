@@ -155,7 +155,8 @@ L = {
         ("Quali lingue sa leggere?", [
             "Dieci voci naturali leggono l'inglese, e altre quattro leggono trenta lingue "
             "in più, tra cui italiano, tedesco, spagnolo, francese e portoghese. L'app è in "
-            "italiano, inglese, tedesco, spagnolo, francese e portoghese.",
+            "italiano, inglese, tedesco, spagnolo, francese, portoghese e cinese "
+            "semplificato.",
         ]),
         ("Può tradurre quello che sto leggendo?", [
             "Sì, da iOS 18. Tocca il pulsante di traduzione nel lettore e scegli una lingua "

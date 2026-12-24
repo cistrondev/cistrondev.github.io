@@ -159,7 +159,7 @@ L = {
             "Zehn natürliche Stimmen lesen Englisch, vier weitere lesen dreißig andere "
             "Sprachen, darunter Deutsch, Spanisch, Französisch, Italienisch und "
             "Portugiesisch. Die App selbst gibt es auf Deutsch, Englisch, Spanisch, "
-            "Französisch, Italienisch und Portugiesisch.",
+            "Französisch, Italienisch, Portugiesisch und in vereinfachtem Chinesisch.",
         ]),
         ("Kann Aloud übersetzen, was ich lese?", [
             "Ja, ab iOS 18. Tippe im Leser auf die Übersetzen-Taste und wähle eine Sprache "
