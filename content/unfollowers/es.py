@@ -173,15 +173,17 @@ L = {
         ]),
         ("¿Sale algo de mi iPhone?", [
             "Tu archivo de export se queda en tu iPhone. La app lo lee y lo guarda ahí, y el "
-            "desarrollador no tiene servidores. Dos funciones usan internet. La "
-            "comprobación de perfiles pregunta a instagram.com si una cuenta sigue "
-            "existiendo y envía solo ese nombre de usuario, sin iniciar sesión. Se ejecuta "
-            "cuando tocas el vibe check y, con la app desbloqueada, para un máximo de 30 "
-            "cuentas nuevas después de cada importación. Con la app desbloqueada, la "
-            "pestaña Estadísticas carga además las fotos de perfil de las personas que "
-            "aparecen en tus tarjetas para compartir. Las obtiene de sus páginas públicas "
-            "de Instagram, también sin iniciar sesión. [Política de privacidad (en "
-            "inglés)](privacy).",
+            "desarrollador no tiene servidores. Tres funciones usan internet. La comprobación "
+            "de perfiles pregunta a instagram.com si una cuenta sigue existiendo y envía solo "
+            "ese nombre de usuario, sin iniciar sesión. Se ejecuta cuando tocas el vibe check "
+            "y, con la app desbloqueada, para un máximo de 30 cuentas nuevas después de cada "
+            "importación. Con la app desbloqueada, la pestaña Estadísticas carga además las "
+            "fotos de perfil de las personas que aparecen en tus tarjetas para compartir. Las "
+            "obtiene de sus páginas públicas de Instagram, también sin iniciar sesión. La "
+            "tercera está desactivada hasta que la actives en Ajustes (desde la versión "
+            "2.14): con «avisarme si pierdo seguidores» activado, la app lee más o menos una "
+            "vez al día el número de seguidores en tu propia página pública de Instagram, "
+            "también sin iniciar sesión. [Política de privacidad (en inglés)](privacy).",
         ]),
     ],
     "guide": {

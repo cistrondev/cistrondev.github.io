@@ -1,6 +1,6 @@
 # Privacy Policy for Unfollowers
 
-**Last updated: 20 November 2026**
+**Last updated: 28 December 2026**
 
 Unfollowers Tracker: No Login ("Unfollowers" or "the app") is designed to work
 on your device from data that you provide. This policy explains, in plain
@@ -12,8 +12,9 @@ language, what the app does and does not do with your information.
 your personal data. We have no servers and no account system.** There are no
 user accounts, no analytics, no advertising, and no third‑party tracking. Your
 Instagram data is analyzed and stored only on your iPhone. The app makes no
-network connection using your data except the profile check and the share-card
-pictures described below.
+network connection using your data except the profile check, the share-card
+pictures and, if you switch it on, the daily follower count, all described
+below.
 
 ## Your Instagram data
 
@@ -25,10 +26,12 @@ file into the app:
 - The results (your followers, following, unfollowers, likely blocks, pending
   requests, the accounts you interact with most, and related lists) are
   stored **only on your device** in the app's private storage.
-- This information is **never uploaded to us or to any third party**. We have no
-  server that could receive it, and the developer has no access to it. The only
-  thing sent anywhere is single usernames, which the profile check and the
-  share-card pictures send to Instagram as described below.
+- The app **never uploads** this information to us or to any third party. We have
+  no server that could receive it, and the developer has no access to it. The
+  only thing the app sends anywhere is single usernames, which the profile check,
+  the share-card pictures and the daily follower count send to Instagram as
+  described below. If you send us a support email, we receive what is in it (see
+  "Support emails").
 - You control it completely: erase everything at any time with **nuke
   everything** in Settings, or by deleting the app.
 
@@ -60,15 +63,41 @@ profile page while the Stats tab or the share cards are open:
 
 - The requests are **anonymous**, made **without logging in**, and send only
   the username of the person whose picture is loaded.
-- No cookies are stored. The pictures are kept only on your device, for up to
-  30 days.
+- No cookies are stored. The pictures are kept only on your device. The app
+  stops using a picture after 30 days and loads it again when a card needs it.
+  **Nuke everything** in Settings deletes them all.
 - Before the unlock, the cards blur these people and no pictures are loaded.
 
+## Daily follower count
+
+Settings has a switch called **tell me when I lose followers** (version 2.14 and
+later). It is off until you turn it on. While it is on, the app loads the public
+Instagram profile page of **your own account** about once a day and reads the
+follower count on it, so that it can tell you when the count has dropped:
+
+- The request is made **without logging in** and sends only your username. The
+  app knows your username from the name of your export file.
+- No cookies are stored. For each reading the app keeps the counts
+  (followers, following and posts), the time and a few technical details, such
+  as why a reading failed. These records stay **only on your device**, and the
+  app keeps the last 400 of them.
+- The app takes the reading when you open the app, when you turn the switch
+  on, after an import, or in the background when iOS allows it. It takes one
+  reading a day, and at most one more on a day you import a new full export. If
+  Instagram refuses the request, the app waits until the next day. If Instagram
+  can't be reached, it tries at most three times that day.
+- When the count has dropped, the app asks you for a new export, with a message
+  in the app or with a notification. The notification is created and delivered
+  by iOS on your device (no notification server is involved).
+- Turning the switch off ends these requests. **Nuke everything** deletes the
+  stored readings and turns the switch off.
+
 As with any request to any website, your device's IP address is necessarily
-visible to Instagram/Meta's servers while a check runs or pictures load. Their
-handling of those requests is governed by Instagram's own privacy policy
-(https://privacycenter.instagram.com/policy). If no check runs and no pictures
-load, the app makes no network requests involving your data at all.
+visible to Instagram/Meta's servers while a check runs, pictures load or the
+follower count is read. Their handling of those requests is governed by
+Instagram's own privacy policy (https://privacycenter.instagram.com/policy). If
+no check runs, no pictures load and the daily follower count is off, the app
+makes no network requests involving your data at all.
 
 ## Reminders
 
@@ -82,6 +111,15 @@ The app does not ask you to create an account or enter personal details such as
 your name, email, or password. Any actions you take within the app, for example
 dismissing an entry from a list, are stored **locally on your device** and are
 not sent anywhere.
+
+## Support emails
+
+If you tap **contact support** or **email support** in the app, your mail app
+opens a draft. The draft already contains the app and iOS version, whether the
+app is unlocked, and the dates and the number of entries of your lists, without
+the usernames in them. If you open it from an error message, it also contains the
+text of that message, which can include Instagram usernames. We receive this only
+if you send the email, and you can delete any of it before you do.
 
 ## Purchases
 
@@ -106,11 +144,11 @@ control of it:
 
 - Dismiss individual entries from within the app at any time.
 - Tap **nuke everything** in Settings to permanently erase all imported data,
-  detection history, and verification results at once.
+  detection history, verification results, and stored follower counts at once.
 - Deleting the app from your iPhone permanently removes all of its data.
 
-The developer holds no copy of your data and therefore cannot access, restore,
-or delete it on your behalf.
+The developer holds no copy of the data in the app and therefore cannot access,
+restore, or delete it on your behalf.
 
 ## Children's privacy
 

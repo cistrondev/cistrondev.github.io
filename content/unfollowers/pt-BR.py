@@ -174,14 +174,17 @@ L = {
             "iPhone com iOS 17 ou posterior.",
         ]),
         ("Alguma coisa sai do meu iPhone?", [
-            "O arquivo da sua exportação fica no seu iPhone. O app lê e guarda o arquivo "
-            "ali, e o desenvolvedor não tem servidores. Dois recursos usam a internet. A "
-            "verificação de perfis pergunta ao instagram.com se uma conta ainda "
-            "existe e envia apenas esse nome de usuário, sem fazer login. Ela roda quando "
-            "você toca no vibe check e, depois do desbloqueio, para até 30 contas novas "
-            "após cada importação. Depois do desbloqueio, a aba Estatísticas também carrega "
-            "as fotos de perfil das pessoas que aparecem nos seus cards. Ela busca as fotos "
-            "nas páginas públicas delas no Instagram, de novo sem fazer login. "
+            "O arquivo da sua exportação fica no seu iPhone. O app lê e guarda o arquivo ali, "
+            "e o desenvolvedor não tem servidores. Três recursos usam a internet. A "
+            "verificação de perfis pergunta ao instagram.com se uma conta ainda existe e "
+            "envia apenas esse nome de usuário, sem fazer login. Ela roda quando você toca no "
+            "vibe check e, depois do desbloqueio, para até 30 contas novas após cada "
+            "importação. Depois do desbloqueio, a aba Estatísticas também carrega as fotos de "
+            "perfil das pessoas que aparecem nos seus cards. Ela busca as fotos nas páginas "
+            "públicas delas no Instagram, de novo sem fazer login. O terceiro fica desativado "
+            "até você ativar nos Ajustes (a partir da versão 2.14): com \"me avisar se eu "
+            "perder seguidores\" ativado, o app lê cerca de uma vez por dia o número de "
+            "seguidores na sua própria página pública do Instagram, também sem fazer login. "
             "[Política de privacidade (em inglês)](privacy).",
         ]),
     ],

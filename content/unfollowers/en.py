@@ -20,9 +20,11 @@
 #
 # Copy rules: plain sentences, one idea each. A block is always "probably".
 # Never claim the app can't get an account banned, or that nothing leaves the
-# iPhone: the profile check (vibe check) contacts instagram.com, and after the
+# iPhone: the profile check (vibe check) contacts instagram.com, after the
 # unlock the Stats tab loads share-card profile pictures from public Instagram
-# pages (checked against the code 2026-11-20). The free version shows followers,
+# pages, and since 2.14 a switch in Settings (off by default) reads the follower
+# count on the person's own public page about once a day (checked against the code
+# 2026-12-28). The free version shows followers,
 # following, the two follow-back lists and mutuals. The charts come from the
 # follow dates in the latest export, not from every export.
 # Who followed first (2.12): the tags on the MUTUALS rows are free; the WHO FOLLOWED
@@ -103,13 +105,16 @@ L = {
         ]),
         ("Does anything leave my iPhone?", [
             "Your export file stays on your iPhone. The app reads and stores it there, and "
-            "the developer runs no servers. Two features use the internet. The profile "
+            "the developer runs no servers. Three features use the internet. The profile "
             "check asks instagram.com whether an account still exists and sends only that "
-            "username, without signing in. It runs when you tap the vibe check, and, once "
-            "the app is unlocked, for up to 30 new accounts after each import. Once the "
-            "app is unlocked, the Stats tab also loads profile pictures for the people on "
-            "your share cards from their public Instagram pages, again without signing in. "
-            "[Privacy policy](privacy).",
+            "username, without signing in. It runs when you tap the vibe check, and, once the "
+            "app is unlocked, for up to 30 new accounts after each import. Once the app is "
+            "unlocked, the Stats tab also loads profile pictures for the people on your share "
+            "cards from their public Instagram pages, again without signing in. The third is "
+            "off until you turn it on in Settings (version 2.14 and later): with \"tell me "
+            "when I lose followers\" on, the app reads the follower count on your own public "
+            "Instagram page about once a day, also without signing in. [Privacy "
+            "policy](privacy).",
         ]),
     ],
     "guide": {

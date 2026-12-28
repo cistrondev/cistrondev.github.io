@@ -396,12 +396,14 @@ APPS = [
         "privacy": [
             "Your Instagram export is read and stored only on your iPhone.",
             "No account, no analytics, no ads, no tracking.",
-            "Checking whether an account still exists, and loading pictures for your "
-            "share cards, sends only usernames to Instagram, anonymously.",
+            "Checking whether an account still exists, loading pictures for your share "
+            "cards and, if you switch it on, reading your follower count about once a day "
+            "send only usernames to Instagram, without logging in.",
         ],
         "network": (
-            "Only usernames, sent anonymously to Instagram when a profile check runs or "
-            "the share cards load profile pictures. Your export stays on your iPhone."
+            "Only usernames, sent to Instagram without logging in when a profile check "
+            "runs, when the share cards load profile pictures, or about once a day for "
+            "your follower count if you switch that on. Your export stays on your iPhone."
         ),
         "note": "Unfollowers is an independent app, not affiliated with Instagram or Meta.",
         "stats": [

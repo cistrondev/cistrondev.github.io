@@ -307,7 +307,7 @@ App Store rating: 4.8 out of 5
 Runs on: iPhone · iOS 17 or later
 App Store: https://apps.apple.com/app/id6787521130
 Privacy policy: https://cistrondev.github.io/unfollowers/privacy/
-What it sends over the network: Only usernames, sent anonymously to Instagram when a profile check runs or the share cards load profile pictures. Your export stays on your iPhone.
+What it sends over the network: Only usernames, sent to Instagram without logging in when a profile check runs, when the share cards load profile pictures, or about once a day for your follower count if you switch that on. Your export stays on your iPhone.
 This page in other languages: Português (Brasil) https://cistrondev.github.io/unfollowers/pt-br/, Español https://cistrondev.github.io/unfollowers/es/, Italiano https://cistrondev.github.io/unfollowers/it/, Français https://cistrondev.github.io/unfollowers/fr/, Deutsch https://cistrondev.github.io/unfollowers/de/, Ελληνικά https://cistrondev.github.io/unfollowers/el/, Nederlands https://cistrondev.github.io/unfollowers/nl/, Türkçe https://cistrondev.github.io/unfollowers/tr/, 日本語 https://cistrondev.github.io/unfollowers/ja/, 한국어 https://cistrondev.github.io/unfollowers/ko/, Русский https://cistrondev.github.io/unfollowers/ru/, العربية https://cistrondev.github.io/unfollowers/ar/, עברית https://cistrondev.github.io/unfollowers/he/, Polski https://cistrondev.github.io/unfollowers/pl/
 
 Instagram doesn't tell you who unfollowed you, but your own data export shows it. Unfollowers reads the official export you download from Instagram yourself and shows what changed, without ever asking for your password.
@@ -328,7 +328,7 @@ Instagram doesn't tell you who unfollowed you, but your own data export shows it
 
 - Your Instagram export is read and stored only on your iPhone.
 - No account, no analytics, no ads, no tracking.
-- Checking whether an account still exists, and loading pictures for your share cards, sends only usernames to Instagram, anonymously.
+- Checking whether an account still exists, loading pictures for your share cards and, if you switch it on, reading your follower count about once a day send only usernames to Instagram, without logging in.
 
 Unfollowers is an independent app, not affiliated with Instagram or Meta.
 
@@ -376,7 +376,7 @@ Unfollowers is free to download. The free version shows your followers, the acco
 
 **Does anything leave my iPhone?**
 
-Your export file stays on your iPhone. The app reads and stores it there, and the developer runs no servers. Two features use the internet. The profile check asks instagram.com whether an account still exists and sends only that username, without signing in. It runs when you tap the vibe check, and, once the app is unlocked, for up to 30 new accounts after each import. Once the app is unlocked, the Stats tab also loads profile pictures for the people on your share cards from their public Instagram pages, again without signing in. Privacy policy.
+Your export file stays on your iPhone. The app reads and stores it there, and the developer runs no servers. Three features use the internet. The profile check asks instagram.com whether an account still exists and sends only that username, without signing in. It runs when you tap the vibe check, and, once the app is unlocked, for up to 30 new accounts after each import. Once the app is unlocked, the Stats tab also loads profile pictures for the people on your share cards from their public Instagram pages, again without signing in. The third is off until you turn it on in Settings (version 2.14 and later): with "tell me when I lose followers" on, the app reads the follower count on your own public Instagram page about once a day, also without signing in. Privacy policy.
 
 ### How to download your Instagram data export (JSON)
 

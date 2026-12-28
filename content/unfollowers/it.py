@@ -172,14 +172,17 @@ L = {
         ]),
         ("Esce qualcosa dal mio iPhone?", [
             "Il file del tuo export resta sul tuo iPhone. L'app lo legge e lo salva lì, e lo "
-            "sviluppatore non ha server. Due funzioni usano internet. Il controllo dei "
+            "sviluppatore non ha server. Tre funzioni usano internet. Il controllo dei "
             "profili chiede a instagram.com se un account esiste ancora e invia solo quel "
             "nome utente, senza fare login. Parte quando tocchi il vibe check e, con l'app "
             "sbloccata, per un massimo di 30 nuovi account dopo ogni importazione. Con l'app "
             "sbloccata, la scheda Statistiche carica anche le immagini del profilo delle "
             "persone che compaiono sulle tue card da condividere, dalle loro pagine Instagram "
-            "pubbliche, sempre senza fare login. "
-            "[Informativa sulla privacy (in inglese)](privacy).",
+            "pubbliche, sempre senza fare login. La terza è disattivata finché non la attivi "
+            "nelle Impostazioni (dalla versione 2.14): con \"avvisami se perdo follower\" "
+            "attivo, l'app legge circa una volta al giorno il numero di follower sulla tua "
+            "pagina Instagram pubblica, anche qui senza fare login. [Informativa sulla "
+            "privacy (in inglese)](privacy).",
         ]),
     ],
     "guide": {

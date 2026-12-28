@@ -152,13 +152,16 @@ L = {
         ]),
         ("iPhone'umdan bir şey çıkıyor mu?", [
             "Dışa aktarım dosyan iPhone'unda kalır. Uygulama onu orada okur ve saklar; "
-            "geliştiricinin sunucusu yoktur. İki özellik internet kullanır. Profil "
-            "kontrolü, bir hesabın hâlâ var olup olmadığını instagram.com'a sorar ve "
-            "giriş yapmadan yalnızca o kullanıcı adını gönderir. Vibe check'e dokunduğunda "
-            "ve kilit açıldıktan sonra her içe aktarmanın ardından en fazla 30 yeni hesap "
-            "için çalışır. Kilit açıldıktan sonra İSTATİSTİK sekmesi de paylaştığın "
-            "kartlardaki kişilerin profil fotoğraflarını, yine giriş yapmadan, herkese açık "
-            "Instagram sayfalarından yükler. [Gizlilik politikası (İngilizce)](privacy).",
+            "geliştiricinin sunucusu yoktur. Üç özellik internet kullanır. Profil kontrolü, "
+            "bir hesabın hâlâ var olup olmadığını instagram.com'a sorar ve giriş yapmadan "
+            "yalnızca o kullanıcı adını gönderir. Vibe check'e dokunduğunda ve kilit "
+            "açıldıktan sonra her içe aktarmanın ardından en fazla 30 yeni hesap için "
+            "çalışır. Kilit açıldıktan sonra İSTATİSTİK sekmesi de paylaştığın kartlardaki "
+            "kişilerin profil fotoğraflarını, yine giriş yapmadan, herkese açık Instagram "
+            "sayfalarından yükler. Üçüncüsü, sen Ayarlar'dan açana kadar kapalıdır (2.14 "
+            "sürümünden itibaren): \"takipçi kaybedince haber ver\" açıkken uygulama, yaklaşık "
+            "günde bir kez kendi herkese açık Instagram sayfandaki takipçi sayısını yine "
+            "giriş yapmadan okur. [Gizlilik politikası (İngilizce)](privacy).",
         ]),
     ],
     "guide": {

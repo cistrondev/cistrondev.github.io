@@ -173,15 +173,18 @@ L = {
             "mit iOS 17 oder neuer.",
         ]),
         ("Verlässt etwas mein iPhone?", [
-            "Deine Exportdatei bleibt auf deinem iPhone. Die App liest und speichert sie dort, "
-            "und der Entwickler betreibt keine Server. Zwei Funktionen nutzen das Internet. "
-            "Die Profilprüfung fragt bei instagram.com nach, ob ein Konto "
-            "noch existiert, und schickt nur diesen Benutzernamen, ohne Anmeldung. Sie läuft, "
-            "wenn du auf den Vibe-Check tippst, und nach dem Freischalten für bis zu 30 neue "
+            "Deine Exportdatei bleibt auf deinem iPhone. Die App liest und speichert sie "
+            "dort, und der Entwickler betreibt keine Server. Drei Funktionen nutzen das "
+            "Internet. Die Profilprüfung fragt bei instagram.com nach, ob ein Konto noch "
+            "existiert, und schickt nur diesen Benutzernamen, ohne Anmeldung. Sie läuft, wenn "
+            "du auf den Vibe-Check tippst, und nach dem Freischalten für bis zu 30 neue "
             "Konten nach jedem Import. Nach dem Freischalten lädt der Statistik-Tab außerdem "
             "die Profilbilder der Personen auf deinen Story-Karten von ihren öffentlichen "
-            "Instagram-Seiten, ebenfalls ohne Anmeldung. "
-            "[Datenschutzerklärung (auf Englisch)](privacy).",
+            "Instagram-Seiten, ebenfalls ohne Anmeldung. Die dritte ist aus, bis du sie in "
+            "den Einstellungen einschaltest (ab Version 2.14): Mit „melden, wenn ich Follower "
+            "verliere“ liest die App etwa einmal am Tag die Follower-Zahl auf deiner eigenen "
+            "öffentlichen Instagram-Seite, ebenfalls ohne Anmeldung. [Datenschutzerklärung "
+            "(auf Englisch)](privacy).",
         ]),
     ],
     "guide": {

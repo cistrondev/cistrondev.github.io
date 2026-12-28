@@ -153,13 +153,17 @@ L = {
         ]),
         ("Czy coś opuszcza mojego iPhone'a?", [
             "Plik eksportu zostaje na twoim iPhonie. Aplikacja tam go odczytuje i "
-            "przechowuje, a twórca nie ma żadnych serwerów. Z internetu korzystają dwie "
+            "przechowuje, a twórca nie ma żadnych serwerów. Z internetu korzystają trzy "
             "funkcje. Sprawdzanie profili pyta instagram.com, czy konto nadal istnieje, i "
-            "wysyła tylko tę nazwę użytkownika, bez logowania. Działa, gdy dotkniesz "
-            "vibe check, a po odblokowaniu dla maksymalnie 30 nowych kont po każdym "
-            "imporcie. Po odblokowaniu zakładka STATS wczytuje też zdjęcia profilowe osób "
-            "na kartach do udostępniania z ich publicznych stron na Instagramie, znów bez "
-            "logowania. [Polityka prywatności (po angielsku)](privacy).",
+            "wysyła tylko tę nazwę użytkownika, bez logowania. Działa, gdy dotkniesz vibe "
+            "check, a po odblokowaniu dla maksymalnie 30 nowych kont po każdym imporcie. Po "
+            "odblokowaniu zakładka STATS wczytuje też zdjęcia profilowe osób na kartach do "
+            "udostępniania z ich publicznych stron na Instagramie, znów bez logowania. "
+            "Trzecia jest wyłączona, dopóki nie włączysz jej w ustawieniach (od wersji 2.14): "
+            "gdy opcja „tell me when I lose followers” jest włączona, aplikacja mniej więcej "
+            "raz dziennie odczytuje liczbę obserwujących na twojej własnej publicznej stronie "
+            "na Instagramie, także bez logowania. [Polityka prywatności (po "
+            "angielsku)](privacy).",
         ]),
     ],
     "guide": {

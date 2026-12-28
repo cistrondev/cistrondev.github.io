@@ -167,13 +167,16 @@ L = {
         ]),
         ("Verlaat er iets mijn iPhone?", [
             "Je exportbestand blijft op je iPhone. De app leest en bewaart het daar, en de "
-            "ontwikkelaar heeft geen servers. Twee functies gebruiken internet. De "
+            "ontwikkelaar heeft geen servers. Drie functies gebruiken internet. De "
             "profielcheck vraagt aan instagram.com of een account nog bestaat en stuurt "
             "alleen die gebruikersnaam, zonder in te loggen. Hij draait als je op de vibe "
             "check tikt en, na ontgrendeling, voor maximaal 30 nieuwe accounts na elke "
-            "import. Na ontgrendeling laadt het tabblad Statistieken ook de profielfoto's "
-            "van de mensen op je story-kaarten vanaf hun openbare Instagram-pagina's, weer "
-            "zonder in te loggen. [Privacybeleid (in het Engels)](privacy).",
+            "import. Na ontgrendeling laadt het tabblad Statistieken ook de profielfoto's van "
+            "de mensen op je story-kaarten vanaf hun openbare Instagram-pagina's, weer zonder "
+            "in te loggen. De derde staat uit tot je hem in Instellingen aanzet (vanaf versie "
+            "2.14): met \"meld het als ik volgers verlies\" aan leest de app ongeveer één keer "
+            "per dag het aantal volgers op je eigen openbare Instagram-pagina, ook zonder in "
+            "te loggen. [Privacybeleid (in het Engels)](privacy).",
         ]),
     ],
     "guide": {
