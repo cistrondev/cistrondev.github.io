@@ -714,38 +714,40 @@ No. Atlas reads the location and date of your photos on the phone, has no accoun
 ## Jobsite Calc: Feet Inch Math
 
 Page: https://cistrondev.github.io/jobsitecalc/
-Price: Free · One-time unlock
+Price: Free
 Runs on: iPhone and iPad · iOS 17 or later
 App Store: https://apps.apple.com/app/id6827232124
 Privacy policy: https://cistrondev.github.io/jobsitecalc/privacy/
-What it sends over the network: No network connections at all. The one purchase goes through the App Store.
+What it sends over the network: Nothing about you. The App Store loads the prices of the optional tips.
 This page in other languages: Español https://cistrondev.github.io/jobsitecalc/es/
 
-A feet-inch-fraction calculator for framers, carpenters and contractors. Type a measurement the way you read it on the tape, see the whole calculation on screen, and lay out stairs, rafters and concrete from it. One purchase unlocks every tool for good, and the app needs no subscription, account or internet.
+A feet-inch-fraction calculator for framers, carpenters and contractors. Type a measurement the way you read it on the tape, see the whole calculation on screen, and lay out stairs, rafters and concrete from it. Every tool is free, with no ads, account or subscription, and the app works without an internet connection.
 
 ### Features
 
-- **Feet, inches and fractions.** Enter 12' 3-1/2" with the Feet, Inch and / keys. Add, subtract, multiply and divide, and get the answer to the nearest 1/16, or to any fraction you choose. The whole expression stays on screen, with parentheses.
+- **Feet, inches and fractions.** Enter 12' 3-1/2" with the Feet, Inch and / keys. Add, subtract, multiply and divide, and get the answer to the nearest 1/16, or to another fraction you choose in Settings. The whole expression stays on screen, with parentheses, and every result goes on a tape you can reuse, copy or share.
 - **Convert with one tap.** Tap the unit on the result to cycle feet-inches, inches, decimal feet, yards, metres, centimetres and millimetres. Areas, volumes and angles convert too.
 - **Stairs with the code check.** Enter the total rise and get the risers, treads, stringer length, angle and stairwell opening, drawn as a stringer. A green or red check against the 7-3/4 inch riser, 10 inch tread and 6' 8" headroom limits, which you can change.
 - **Rafters and roofs.** Common, hip, valley and jack rafters from a pitch and a run, with the plumb and level cuts and the jack list. Irregular hips. Roof squares, bundles and sheets.
 - **Concrete and materials.** Slabs, footings, columns and piers in cubic yards and bags. Drywall and sheathing sheets, block, brick, studs and plates, board feet and lumber cost.
-- **Angles and a tape.** Crown and compound miters, polygons, circles and arcs. Every result goes on a tape you can reuse, copy or share.
+- **Triangles, spacing and angles.** Right triangles from any two of rise, run, diagonal and pitch. Balusters and pickets with every gap the same. Crown and compound miters, polygons, circles and arcs.
 
-### Privacy: Nothing leaves your phone.
+### Privacy: What you type stays on your iPhone.
 
-- The app has no network code. Nothing is uploaded.
+- All the math is done on your iPhone, and nothing you type is sent anywhere.
 - No account, no analytics, no tracking, no ads.
 - Your settings and your tape stay on your iPhone.
-- The one purchase goes through Apple, and the price never renews.
+- The optional tips go through Apple, and they unlock nothing.
 
 It has a dark screen, big keys and key clicks for gloves and sunlight, and it works with no signal.
 
 ### Questions and answers
 
-**Is Jobsite Calc a one-time purchase?**
+**Is Jobsite Calc free?**
 
-Yes. The app is free to download: the calculator, the conversions and the tape cost nothing. One in-app purchase unlocks the tools, which are stairs, rafters, roof, concrete, materials and angles. There is no subscription and nothing renews. The unlock is shared with your family through Family Sharing.
+Yes. The calculator and all the tools are free: stairs, rafters, right triangles, roof, concrete, materials, equal spacing and angles. There are no ads and there is no subscription. If the app saves you time, you can leave a tip in Settings. Tips are optional and unlock nothing.
+
+Before version 1.3 the tools needed a one-time purchase. If you still see a lock, update the app, or unlock the tools in Settings: it costs nothing now.
 
 **How do I enter feet, inches and fractions?**
 
@@ -769,7 +771,7 @@ Yes. Turn on the metric keys in Settings for m, cm and mm, enter any mix of unit
 
 **Does anything leave my iPhone?**
 
-No. The app has no network code and makes no network connections. There is no account, no analytics and no ads. The one purchase goes through the App Store, and Apple handles it. Privacy policy.
+Nothing you type does. There is no account, no analytics and no ads. The app's only connection is Apple's App Store, which loads the prices of the optional tips and handles the payment if you leave one. Privacy policy.
 
 ### How to lay out a stair stringer: risers, treads and the code check
 

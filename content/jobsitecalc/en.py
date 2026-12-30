@@ -5,7 +5,7 @@
 # none), guide_link, faq [(question, [blocks])], guide (a how-to page; here it is
 # the stair layout, the tool people search for).
 #
-# Copy rules: plain sentences, one idea each. "Pay once, no subscription" early.
+# Copy rules: plain sentences, one idea each. "Every tool is free, no subscription" early.
 # Never name the handheld calculator this app replaces, or its maker.
 
 L = {
@@ -17,11 +17,13 @@ L = {
     },
     "guide_link": "How to lay out a stair with Jobsite Calc",
     "faq": [
-        ("Is Jobsite Calc a one-time purchase?", [
-            "Yes. The app is free to download: the calculator, the conversions and the "
-            "tape cost nothing. One in-app purchase unlocks the tools, which are stairs, "
-            "rafters, roof, concrete, materials and angles. There is no subscription and "
-            "nothing renews. The unlock is shared with your family through Family Sharing.",
+        ("Is Jobsite Calc free?", [
+            "Yes. The calculator and all the tools are free: stairs, rafters, right "
+            "triangles, roof, concrete, materials, equal spacing and angles. There are no "
+            "ads and there is no subscription. If the app saves you time, you can leave a "
+            "tip in Settings. Tips are optional and unlock nothing.",
+            "Before version 1.3 the tools needed a one-time purchase. If you still see a "
+            "lock, update the app, or unlock the tools in Settings: it costs nothing now.",
         ]),
         ("How do I enter feet, inches and fractions?", [
             "Type 12, Feet, 3, Inch, 1, /, 2 and the display reads 12' 3-1/2\". A number "
@@ -54,9 +56,10 @@ L = {
             "rafter tools take metric input too.",
         ]),
         ("Does anything leave my iPhone?", [
-            "No. The app has no network code and makes no network connections. There is "
-            "no account, no analytics and no ads. The one purchase goes through the App "
-            "Store, and Apple handles it. [Privacy policy](privacy).",
+            "Nothing you type does. There is no account, no analytics and no ads. The "
+            "app's only connection is Apple's App Store, which loads the prices of the "
+            "optional tips and handles the payment if you leave one. "
+            "[Privacy policy](privacy).",
         ]),
     ],
     "guide": {
@@ -127,7 +130,7 @@ L = {
         "updated": "Written for Jobsite Calc 1.0, October 2026.",
         "cta_title": "Lay out the next stair in seconds",
         "cta_text": "Jobsite Calc works out the risers, treads, stringer and code check "
-                    "from the total rise, on your iPhone, with no internet. You pay "
-                    "once, with no subscription.",
+                    "from the total rise, on your iPhone, with no internet. It is "
+                    "free, with no subscription.",
     },
 }

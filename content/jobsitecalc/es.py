@@ -37,21 +37,22 @@ L = {
     },
     "page": {
         "shots_dir": "es",
-        "tagline": "Pies, pulgadas y fracciones, con un solo pago.",
-        "pricing": "Gratis · Desbloqueo único",
+        "tagline": "Pies, pulgadas y fracciones.",
+        "pricing": "Gratis",
         "platform": "iPhone y iPad · iOS 17 o posterior",
         "intro": (
             "Una calculadora de pies, pulgadas y fracciones para carpinteros, armadores y "
             "contratistas.",
             "Escribe la medida como la lees en la cinta, mira toda la operación en pantalla "
-            "y saca de ahí escaleras, vigas y concreto. Una sola compra desbloquea todas las "
-            "herramientas para siempre, y la app no pide suscripción, cuenta ni internet.",
+            "y saca de ahí escaleras, vigas y concreto. Todas las herramientas son gratis, "
+            "sin anuncios, cuenta ni suscripción, y la app funciona sin conexión a internet.",
         ),
         "features": [
             ("Pies, pulgadas y fracciones",
              "Escribe 12' 3-1/2\" con las teclas Pies, Pulg y /. Suma, resta, multiplica y "
-             "divide, y obtén el resultado al 1/16 más cercano, o a la fracción que elijas. "
-             "Toda la operación queda en pantalla, con paréntesis."),
+             "divide, y obtén el resultado al 1/16 más cercano, o a otra fracción que elijas en Ajustes. "
+             "Toda la operación queda en pantalla, con paréntesis, y cada resultado va a una "
+             "cinta que puedes reutilizar, copiar o compartir."),
             ("Convierte con un toque",
              "Toca la unidad del resultado para pasar de pies y pulgadas a pulgadas, pies "
              "decimales, yardas, metros, centímetros y milímetros. Las áreas, los volúmenes "
@@ -69,16 +70,17 @@ L = {
              "Losas, zapatas, columnas y pilares en yardas cúbicas y bultos. Hojas de "
              "tablaroca y triplay, block, ladrillo, postes y soleras, pies tabla y costo de "
              "la madera."),
-            ("Ángulos y una cinta",
-             "Molduras e ingletes compuestos, polígonos, círculos y arcos. Cada resultado "
-             "queda en una cinta que puedes reutilizar, copiar o compartir."),
+            ("Triángulos, espaciado y ángulos",
+             "Triángulos rectángulos a partir de dos datos entre altura, desarrollo, diagonal "
+             "y pendiente. Balaustres y listones con todas las separaciones iguales. Molduras "
+             "e ingletes compuestos, polígonos, círculos y arcos."),
         ],
-        "privacy_title": "Nada sale de tu teléfono.",
+        "privacy_title": "Lo que escribes se queda en tu iPhone.",
         "privacy": [
-            "La app no tiene código de red. No sube nada.",
+            "Todos los cálculos se hacen en tu iPhone, y nada de lo que escribes se envía a ningún lado.",
             "Sin cuenta, sin analíticas, sin rastreo, sin anuncios.",
             "Tus ajustes y tu cinta se quedan en tu iPhone.",
-            "La única compra pasa por Apple y el precio nunca se renueva.",
+            "Las propinas opcionales pasan por Apple y no desbloquean nada.",
         ],
         "note": "Tiene pantalla oscura, teclas grandes y clics al teclear para guantes y "
                 "sol, y funciona sin señal.",
@@ -93,11 +95,14 @@ L = {
     },
     "guide_link": "Cómo trazar una escalera con Jobsite Calc",
     "faq": [
-        ("¿Jobsite Calc es una compra única?", [
-            "Sí. La app es gratis: la calculadora, las conversiones y la cinta no cuestan "
-            "nada. Una sola compra dentro de la app desbloquea las herramientas: escaleras, "
-            "vigas, techo, concreto, materiales y ángulos. No hay suscripción y nada se "
-            "renueva. La compra se comparte con tu familia con Compartir en familia.",
+        ("¿Jobsite Calc es gratis?", [
+            "Sí. La calculadora y todas las herramientas son gratis: escaleras, vigas, "
+            "triángulos rectángulos, techo, concreto, materiales, espaciado uniforme y "
+            "ángulos. No hay anuncios ni suscripción. Si la app te ahorra tiempo, puedes "
+            "dejar una propina en Ajustes. Las propinas son opcionales y no desbloquean nada.",
+            "Antes de la versión 1.3 las herramientas necesitaban una compra única. Si "
+            "todavía ves un candado, actualiza la app o desbloquea las herramientas en "
+            "Ajustes: ahora no cuesta nada.",
         ]),
         ("¿Cómo escribo pies, pulgadas y fracciones?", [
             "Teclea 12, Pies, 3, Pulg, 1, /, 2 y la pantalla muestra 12' 3-1/2\". Un número "
@@ -131,9 +136,10 @@ L = {
             "herramientas de escaleras y vigas también aceptan medidas métricas.",
         ]),
         ("¿Algo sale de mi iPhone?", [
-            "No. La app no tiene código de red y no hace ninguna conexión. No hay cuenta, "
-            "ni analíticas, ni anuncios. La única compra pasa por la App Store y la maneja "
-            "Apple. [Política de privacidad](privacy), en inglés.",
+            "Nada de lo que escribes. No hay cuenta, ni analíticas, ni anuncios. La única "
+            "conexión de la app es con la App Store de Apple, que carga los precios de las "
+            "propinas opcionales y gestiona el pago si dejas una. "
+            "[Política de privacidad](privacy), en inglés.",
         ]),
     ],
     "guide": {
@@ -206,7 +212,7 @@ L = {
         "updated": "Escrito para Jobsite Calc 1.0, octubre de 2026.",
         "cta_title": "Traza la siguiente escalera en segundos",
         "cta_text": "Jobsite Calc calcula contrahuellas, huellas, zanca y revisión de código "
-                    "a partir de la altura total, en tu iPhone, sin internet. Pagas una vez, "
-                    "sin suscripción.",
+                    "a partir de la altura total, en tu iPhone, sin internet. Es gratis y no "
+                    "tiene suscripción.",
     },
 }

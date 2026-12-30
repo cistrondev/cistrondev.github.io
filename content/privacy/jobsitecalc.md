@@ -1,35 +1,40 @@
 # Privacy Policy for Jobsite Calc
 
-**Last updated: 26 October 2026**
+**Last updated: 30 December 2026**
 
-Jobsite Calc ("the app") is a feet-inch-fraction construction calculator with stair, rafter, roof, concrete,
-materials and angle tools. This policy explains, in plain language, what the app does and does not do with your
+Jobsite Calc ("the app") is a feet-inch-fraction construction calculator with stair, rafter, right triangle, roof,
+concrete, materials, spacing and angle tools. This policy explains, in plain language, what the app does and does not do with your
 information.
 
 ## The short version
 
 **Jobsite Calc does not collect, store, transmit, or share any personal data.** There are no accounts, no servers,
-no analytics, no advertising, and no tracking. The app has no network code and makes no network connections.
-Everything you type stays on your iPhone or iPad.
+no analytics, no advertising, and no tracking. Everything you type stays on your iPhone or iPad unless you share it yourself. The app's only
+connection is Apple's App Store, for the optional tips (see "Tips" below).
 
 ## What the app saves
 
 The app keeps a few small things in its own storage on your device:
 
 - your settings (fraction resolution, units, display formats, the stair and material defaults, appearance);
-- a note of whether the one-time purchase has been made, so the tools open without asking the App Store each time;
-- a count of how often the app has just been useful to you, which decides when it asks for a rating.
+- a count of your calculations, which decides when the app asks for a rating.
 
-The calculator's tape, the list of your recent calculations, lives only while the app is open. None of this is
-sent anywhere or accessible to the developer. Deleting the app deletes all of it.
+The calculator's tape, the list of your recent calculations, lives only while the app is open. The app
+sends none of this anywhere, and the developer cannot see it. If you back up your iPhone or iPad, the backup includes
+the settings and the count. Deleting the app deletes them from your device.
 
-## The one-time purchase
+## Tips
 
-The app is free to download. One in-app purchase, made through Apple, unlocks the tools for good. There is no
-subscription and nothing renews. The purchase is handled entirely by the App Store: the app asks Apple whether
-your Apple Account owns the unlock, and Apple answers yes or no. The developer receives no personal data from the
-purchase. Apple's handling of your payment is covered by [Apple's privacy policy](https://www.apple.com/legal/privacy/).
-The unlock can be shared with your family through Family Sharing, which Apple manages.
+Since version 1.3 every tool is free. The app offers three optional tips, which are in-app purchases. A tip unlocks
+nothing. To show their prices and to take a payment, the app uses Apple's App Store. Apple processes the payment; the
+developer never receives your name, payment details or Apple Account. The app keeps no record of your tips.
+Apple's privacy policy (https://www.apple.com/legal/privacy/) covers the purchase itself.
+
+## Versions 1.0 to 1.2
+
+These versions have a one-time purchase that unlocks the tools. The App Store handles it: the app asks Apple whether
+your Apple Account owns the unlock, Apple answers yes or no, and the app keeps a note of the answer on your device. The
+developer receives no personal data from it.
 
 ## Sharing from the app
 

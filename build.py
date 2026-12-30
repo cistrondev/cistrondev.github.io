@@ -779,21 +779,22 @@ APPS = [
         "platform": "iPhone and iPad · iOS 17 or later",
         "category": "UtilitiesApplication",
         "tagline": "Feet, inches and fractions.",
-        "pricing": "Free · One-time unlock",
+        "pricing": "Free",
         "intro": (
             "A feet-inch-fraction calculator for framers, carpenters and "
             "contractors.",
             "Type a measurement the way you read it on the tape, see the whole "
             "calculation on screen, and lay out stairs, rafters and concrete from "
-            "it. One purchase unlocks every tool for good, and the app needs no "
-            "subscription, account or internet.",
+            "it. Every tool is free, with no ads, account or subscription, and "
+            "the app works without an internet connection.",
         ),
         "features": [
             ("Feet, inches and fractions",
              "Enter 12' 3-1/2\" with the Feet, Inch and / keys. Add, subtract, "
              "multiply and divide, and get the answer to the nearest 1/16, or to "
-             "any fraction you choose. The whole expression stays on screen, with "
-             "parentheses."),
+             "another fraction you choose in Settings. The whole expression stays on screen, with "
+             "parentheses, and every result goes on a tape you can reuse, copy or "
+             "share."),
             ("Convert with one tap",
              "Tap the unit on the result to cycle feet-inches, inches, decimal "
              "feet, yards, metres, centimetres and millimetres. Areas, volumes and "
@@ -811,19 +812,20 @@ APPS = [
              "Slabs, footings, columns and piers in cubic yards and bags. Drywall "
              "and sheathing sheets, block, brick, studs and plates, board feet "
              "and lumber cost."),
-            ("Angles and a tape",
-             "Crown and compound miters, polygons, circles and arcs. Every result "
-             "goes on a tape you can reuse, copy or share."),
+            ("Triangles, spacing and angles",
+             "Right triangles from any two of rise, run, diagonal and pitch. "
+             "Balusters and pickets with every gap the same. Crown and compound "
+             "miters, polygons, circles and arcs."),
         ],
-        "privacy_title": "Nothing leaves your phone.",
+        "privacy_title": "What you type stays on your iPhone.",
         "privacy": [
-            "The app has no network code. Nothing is uploaded.",
+            "All the math is done on your iPhone, and nothing you type is sent anywhere.",
             "No account, no analytics, no tracking, no ads.",
             "Your settings and your tape stay on your iPhone.",
-            "The one purchase goes through Apple, and the price never renews.",
+            "The optional tips go through Apple, and they unlock nothing.",
         ],
-        "network": "No network connections at all. The one purchase goes through "
-                   "the App Store.",
+        "network": "Nothing about you. The App Store loads the prices of the "
+                   "optional tips.",
         "note": "It has a dark screen, big keys and key clicks for gloves and "
                 "sunlight, and it works with no signal.",
         "tile": [1, 2, 3],
