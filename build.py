@@ -90,7 +90,7 @@ APPS = [
         ),
         "features": [
             ("Natural voices, on device",
-             "Ten voices for English and four that read thirty more languages. No "
+             "Ten voices for English, one for Chinese and four that read thirty more languages. No "
              "server does the talking, so Aloud keeps reading in airplane mode."),
             ("Articles, PDFs, books",
              "Share from any browser, open PDFs and EPUB books from Files, scan "

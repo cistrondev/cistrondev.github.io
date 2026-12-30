@@ -33,7 +33,7 @@ L = {
         ),
         "features": [
             ("Vozes naturais, no aparelho",
-             "Dez vozes para o inglês e quatro que leem mais trinta idiomas, entre eles o "
+             "Dez vozes para o inglês, uma para o chinês e quatro que leem mais trinta idiomas, entre eles o "
              "português. Nenhum servidor fala por você, então o Aloud continua lendo no modo "
              "avião."),
             ("Artigos, PDFs, livros",
@@ -154,7 +154,7 @@ L = {
             "Buscar um artigo novo precisa de internet; o que já está na sua estante, não.",
         ]),
         ("Quais idiomas ele lê?", [
-            "Dez vozes naturais leem inglês, e outras quatro leem mais trinta idiomas, "
+            "Dez vozes naturais leem inglês, uma lê chinês e outras quatro leem mais trinta idiomas, "
             "entre eles português, alemão, espanhol, francês e italiano. O app está em "
             "português, inglês, alemão, espanhol, francês, italiano e chinês simplificado.",
         ]),

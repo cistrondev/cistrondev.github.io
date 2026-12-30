@@ -17,7 +17,7 @@ Share an article, open a PDF, scan a page, or paste any text. Aloud reads it to 
 
 ### Features
 
-- **Natural voices, on device.** Ten voices for English and four that read thirty more languages. No server does the talking, so Aloud keeps reading in airplane mode.
+- **Natural voices, on device.** Ten voices for English, one for Chinese and four that read thirty more languages. No server does the talking, so Aloud keeps reading in airplane mode.
 - **Articles, PDFs, books.** Share from any browser, open PDFs and EPUB books from Files, scan printed pages with the camera, or paste your own text.
 - **Read along.** The sentence being spoken is lit. Hold the margin rail to scrub through the whole document.
 - **Faster, if you like.** From 0.5× to 3× without the chipmunk voice, with pauses trimmed at every full stop if you want them.
@@ -72,7 +72,7 @@ Yes. Each voice downloads once, the first time you use it. After that the speech
 
 **Which languages can it read?**
 
-Ten natural voices read English, and four more read thirty other languages, including German, Spanish, French, Italian and Portuguese. The app itself is in English, German, Spanish, French, Italian, Portuguese and Simplified Chinese.
+Ten natural voices read English, one reads Mandarin Chinese, and four more read thirty other languages, including German, Spanish, French, Italian and Portuguese. The app itself is in English, German, Spanish, French, Italian, Portuguese and Simplified Chinese.
 
 **Can it translate what I'm reading?**
 

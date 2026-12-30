@@ -6,7 +6,7 @@
 # Copy rules: plain sentences, one idea each. Button names are the app's own
 # (Aloud/Localizable.xcstrings) and are written in **bold**. Never name a rival.
 # Facts to keep true: the free shelf holds 3 pieces; one purchase unlocks it,
-# no subscription; ten English voices and four that read thirty more languages,
+# no subscription; ten English voices, one Chinese (3.7) and four that read thirty more languages,
 # made on the device; the voice downloads once; translation needs iOS 18 and
 # uses Apple's on-device translator; iCloud sync is optional plain text files.
 # Checked against the 3.4 code (live 2026-11-23): the four voices read thirty other
@@ -82,8 +82,8 @@ L = {
             "anything already on your shelf does not.",
         ]),
         ("Which languages can it read?", [
-            "Ten natural voices read English, and four more read thirty other "
-            "languages, including German, Spanish, French, Italian and Portuguese. The "
+            "Ten natural voices read English, one reads Mandarin Chinese, and four more read "
+            "thirty other languages, including German, Spanish, French, Italian and Portuguese. The "
             "app itself is in English, German, Spanish, French, Italian, Portuguese and "
             "Simplified Chinese.",
         ]),

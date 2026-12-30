@@ -32,7 +32,7 @@ L = {
         ),
         "features": [
             ("Des voix naturelles, sur l'appareil",
-             "Dix voix pour l'anglais et quatre qui lisent trente autres langues, dont le "
+             "Dix voix pour l'anglais, une pour le chinois et quatre qui lisent trente autres langues, dont le "
              "français. Aucun serveur ne parle à votre place, donc Aloud continue de lire en "
              "mode avion."),
             ("Articles, PDF, livres",
@@ -157,7 +157,7 @@ L = {
             "étagère, non.",
         ]),
         ("Quelles langues peut-il lire ?", [
-            "Dix voix naturelles lisent l'anglais, et quatre autres lisent trente langues "
+            "Dix voix naturelles lisent l'anglais, une lit le chinois et quatre autres lisent trente langues "
             "de plus, dont le français, l'allemand, l'espagnol, l'italien et le portugais. "
             "L'app est en français, anglais, allemand, espagnol, italien, portugais et "
             "chinois simplifié.",

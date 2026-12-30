@@ -2,9 +2,9 @@
 # are explained in content/unfollowers/en.py; facts to keep true are in en.py.
 # Button names are the app's Chinese strings (Aloud/Localizable.xcstrings).
 #
-# One fact is particular to this page: neither natural voice speaks Chinese.
-# English and thirty other languages are read by the natural voices, Chinese by
-# the iPhone's own voice, so never promise a natural voice for Chinese text.
+# One fact is particular to this page: since 3.7 the natural voice Yun reads
+# Simplified Chinese (Mandarin). Traditional Chinese keeps the iPhone's own voice
+# unless the reader chooses the natural one in 设置 › 按语言选择语音.
 # The Serif / Sans / Rounded choice changes only Latin letters: don't offer a
 # choice of font here. The app's screens are in Simplified Chinese since 3.6.
 # Apple's words are those of iOS 27 (锁屏, 共享, 打开方式, “文件”App).
@@ -57,13 +57,13 @@ L = {
         "platform": "iPhone 和 iPad · iOS 17 或更高版本",
         "intro": (
             "共享文章、打开 PDF、扫描页面，或粘贴任何文本。",
-            "Aloud 会一句一句读给你听，并始终记住你听到哪里。英语和另外三十种语言由在你的 "
-            "iPhone 上生成的自然语音朗读，中文由 iPhone 自带的语音朗读。",
+            "Aloud 会一句一句读给你听，并始终记住你听到哪里。中文、英语和另外三十种语言都由"
+            "自然语音朗读，语音在你的 iPhone 上生成。",
         ),
         "features": [
             ("在设备上生成的自然语音",
-             "十个语音朗读英语，四个语音朗读日语、法语等另外三十种语言，中文由 iPhone "
-             "自带的语音朗读。朗读不经过服务器，所以在飞行模式下也能继续。"),
+             "一个语音朗读中文，十个语音朗读英语，四个语音朗读日语、法语等另外三十种语言。"
+             "朗读不经过服务器，所以在飞行模式下也能继续。"),
             ("文章、PDF 和图书",
              "从任意浏览器共享，从“文件”App 打开 PDF 和 EPUB 图书，用相机扫描印刷页面，"
              "或粘贴你自己的文本。"),
@@ -103,7 +103,7 @@ L = {
             "攒下的文章，慢慢听完。通勤、散步或洗碗的时候，都可以听。",
             "离线也能朗读，坐飞机也能听。自然语音只需下载一次，之后没有网络也能朗读。",
             "没有订阅，没有广告，也不跟踪你。不用注册账户，不会自动续费，也不收集你读的任何内容。",
-            "自然语音，朗读 31 种语言。10 个语音朗读英语，4 个语音朗读日语、法语等 30 种语言。中文由 iPhone 自带的语音朗读。",
+            "自然语音，朗读 32 种语言。中文由 Yun 朗读，10 个语音朗读英语，4 个语音朗读日语、法语等 30 种语言。",
             "想自己看，就用阅读模式。阅读模式会隐藏播放器，文字大小、纸张颜色和栏宽都可以调整。",
             "听得更快，最高 3 倍速。速度从 0.5× 到 3×，还可以缩短句间停顿。30 分钟的文章，散步 15 分钟就能听完。",
             "每台设备上，都有你的书架。只需打开 iCloud 同步。每篇内容还会以纯文本文件存入 iCloud 云盘。",
@@ -136,8 +136,7 @@ L = {
         ("iPhone 上有没有不用订阅的文字转语音 App？", [
             "Aloud 可以朗读文章、PDF、EPUB 图书和任何文本。App 可以免费下载，一次 App 内购买"
             "即可永久取消数量限制。没有订阅，也不会自动续费。",
-            "英语和另外三十种语言由自然语音朗读，中文由 iPhone 自带的语音朗读。语音都在你的 "
-            "iPhone 或 iPad 上生成，所以你读的内容绝不会为了朗读而上传，没有网络也能听。"
+            "中文、英语和另外三十种语言都由自然语音朗读。语音在你的 iPhone 或 iPad 上生成，所以你读的内容绝不会为了朗读而上传，没有网络也能听。"
             "不需要账户，没有广告，也没有跟踪。",
         ]),
         ("怎样在 iPhone 上听文章？", [
@@ -173,9 +172,9 @@ L = {
             "则不需要。",
         ]),
         ("Aloud 能朗读哪些语言？", [
-            "十个自然语音朗读英语，另外四个朗读三十种其他语言，包括日语、韩语、法语、德语、"
-            "西班牙语、俄语和阿拉伯语。中文没有自然语音，由 iPhone 自带的语音朗读。在**设置** › "
-            "**按语言选择语音**中，你可以选择喜欢的中文语音和口音。App 界面有简体中文、英语、"
+            "一个自然语音朗读中文（普通话），十个朗读英语，另外四个朗读三十种其他语言，包括日语、"
+            "韩语、法语、德语、西班牙语、俄语和阿拉伯语。繁体中文默认由 iPhone 自带的语音朗读。在"
+            "**设置** › **按语言选择语音**中，你可以为每种语言换成喜欢的语音。App 界面有简体中文、英语、"
             "德语、西班牙语、法语、意大利语和葡萄牙语。",
         ]),
         ("Aloud 能翻译我正在读的内容吗？", [
@@ -221,8 +220,7 @@ L = {
         "steps": [
             ("安装 Aloud",
              "从 [App Store 下载 Aloud](store)。Aloud 可以在 iPhone 和 iPad 上使用，需要 iOS 17 "
-             "或更高版本。第一次播放英语等语言的内容时，会下载一次自然语音，之后离线也能使用。"
-             "中文由 iPhone 自带的语音朗读，Aloud 不用另外下载语音。"),
+             "或更高版本。第一次播放中文、英语等语言的内容时，会下载一次自然语音，之后离线也能使用。"),
             ("共享文章",
              "在 Safari 浏览器或其他 App 中打开文章，轻点**共享**，然后轻点 **Aloud**。文章会加入"
              "书架，不带菜单、广告和评论。从 Safari 浏览器共享时，Aloud 朗读的就是你看到的页面，"
