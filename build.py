@@ -958,6 +958,18 @@ APPS = [
         "wide": True,
         "tagline": "A zombie night in the real Manhattan.",
         "pricing": "Free · Optional cash packs",
+        "video": {
+            "src": "assets/video/deadavenue-promo.mp4",
+            "poster": "assets/img/deadavenue/promo-poster.webp",
+            "size": (1920, 886),
+            "title": "Dead Avenue in 55 seconds",
+            "label": "A 55-second film of the game. 42nd Street is empty at sunset, then full of zombies. The player "
+                     "fights near the Flatiron Building and on Park Avenue, and sees the Empire State Building. The "
+                     "map moves from Times Square to Orchard Street. A night window there sells weapons. Then come a "
+                     "fight on Doyers Street and a secret place. The power goes out in Times Square. The player fires "
+                     "a flare, holds out, and climbs up to a helicopter over the East River. At the end, Washington "
+                     "Square Park has no zombies. Short headlines name the features described on this page.",
+        },
         "intro": (
             "A first-person zombie game set on the whole island of Manhattan, from the Battery to Inwood.",
             "The streets, buildings, parks and trees come from New York City's open data. Start at any corner, "
@@ -1808,10 +1820,12 @@ def app_page(base, langs=(), L=None):
 
     promo = ""
     if video := app.get("video"):
+        wide, high = video.get("size", (1920, 1080))          # a film of a game held sideways is wider than 16:9
+        shape = f' style="aspect-ratio: {wide} / {high}"' if (wide, high) != (1920, 1080) else ""
         promo = f"""
     <section class="promo">
       <h2>{esc(video["title"])}</h2>
-      <video controls playsinline preload="metadata" width="1920" height="1080" poster="{p}{versioned(video["poster"])}" aria-label="{esc(video["label"])}">
+      <video controls playsinline preload="metadata" width="{wide}" height="{high}"{shape} poster="{p}{versioned(video["poster"])}" aria-label="{esc(video["label"])}">
         <source src="{p}{versioned(video["src"])}" type="video/mp4">
       </video>
     </section>
