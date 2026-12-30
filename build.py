@@ -34,6 +34,7 @@ GOOGLE_SITE_VERIFICATION = "0HO-cftcZWuRyvlFjb1OlFsgFgWXaGyS6AsLK70I34Q"
 TOOLRADAR_VERIFICATION = "toolradar-verify-rOrqezKzteNECKs2sFwvBf"
 YEAR = 2026
 SHOT_W, SHOT_H = 642, 1389  # screenshots are 1284×2778 exports at half size
+WIDE_W, WIDE_H = 1311, 603  # a game played in landscape ("wide": True): 2622×1206 exports at half size
 # Star ratings come from content/ratings.json, which `python3 ratings.py`
 # fills from every App Store country. A live app shows its stars on its pages
 # and home tile once its average, rounded to one decimal as the App Store
@@ -944,6 +945,68 @@ APPS = [
             "The placement check: found you at 49 cm, 15 breaths a minute, good placement.",
         ],
     },
+    {
+        "slug": "deadavenue",
+        "name": "Dead Avenue",
+        "store_name": "Dead Avenue: Zombie Shooter",
+        "id": "",
+        "live": False,
+        "platform": "iPhone and iPad with an A12 chip or newer · iOS 18 or later",
+        "category": "GameApplication",
+        "wide": True,
+        "tagline": "A zombie night in the real Manhattan.",
+        "pricing": "Free · Optional cash packs",
+        "intro": (
+            "A first-person zombie game set on the whole island of Manhattan, from the Battery to Inwood.",
+            "The streets, buildings, parks and trees come from New York City's open data. Start at any corner, "
+            "stay alive until sunrise, fight your way off the island, or walk the city without zombies.",
+        ),
+        "features": [
+            ("The real city",
+             "About 45,000 buildings stand where they really stand, with their real outlines and heights. More "
+             "than 50 famous buildings were modeled by hand. Search for an address, a corner, a station or a "
+             "park, and start there."),
+            ("Hold out",
+             "Pick a corner and stay alive until dawn. The dead come in waves, and a whole night takes about "
+             "19 minutes."),
+            ("Escape",
+             "Walk the real streets to a pick-up point at a bridge, a tunnel, a ferry or a heliport. "
+             "The map shows the shortest way. Fire the "
+             "flare, hold out until the helicopter comes and climb up. Subway entrances on the way save your "
+             "progress."),
+            ("Walk",
+             "Explore the streets without zombies, at dusk, at midnight or at first light."),
+            ("Cash, shops and hidden cases",
+             "Zombies and supply crates give you cash. The few shops that are still open sell weapons, ammo, "
+             "first aid and grenades. You can also buy cash for them as an in-app purchase, but you never "
+             "need it. More than 700 weapon cases are hidden around the island. "
+             "Weapons you find or buy are yours for good."),
+            ("Secret places",
+             "40 small scenes stand at real addresses. They come from the stories and the history of New York. "
+             "Each one has a hint, and you find the way yourself."),
+            ("Your controls",
+             "Play by touch or with a game controller, on iPad also with a keyboard and mouse. Move the "
+             "buttons, switch sides, choose how much blood you see, and turn on captions for sounds."),
+        ],
+        "privacy_title": "Nothing leaves your device.",
+        "privacy": [
+            "The developer runs no server. You can play in airplane mode.",
+            "No account, no analytics, no tracking, no ads.",
+            "Your settings, your saved night, your finds and your savings stay on your device.",
+            "The whole game is free. Cash you buy stays in your savings until you spend it.",
+        ],
+        "network": "Nothing about you. The App Store shows the prices of the cash packs and handles the purchase.",
+        "note": "The story, the characters, the shops and the signs are invented. The City of New York and its agencies "
+                "have nothing to do with this game and do not endorse it.",
+        "tile": [1],
+        "shots": [
+            "Zombies come down Broome Street in SoHo at nightfall.",
+            "Times Square at sunset, with invented advertisements.",
+            "Doyers Street in Chinatown, on a walk without zombies.",
+            "A night window sells weapons, ammo, first aid and grenades for the game's cash.",
+            "The arch in Washington Square Park, seen across the fountain.",
+        ],
+    },
 ]
 
 PRINCIPLES = [
@@ -1038,6 +1101,10 @@ def shot_path(app, n, dark=False):
     (`shots_dir`), e.g. assets/img/unfollowers/es/01.webp."""
     folder = app["slug"] + (f"/{app['shots_dir']}" if app.get("shots_dir") else "")
     return f"assets/img/{folder}/{'dark/' if dark else ''}{n:02d}.webp"
+
+
+def shot_size(app):
+    return (WIDE_W, WIDE_H) if app.get("wide") else (SHOT_W, SHOT_H)
 
 
 def shot(app, n, dark=False):
@@ -1396,10 +1463,11 @@ def home_page():
 
     tiles = []
     for app in APPS:
+        w, h = shot_size(app)
         store = (f'<a class="pill pill-outline" href="{store_url(app)}">App Store</a>'
                  if is_live(app) else '<span class="pill pill-soon">Coming soon</span>')
         imgs = "".join(
-            f'<img src="{p}{shot(app, n)}" width="{SHOT_W}" height="{SHOT_H}" alt="" loading="lazy" decoding="async">'
+            f'<img src="{p}{shot(app, n)}" width="{w}" height="{h}" alt="" loading="lazy" decoding="async">'
             for n in app["tile"])
         rating = rating_line(app, UI_EN, "tile-rating")
         rating = f"\n        {rating}" if rating else ""
@@ -1411,7 +1479,7 @@ def home_page():
           <a class="pill" href="{p}{app['slug']}/">Learn more</a>
           {store}
         </p>
-        <div class="tile-shots">{imgs}</div>
+        <div class="tile-shots{' tile-shots-wide' if app.get('wide') else ''}">{imgs}</div>
       </article>""")
 
     body = f"""    <section class="hero">
@@ -1651,6 +1719,7 @@ def app_page(base, langs=(), L=None):
     folder = lang_dir(base, L) if L else f"{base['slug']}/"
     p = up(folder)
     dark = app.get("dark_shots", False)
+    w, h = shot_size(app)
 
     def variants(i):
         if not dark:
@@ -1658,7 +1727,7 @@ def app_page(base, langs=(), L=None):
         return f' data-light="{p}{shot(app, i)}" data-dark="{p}{shot(app, i, dark=True)}"'
 
     def slide(i, alt):
-        img = (f'<img src="{p}{shot(app, i)}"{variants(i)} width="{SHOT_W}" height="{SHOT_H}" alt="{esc(alt)}" '
+        img = (f'<img src="{p}{shot(app, i)}"{variants(i)} width="{w}" height="{h}" alt="{esc(alt)}" '
                f'loading="{"eager" if i < 4 else "lazy"}" decoding="async">')
         # An animated WebP next to the still (assets/img/<slug>/NN-anim.webp) plays for everyone except people
         # who asked their system to reduce motion; they keep the still.
@@ -1754,7 +1823,7 @@ def app_page(base, langs=(), L=None):
       <p>{store}</p>
     </section>
 
-    <section class="gallery" data-gallery aria-label="{esc(ui["screenshots"])}">
+    <section class="gallery{' gallery-wide' if app.get('wide') else ''}" data-gallery aria-label="{esc(ui["screenshots"])}">
       <ul class="gallery-track" tabindex="0">
 {shots}
       </ul>

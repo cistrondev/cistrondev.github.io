@@ -256,6 +256,9 @@ a:hover { text-decoration: underline; }
   border-radius: 20px 20px 0 0;
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), 0 12px 32px rgba(0, 0, 0, 0.08);
 }
+/* A game played in landscape: one wide shot, cut off at the tile's bottom edge like the others. */
+.tile-shots-wide { aspect-ratio: 1311 / 560; }
+.tile-shots-wide img { width: 100%; }
 
 .closing {
   max-width: 720px;
@@ -348,7 +351,8 @@ a:hover { text-decoration: underline; }
   width: 280px;
   border-radius: 24px;
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), 0 12px 32px rgba(0, 0, 0, 0.08);
-}
+}.gallery-wide .gallery-track img { width: min(74vw, 640px); height: auto; }
+
 /* Under the gallery: the Light/Dark switch centred, paddles on the right. */
 .gallery-controls {
   max-width: var(--content);
@@ -874,6 +878,9 @@ a:hover { text-decoration: underline; }
   .tile-shots,
   .tiles .tile:last-child:nth-child(odd) .tile-shots { width: 100%; aspect-ratio: auto; height: min(320px, 78cqw); margin-top: 36px; }
   .tile-shots img { width: 46%; border-radius: 16px 16px 0 0; }
+  .tile-shots-wide,
+  .tiles .tile:last-child:nth-child(odd) .tile-shots-wide { height: auto; aspect-ratio: 1311 / 560; }
+  .tile-shots-wide img { width: 100%; }
   .closing { padding: 88px var(--gutter) 88px; margin: 0 var(--gutter) 88px; }
   .about { padding-bottom: 100px; }
   .about p:not(.eyebrow) { font-size: 19px; }
@@ -886,6 +893,7 @@ a:hover { text-decoration: underline; }
   .gallery { padding-bottom: 64px; }
   .gallery-track { gap: 12px; }
   .gallery-track img { width: min(64vw, 260px); border-radius: 18px; }
+  .gallery-wide .gallery-track img { width: min(84vw, 520px); }
   .gallery-paddles { display: none; }
   .gallery-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
   .duo-row { margin-top: 48px; }

@@ -856,3 +856,32 @@ No. Sleep Sonar is not a medical device. It can show stretches of more than ten 
 
 No. Its only connection is the App Store, for the optional Sleep Sonar Plus purchase. The sonar, the sound recognition and every report run on your iPhone, and deleting the app deletes what it saved on the phone. An earlier backup keeps its copy. Privacy policy.
 
+
+## Dead Avenue: Zombie Shooter
+
+Page: https://cistrondev.github.io/deadavenue/
+Price: not released yet
+Runs on: iPhone and iPad with an A12 chip or newer · iOS 18 or later
+Privacy policy: https://cistrondev.github.io/deadavenue/privacy/
+What it sends over the network: Nothing about you. The App Store shows the prices of the cash packs and handles the purchase.
+
+A first-person zombie game set on the whole island of Manhattan, from the Battery to Inwood. The streets, buildings, parks and trees come from New York City's open data. Start at any corner, stay alive until sunrise, fight your way off the island, or walk the city without zombies.
+
+### Features
+
+- **The real city.** About 45,000 buildings stand where they really stand, with their real outlines and heights. More than 50 famous buildings were modeled by hand. Search for an address, a corner, a station or a park, and start there.
+- **Hold out.** Pick a corner and stay alive until dawn. The dead come in waves, and a whole night takes about 19 minutes.
+- **Escape.** Walk the real streets to a pick-up point at a bridge, a tunnel, a ferry or a heliport. The map shows the shortest way. Fire the flare, hold out until the helicopter comes and climb up. Subway entrances on the way save your progress.
+- **Walk.** Explore the streets without zombies, at dusk, at midnight or at first light.
+- **Cash, shops and hidden cases.** Zombies and supply crates give you cash. The few shops that are still open sell weapons, ammo, first aid and grenades. You can also buy cash for them as an in-app purchase, but you never need it. More than 700 weapon cases are hidden around the island. Weapons you find or buy are yours for good.
+- **Secret places.** 40 small scenes stand at real addresses. They come from the stories and the history of New York. Each one has a hint, and you find the way yourself.
+- **Your controls.** Play by touch or with a game controller, on iPad also with a keyboard and mouse. Move the buttons, switch sides, choose how much blood you see, and turn on captions for sounds.
+
+### Privacy: Nothing leaves your device.
+
+- The developer runs no server. You can play in airplane mode.
+- No account, no analytics, no tracking, no ads.
+- Your settings, your saved night, your finds and your savings stay on your device.
+- The whole game is free. Cash you buy stays in your savings until you spend it.
+
+The story, the characters, the shops and the signs are invented. The City of New York and its agencies have nothing to do with this game and do not endorse it.
