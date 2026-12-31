@@ -1,6 +1,6 @@
 # Privacy Policy for Atlas
 
-**Last updated: 1 November 2026**
+**Last updated: 31 December 2026**
 
 Atlas ("the app") finds the countries you've been to in the photos on your iPhone. This policy explains, in plain
 language, what the app does and does not do with your information.
@@ -9,8 +9,8 @@ language, what the app does and does not do with your information.
 
 **Atlas does not collect, store, transmit, or share any personal data.** There are no accounts, no servers, no
 analytics, no advertising, and no tracking. The app reads your photo library on your iPhone, and everything it
-works out stays on your iPhone. The app's only connection is Apple's App Store, for the optional tips (see "Tips"
-below).
+works out stays on your iPhone. The app's only connection is Apple's App Store, for the optional tips and the
+purchase that removes the app's name (see "Tips and purchases" below).
 
 ## Your photo library
 
@@ -36,14 +36,15 @@ The app keeps four small files in its own storage on your iPhone:
 - your Photo sources settings.
 
 It also remembers the list order, a few settings of the last scan, and how often the app has just been useful to
-you (a scan that found countries, a shared picture), which decides when it asks for a rating. None of this is sent
+you (a scan that found countries, a shared picture), which decides when it asks for a rating. It keeps whether the app's
+name was removed with the one-time purchase. None of this is sent
 anywhere or accessible to the developer.
 
 ## Sharing and copying
 
 When you share your map, one country, or a video of your globe, the app draws it on your iPhone and hands it to
-iOS. It goes only where you send
-it. **Copy flags** puts only the flag emoji on the clipboard. The optional Instagram Story button puts the story
+iOS. It goes only where you send it. The picture or video also shows the app's name, unless you bought Remove App
+Name (see "Tips and purchases" below). **Copy flags** puts only the flag emoji on the clipboard. The optional Instagram Story button puts the story
 picture on the clipboard for five minutes, for Instagram to pick up, and then opens Instagram.
 
 ## Ratings and email
@@ -52,12 +53,15 @@ Now and then the app may ask you to rate it, using Apple's standard rating promp
 give. **Rate Atlas** opens the App Store, and **Email the developer** opens a new message in your mail app with the
 app and iOS version filled in. The app itself sends nothing: an email reaches the developer only if you send it.
 
-## Tips
+## Tips and purchases
 
-Atlas is free. It offers three optional tips, which are in-app purchases. A tip unlocks nothing. To show their
-prices and to take a payment, the app uses Apple's App Store. Apple processes the payment; the developer never
-receives your name, payment details or Apple Account. The app keeps no record of your tips. Apple's privacy policy
-covers the purchase itself.
+Atlas is free. It offers three optional tips, which are in-app purchases. A tip unlocks nothing. There is also a
+one-time purchase, Remove App Name, which takes the app's name off the pictures and videos you share. The app uses
+Apple's App Store to show their prices, to take a payment, to restore a purchase, and to check when it starts
+whether you have bought Remove App Name. Apple processes the payment; the developer never receives your name,
+payment details or Apple Account. The app keeps no record of your tips. It remembers on your iPhone that you bought
+Remove App Name, so that the name also stays off without a network. Apple's privacy policy covers the purchase
+itself.
 
 ## Analytics, advertising, and tracking
 
