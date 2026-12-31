@@ -1085,6 +1085,8 @@ UI_EN = {
     # Star rating "★★★★★ 4.8": out_of_5 is read by screen readers only;
     # decimal is the decimal mark in "4.8".
     "out_of_5": " out of 5",
+    # A review's stars, for screen readers
+    "review_stars": "{n} out of 5 stars",
     "decimal": ".",
 }
 
@@ -1546,11 +1548,11 @@ def home_page():
         body=body, head=json_ld({"@graph": [org, apps]})))
 
 
-def stars(review):
+def stars(review, ui=UI_EN):
     if "stars" not in review:
         return ""
     n = review["stars"]
-    return f'            <p class="stars" aria-label="{n} out of 5 stars">{"★" * n}</p>\n'
+    return f'            <p class="stars" aria-label="{esc(ui["review_stars"].format(n=n))}">{"★" * n}</p>\n'
 
 
 def load_ratings():
@@ -1673,7 +1675,7 @@ def proof_section(app, ui=UI_EN):
     if reviews:
         cards = "\n".join(f"""        <li>
           <figure class="review">
-{stars(r)}            <blockquote><p>“{esc(r['quote'])}”</p></blockquote>
+{stars(r, ui)}            <blockquote><p>“{esc(r['quote'])}”</p></blockquote>
             <figcaption>{esc(r['source'])}</figcaption>
           </figure>
         </li>""" for r in reviews)

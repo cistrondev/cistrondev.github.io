@@ -40,6 +40,7 @@ UI = {
     "light": "浅色",
     "dark": "深色",
     "out_of_5": "（满分 5 分）",
+    "review_stars": "{n} 星（满分 5 星）",
     "decimal": ".",
 }
 
@@ -84,7 +85,11 @@ L = {
             "没有账户，没有数据分析，没有广告，没有跟踪。",
         ],
         "note": "",
-        "reviews": [],
+        # Word for word, trimmed with "……"; the English page has it in translation.
+        "reviews": [
+            {"stars": 5, "source": "App Store 评论，香港",
+             "quote": "太难得了，支持简体中文后简直太方便了……"},
+        ],
         "why": (
             "没有服务器，也没有订阅。",
             "许多热门的文字转语音 App 在自己的服务器上生成语音，所以你要听的文章和文档会先"
