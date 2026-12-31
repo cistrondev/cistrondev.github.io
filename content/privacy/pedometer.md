@@ -1,6 +1,6 @@
 # Privacy Policy for Pedometer
 
-**Last updated: 22 December 2026**
+**Last updated: 31 December 2026**
 
 Pedometer ("the app") is designed to work entirely on your devices. This policy
 explains, in plain language, what the app does and does not do with your
@@ -13,9 +13,12 @@ Apple Watch and its complications.
 accounts, no servers, no analytics, no third‑party advertising, and no
 tracking. Your health, motion and location information, the files you import,
 and everything the app works out from them, stay on your iPhone and Apple
-Watch and, where you allow it, in Apple Health. The app connects to the
-network only for the map, which Apple Maps draws, and for the optional tips,
-which the App Store handles (see "Maps" and "Tips" below).
+Watch and, where you allow it, in Apple Health. The photos and videos you pick
+stay on your iPhone, unless you share the finished ones. The app connects to
+the network only for the map, which Apple Maps draws, and for the optional
+tips and the purchase that removes the app's name, which the App Store handles
+(see "Maps" and "Tips and purchases" below). If a photo, video or GPX file you
+pick is only in iCloud, your iPhone downloads it from there first.
 
 ## Health data (Apple Health / HealthKit)
 
@@ -115,6 +118,29 @@ What Pedometer keeps depends on what you choose:
 
 Nothing from the file is uploaded or sent to the developer.
 
+## Photos and videos
+
+With Add to Photo or Video, on the summary of a walk, run or hike, you can put
+the outline of its route on a photo or video, with its distance and time and
+its pace, steps or climb. You choose the photo or video in Apple's photo
+picker, so Pedometer gets only what you pick and doesn't ask for access to
+your photo library.
+
+The app works on a copy, on your iPhone, and never changes the original. The
+copy is deleted when you close the screen, or the next time the app starts if
+it was closed first. The finished photo or video is kept in the app's
+temporary storage until you next use Add to Photo or Video, or until the app
+starts again after it was closed. It goes only where you send it from the
+share sheet. If you choose Save Image or Save Video there, iOS asks for
+permission to add it to your photo library.
+
+The finished photo or video doesn't contain the location that the camera may
+have saved with the original, but anyone who sees it can see the shape of your
+route and the numbers on it. To leave the numbers off, turn off Stats. The
+file's name says what you did and the date, such as "Run 2026-12-31". The
+finished photo or video also shows the app's name, unless you bought Remove
+App Name (see "Tips and purchases" below).
+
 ## Maps
 
 The map of a walk, run, hike or route is drawn by Apple Maps. To draw it, your
@@ -122,13 +148,17 @@ iPhone loads map images for the area shown from Apple, as it does in any app
 that shows an Apple map. Apple's privacy policy covers that. Pedometer sends
 nothing else with it, and the developer receives nothing.
 
-## Tips
+## Tips and purchases
 
 Pedometer offers three optional tips, which are in-app purchases. A tip
-unlocks nothing. To show their prices and to take a payment, the app uses
-Apple's App Store. Apple processes the payment; the developer never receives
-your name, payment details or Apple Account. The app keeps no record of your
-tips. Apple's privacy policy covers the purchase itself.
+unlocks nothing. There is also a one-time purchase, Remove App Name, which
+takes the app's name off the photos, videos and maps you share. The app uses
+Apple's App Store to show their prices, to take a payment, to restore a
+purchase, and to check when it starts whether you have bought Remove App Name.
+Apple processes the payment; the developer never receives your name, payment
+details or Apple Account. The app keeps no record of your tips. It remembers
+on your iPhone that you bought Remove App Name, so that the name also stays
+off without a network. Apple's privacy policy covers the purchase itself.
 
 ## Motion & Fitness (Core Motion)
 
@@ -158,13 +188,14 @@ that copy when the walk is saved or discarded. It also keeps when your last
 recording ended, for the walk reminder. To decide when to ask you to rate the
 app, it keeps the days you reached your steps goal with the app open and the
 times you finished a recording of ten minutes or more, each for 90 days, and
-the dates it asked you, for a year. The Apple Watch app keeps your goals, your
+the dates it asked you, for a year. It keeps whether the app's name was
+removed with the one-time purchase. The Apple Watch app keeps your goals, your
 units, your color, today's totals, your steps hour by hour and your usual day
-in storage on the watch that only it and its complications use. None of this is sent
-anywhere except between your iPhone and your Apple Watch, and none of it is
-accessible to the developer. If you back up your iPhone, the backup includes
-what Pedometer saved on it. Apple's privacy policy covers the backup, and the
-developer receives none of it.
+in storage on the watch that only it and its complications use. None of this
+is sent anywhere except between your iPhone and your Apple Watch, and none of
+it is accessible to the developer. If you back up your iPhone, the backup
+includes what Pedometer saved on it. Apple's privacy policy covers the backup,
+and the developer receives none of it.
 
 ## Sharing a walk, run or hike
 
