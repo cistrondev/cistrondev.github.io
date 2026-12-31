@@ -129,6 +129,9 @@ APPS = [
             {"source": "Review on Reddit",
              "quote": "Holy moly, that UI is beautiful. One of the most beautiful "
                       "apps I’ve seen!"},
+            {"stars": 5, "source": "App Store review, Hong Kong (translated from Chinese)",
+             "quote": "So rare to find! Now that it supports Simplified Chinese, "
+                      "it’s just so convenient. Awesome!"},
         ],
         "tile": [1, 2, 6],
         "dark_shots": True,
