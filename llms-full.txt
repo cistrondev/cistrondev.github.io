@@ -483,7 +483,7 @@ App Store rating: 4.7 out of 5
 Runs on: iPhone · iOS 17 or later
 App Store: https://apps.apple.com/app/id6822166433
 Privacy policy: https://cistrondev.github.io/pedometer/privacy/
-What it sends over the network: Only the map, which Apple Maps draws, and the optional tips, which the App Store handles. Nothing about you is sent.
+What it sends over the network: Only the map, which Apple Maps draws, and the optional tips and purchase, which the App Store handles. A photo, video, or GPX file you pick from iCloud is downloaded first. Nothing about you is sent.
 This page in other languages: Deutsch https://cistrondev.github.io/pedometer/de/, Español https://cistrondev.github.io/pedometer/es/, Français https://cistrondev.github.io/pedometer/fr/, Italiano https://cistrondev.github.io/pedometer/it/, Nederlands https://cistrondev.github.io/pedometer/nl/, Português (Brasil) https://cistrondev.github.io/pedometer/pt-br/, 日本語 https://cistrondev.github.io/pedometer/ja/
 
 Steps, distance, and flights climbed, as plain numbers and charts. Pedometer reads Apple Health and puts today's count on your Lock Screen and Home Screen. Your iPhone counts steps on its own, and Apple Watch steps are included if you wear one. It also records walks, runs, and hikes on your iPhone or your Apple Watch.
@@ -496,6 +496,7 @@ Steps, distance, and flights climbed, as plain numbers and charts. Pedometer rea
 - **Live heart rate.** With AirPods Pro 3, Powerbeats Pro 2, or a Bluetooth heart rate strap, your heart rate shows live during a walk, run, or hike (iOS 26).
 - **On the Lock Screen.** While you walk, the time, distance, speed, heart rate, and calories stay on the Lock Screen, with a pause button.
 - **Share a walk.** A picture of each walk, run, or hike, with the map and your numbers, for any app you like.
+- **Your route on a photo or video.** Put the outline of a walk, run, or hike on your own photo or video, with your distance and time. On a video, the outline draws itself as the video plays. What you share shows the app's name, and a one-time purchase removes it.
 - **GPX files and routes.** Add a GPX file with times as a past walk, run, or hike, or save any GPX file as a route. On your iPhone, the map shows the route while you record, with the distance left once you are on it.
 - **Workouts from Apple Health.** Workouts also lists the walks, runs, and hikes that your Apple Watch and other apps save in Apple Health. Open one for its numbers and charts, and its route when it has one.
 - **Your own goals.** Set a daily goal for steps, distance, and flights climbed. They start at 10,000 steps, 8 km or 5 miles, and 10 flights.
@@ -513,6 +514,7 @@ Steps, distance, and flights climbed, as plain numbers and charts. Pedometer rea
 - Reads Apple Health, and writes to it only the walks, runs, and hikes you record, and the activities you import when you ask it to.
 - Your location is used only while you record, and stays on your iPhone and Apple Watch.
 - Everything is counted and stored on your iPhone and Apple Watch, and GPX files are read on your iPhone.
+- Photos and videos with your route are made on your iPhone and go only where you send them.
 - No account, no analytics, no tracking.
 
 Pedometer is not a medical device and does not give medical advice.
@@ -542,7 +544,16 @@ Yes. It shows today's steps against your goal, with distance, flights climbed an
 
 **Can it record walks, runs and hikes with GPS?**
 
-Yes. Open Workouts and tap Walk, Run or Hike. The map draws your route and shows time, distance, speed or pace, calories, elevation and climb. While you go, the numbers stay on the Lock Screen with a pause button. Each one is saved to Apple Health with its route, and a hike is saved as a hiking workout. You can also share a picture of it.
+Yes. Open Workouts and tap Walk, Run or Hike. The map draws your route and shows time, distance, speed or pace, calories, elevation and climb. While you go, the numbers stay on the Lock Screen with a pause button. Each one is saved to Apple Health with its route, and a hike is saved as a hiking workout. You can also share a picture of each one, or put your route on a photo or video.
+
+**How do I put my route on a photo or video?**
+
+1. In Workouts, open a walk, run or hike that has a route.
+2. Tap Add to Photo or Video and choose a photo or video.
+3. Drag the outline or the numbers to move them, pinch to change their size, and pick a color for the outline.
+4. Tap Share to save or send the result.
+
+This also works with workouts that your Apple Watch and other apps save to Apple Health with their route. On a video, the outline draws itself as the video plays. The numbers are your distance and time, with your pace, steps or climb. Tap Stats to leave them off. The result shows the app's name, and a one-time purchase removes it.
 
 **Does Pedometer show workouts from Apple Health?**
 
@@ -570,11 +581,11 @@ Yes. History shows one chart per number for the last week, month or year, with t
 
 **Is Pedometer really free?**
 
-Yes. Every feature is free and there is no subscription. Under Settings › Support Pedometer you can leave a tip if you like. Tips are optional and unlock nothing.
+Yes. Every feature is free and there is no subscription. Photos, videos and map pictures you share show the app's name, and a one-time purchase under Settings › Remove the app's name takes it off. Under Settings › Support Pedometer you can leave a tip if you like. Tips are optional and unlock nothing.
 
 **Does Pedometer upload my health data?**
 
-No. Everything is counted and stored on your iPhone and Apple Watch, and nothing is uploaded. Pedometer reads Apple Health and writes to it only the walks, runs and hikes you record, and the activities you import when you ask it to. GPX files are read on your iPhone. Your location is used only while you record. There is no account, no analytics and no tracking. Privacy policy.
+No. Everything is counted and stored on your iPhone and Apple Watch, and nothing is uploaded. Pedometer reads Apple Health and writes to it only the walks, runs and hikes you record, and the activities you import when you ask it to. GPX files are read on your iPhone, and photos and videos with your route are made there. Your location is used only while you record. There is no account, no analytics and no tracking. Privacy policy.
 
 ### How to put a step counter on your iPhone Lock Screen
 

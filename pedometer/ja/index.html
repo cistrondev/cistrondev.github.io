@@ -57,7 +57,9 @@
     "https://cistrondev.github.io/assets/img/pedometer/ja/07.webp",
     "https://cistrondev.github.io/assets/img/pedometer/ja/08.webp",
     "https://cistrondev.github.io/assets/img/pedometer/ja/09.webp",
-    "https://cistrondev.github.io/assets/img/pedometer/ja/10.webp"
+    "https://cistrondev.github.io/assets/img/pedometer/ja/10.webp",
+    "https://cistrondev.github.io/assets/img/pedometer/ja/11.webp",
+    "https://cistrondev.github.io/assets/img/pedometer/ja/12.webp"
    ],
    "featureList": [
     "今日",
@@ -66,6 +68,7 @@
     "リアルタイムの心拍数",
     "ロック画面に表示",
     "記録を共有",
+    "ルートを写真やビデオに",
     "GPXファイルとルート",
     "ヘルスケアのワークアウト",
     "自分の目標",
@@ -132,7 +135,15 @@
      "name": "GPSでウォーキング、ランニング、ハイキングを記録できますか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>はい。<strong>ワークアウト<\/strong>を開き、<strong>ウォーキング<\/strong>、<strong>ランニング<\/strong>、<strong>ハイキング<\/strong>のいずれかをタップします。地図にルートが描かれ、時間、距離、速度またはペース、カロリー、標高、上昇が表示されます。記録中はロック画面に数値と一時停止ボタンが表示されます。記録はルートとともにヘルスケアに保存され、ハイキングはハイキングのワークアウトとして保存されます。画像で共有することもできます。<\/p>"
+      "text": "<p>はい。<strong>ワークアウト<\/strong>を開き、<strong>ウォーキング<\/strong>、<strong>ランニング<\/strong>、<strong>ハイキング<\/strong>のいずれかをタップします。地図にルートが描かれ、時間、距離、速度またはペース、カロリー、標高、上昇が表示されます。記録中はロック画面に数値と一時停止ボタンが表示されます。記録はルートとともにヘルスケアに保存され、ハイキングはハイキングのワークアウトとして保存されます。記録を画像で共有したり、ルートを写真やビデオに重ねたりすることもできます。<\/p>"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ルートを写真やビデオに重ねるには？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "<ol><li><strong>ワークアウト<\/strong>で、ルートのあるウォーキング、ランニング、ハイキングを開きます。<\/li><li><strong>写真やビデオに追加<\/strong>をタップして、写真かビデオを選びます。<\/li><li>軌跡や数値はドラッグで移動し、ピンチで大きさを変えます。軌跡のカラーも選べます。<\/li><li><strong>共有<\/strong>をタップして、保存または送信します。<\/li><\/ol><p>この機能は、Apple Watchやほかのアプリがルート付きでヘルスケアに保存したワークアウトにも使えます。ビデオでは、再生に合わせて軌跡が描かれていきます。数値は距離と時間で、さらにペース、歩数、上昇のいずれかが入ります。表示しない場合は<strong>数値<\/strong>をタップします。できあがった写真やビデオにはアプリ名が入りますが、1回限りの購入で入らなくなります。<\/p>"
      }
     },
     {
@@ -180,7 +191,7 @@
      "name": "Pedometerは本当に無料ですか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>はい。すべての機能が無料で、サブスクリプションはありません。<strong>設定<\/strong> › <strong>Pedometerを応援<\/strong>から、よければチップを送れます。任意で、何も解除しません。<\/p>"
+      "text": "<p>はい。すべての機能が無料で、サブスクリプションはありません。共有する写真、ビデオ、地図の画像にはアプリ名が入りますが、<strong>設定<\/strong> › <strong>アプリ名を削除<\/strong>で1回限りの購入をすると入らなくなります。<strong>設定<\/strong> › <strong>Pedometerを応援<\/strong>から、よければチップを送れます。チップは任意で、何も解除しません。<\/p>"
      }
     },
     {
@@ -188,7 +199,7 @@
      "name": "Pedometerは健康データをアップロードしますか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>いいえ。すべてiPhoneとApple Watch内で計測・保存し、何もアップロードしません。Pedometerはヘルスケアを読み取り、書き込むのは、記録したウォーキング、ランニング、ハイキングと、読み込んだアクティビティのうち保存を選んだものだけです。GPXファイルもiPhone内で読み込みます。位置情報は記録中にのみ使います。アカウント不要、解析なし、トラッキングなし。<a href=\"https://cistrondev.github.io/pedometer/privacy/\">プライバシーポリシー（英語）<\/a><\/p>"
+      "text": "<p>いいえ。すべてiPhoneとApple Watch内で計測・保存し、何もアップロードしません。Pedometerはヘルスケアを読み取り、書き込むのは、記録したウォーキング、ランニング、ハイキングと、読み込んだアクティビティのうち保存を選んだものだけです。GPXファイルもiPhone内で読み込み、ルートを重ねた写真やビデオもiPhone内で作成します。位置情報は記録中にのみ使います。アカウント不要、解析なし、トラッキングなし。<a href=\"https://cistrondev.github.io/pedometer/privacy/\">プライバシーポリシー（英語）<\/a><\/p>"
      }
     }
    ]
@@ -236,12 +247,14 @@
           <li><img src="../../assets/img/pedometer/ja/02.webp?v=d63ca0e4" width="642" height="1389" alt="一歩ずつ、しっかり記録。ヘルスケアを読み取り、Apple Watchの歩数も含みます。" loading="eager" decoding="async"></li>
           <li><img src="../../assets/img/pedometer/ja/03.webp?v=c625cf58" width="642" height="1389" alt="ウォーキング、ラン、ハイキングを記録。GPSでルートを記録。GPXファイルのルートもたどれます。" loading="eager" decoding="async"></li>
           <li><img src="../../assets/img/pedometer/ja/04.webp?v=dea931a5" width="642" height="1389" alt="ライブで確認、あとで共有。ロック画面でリアルタイムに表示。ルートの画像をどのアプリにも共有できます。" loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/ja/05.webp?v=246ff3bc" width="642" height="1389" alt="ホーム画面にも。ウィジェットは8種類。目標リング、1時間ごとの歩数、前回のウォーキングなど。" loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/ja/06.webp?v=af845499" width="642" height="1389" alt="今日の歩数を時間ごとに。いつもの日と並べて表示。" loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/ja/07.webp?v=ceef1c0c" width="642" height="1389" alt="目標達成日をカレンダーで。目標を達成した日をカレンダーに表示。連続日数もわかります。" loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/ja/08.webp?v=1dc3324f" width="642" height="1389" alt="好きなカラーを選べます。目標バー、グラフ、ウィジェットに使える6色。" loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/ja/09.webp?v=bc34075d" width="642" height="1389" alt="1週間をひと目で。日ごとの棒グラフ、平均、変化。" loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/ja/10.webp?v=d38b2300" width="642" height="1389" alt="アップロードはしません。アカウント不要、トラッキングなし。" loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/ja/05.webp?v=3d7a695c" width="642" height="1389" alt="ルートをビデオに。ビデオの再生に合わせて、軌跡が描かれていきます。" loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/ja/06.webp?v=639fd4cc" width="642" height="1389" alt="写真にも重ねられる。距離、ペース、時間も添えられます。" loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/ja/07.webp?v=246ff3bc" width="642" height="1389" alt="ホーム画面にも。ウィジェットは8種類。目標リング、1時間ごとの歩数、前回のウォーキングなど。" loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/ja/08.webp?v=af845499" width="642" height="1389" alt="今日の歩数を時間ごとに。いつもの日と並べて表示。" loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/ja/09.webp?v=ceef1c0c" width="642" height="1389" alt="目標達成日をカレンダーで。目標を達成した日をカレンダーに表示。連続日数もわかります。" loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/ja/10.webp?v=1dc3324f" width="642" height="1389" alt="好きなカラーを選べます。目標バー、グラフ、ウィジェットに使える6色。" loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/ja/11.webp?v=bc34075d" width="642" height="1389" alt="1週間をひと目で。日ごとの棒グラフ、平均、変化。" loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/ja/12.webp?v=d38b2300" width="642" height="1389" alt="アップロードはしません。アカウント不要、トラッキングなし。" loading="lazy" decoding="async"></li>
       </ul>
       <div class="gallery-controls">
         <div class="gallery-paddles">
@@ -264,6 +277,7 @@
         <li><h3>リアルタイムの心拍数</h3><p>AirPods Pro 3、Powerbeats Pro 2、Bluetooth心拍ベルトがあれば、心拍数をリアルタイムで表示します（iOS 26）。</p></li>
         <li><h3>ロック画面に表示</h3><p>記録中は時間、距離、速度、心拍数、カロリーがロック画面に表示され、一時停止ボタンも使えます。</p></li>
         <li><h3>記録を共有</h3><p>ウォーキング、ランニング、ハイキングごとに、地図と数値を入れた画像をどのアプリにも共有できます。</p></li>
+        <li><h3>ルートを写真やビデオに</h3><p>ウォーキング、ランニング、ハイキングのルートの軌跡を、距離や時間と一緒に自分の写真やビデオに重ねられます。ビデオでは、再生に合わせて軌跡が描かれていきます。共有するものにはアプリ名が入りますが、1回限りの購入で入らなくなります。</p></li>
         <li><h3>GPXファイルとルート</h3><p>時刻の入ったGPXファイルは、ウォーキング、ランニング、ハイキングとして「ワークアウト」に追加できます。どのGPXファイルもルートとして保存できます。iPhoneでは記録中の地図にルートを表示し、ルートに入ると残りの距離も表示します。</p></li>
         <li><h3>ヘルスケアのワークアウト</h3><p>「ワークアウト」には、Apple Watchやほかのアプリがヘルスケアに保存したウォーキング、ランニング、ハイキングも表示されます。それぞれを開くと数値とグラフを確認でき、ルートがあればルートも表示されます。</p></li>
         <li><h3>自分の目標</h3><p>歩数、距離、上った階数に1日の目標を設定できます。初期値は10,000歩、8 km、10階です。</p></li>
@@ -309,7 +323,14 @@
         <div class="faq-item">
           <h3>GPSでウォーキング、ランニング、ハイキングを記録できますか？</h3>
           <div class="faq-answer">
-            <p>はい。<strong>ワークアウト</strong>を開き、<strong>ウォーキング</strong>、<strong>ランニング</strong>、<strong>ハイキング</strong>のいずれかをタップします。地図にルートが描かれ、時間、距離、速度またはペース、カロリー、標高、上昇が表示されます。記録中はロック画面に数値と一時停止ボタンが表示されます。記録はルートとともにヘルスケアに保存され、ハイキングはハイキングのワークアウトとして保存されます。画像で共有することもできます。</p>
+            <p>はい。<strong>ワークアウト</strong>を開き、<strong>ウォーキング</strong>、<strong>ランニング</strong>、<strong>ハイキング</strong>のいずれかをタップします。地図にルートが描かれ、時間、距離、速度またはペース、カロリー、標高、上昇が表示されます。記録中はロック画面に数値と一時停止ボタンが表示されます。記録はルートとともにヘルスケアに保存され、ハイキングはハイキングのワークアウトとして保存されます。記録を画像で共有したり、ルートを写真やビデオに重ねたりすることもできます。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>ルートを写真やビデオに重ねるには？</h3>
+          <div class="faq-answer">
+            <ol><li><strong>ワークアウト</strong>で、ルートのあるウォーキング、ランニング、ハイキングを開きます。</li><li><strong>写真やビデオに追加</strong>をタップして、写真かビデオを選びます。</li><li>軌跡や数値はドラッグで移動し、ピンチで大きさを変えます。軌跡のカラーも選べます。</li><li><strong>共有</strong>をタップして、保存または送信します。</li></ol>
+            <p>この機能は、Apple Watchやほかのアプリがルート付きでヘルスケアに保存したワークアウトにも使えます。ビデオでは、再生に合わせて軌跡が描かれていきます。数値は距離と時間で、さらにペース、歩数、上昇のいずれかが入ります。表示しない場合は<strong>数値</strong>をタップします。できあがった写真やビデオにはアプリ名が入りますが、1回限りの購入で入らなくなります。</p>
           </div>
         </div>
         <div class="faq-item">
@@ -345,13 +366,13 @@
         <div class="faq-item">
           <h3>Pedometerは本当に無料ですか？</h3>
           <div class="faq-answer">
-            <p>はい。すべての機能が無料で、サブスクリプションはありません。<strong>設定</strong> › <strong>Pedometerを応援</strong>から、よければチップを送れます。任意で、何も解除しません。</p>
+            <p>はい。すべての機能が無料で、サブスクリプションはありません。共有する写真、ビデオ、地図の画像にはアプリ名が入りますが、<strong>設定</strong> › <strong>アプリ名を削除</strong>で1回限りの購入をすると入らなくなります。<strong>設定</strong> › <strong>Pedometerを応援</strong>から、よければチップを送れます。チップは任意で、何も解除しません。</p>
           </div>
         </div>
         <div class="faq-item">
           <h3>Pedometerは健康データをアップロードしますか？</h3>
           <div class="faq-answer">
-            <p>いいえ。すべてiPhoneとApple Watch内で計測・保存し、何もアップロードしません。Pedometerはヘルスケアを読み取り、書き込むのは、記録したウォーキング、ランニング、ハイキングと、読み込んだアクティビティのうち保存を選んだものだけです。GPXファイルもiPhone内で読み込みます。位置情報は記録中にのみ使います。アカウント不要、解析なし、トラッキングなし。<a href="../../pedometer/privacy/">プライバシーポリシー（英語）</a></p>
+            <p>いいえ。すべてiPhoneとApple Watch内で計測・保存し、何もアップロードしません。Pedometerはヘルスケアを読み取り、書き込むのは、記録したウォーキング、ランニング、ハイキングと、読み込んだアクティビティのうち保存を選んだものだけです。GPXファイルもiPhone内で読み込み、ルートを重ねた写真やビデオもiPhone内で作成します。位置情報は記録中にのみ使います。アカウント不要、解析なし、トラッキングなし。<a href="../../pedometer/privacy/">プライバシーポリシー（英語）</a></p>
           </div>
         </div>
       </div>
@@ -368,6 +389,7 @@
           <li>ヘルスケアを読み取り、書き込むのは、記録したウォーキング、ランニング、ハイキングと、読み込んだアクティビティのうち保存を選んだものだけです。</li>
           <li>位置情報は記録中にのみ使用し、iPhoneとApple Watchの外には出ません。</li>
           <li>すべてiPhoneとApple Watch内で計測し、保存します。GPXファイルもiPhone内で読み込みます。</li>
+          <li>ルートを重ねた写真やビデオはiPhone内で作成され、ご自身が送った先にだけ届きます。</li>
           <li>アカウント不要、解析なし、トラッキングなし。</li>
       </ul>
     </section>

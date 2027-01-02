@@ -57,7 +57,9 @@
     "https://cistrondev.github.io/assets/img/pedometer/it/07.webp",
     "https://cistrondev.github.io/assets/img/pedometer/it/08.webp",
     "https://cistrondev.github.io/assets/img/pedometer/it/09.webp",
-    "https://cistrondev.github.io/assets/img/pedometer/it/10.webp"
+    "https://cistrondev.github.io/assets/img/pedometer/it/10.webp",
+    "https://cistrondev.github.io/assets/img/pedometer/it/11.webp",
+    "https://cistrondev.github.io/assets/img/pedometer/it/12.webp"
    ],
    "featureList": [
     "Oggi",
@@ -66,6 +68,7 @@
     "Frequenza cardiaca in diretta",
     "Sulla schermata di blocco",
     "Condividi una camminata",
+    "Il tuo percorso su una foto o un video",
     "File GPX e percorsi",
     "Allenamenti da Apple Salute",
     "I tuoi obiettivi",
@@ -132,7 +135,15 @@
      "name": "Può registrare camminate, corse e trekking con il GPS?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Sì. Apri <strong>Allenamenti<\/strong> e tocca <strong>Camminata<\/strong>, <strong>Corsa<\/strong> o <strong>Trekking<\/strong>. La mappa disegna il percorso e mostra tempo, distanza, velocità o passo, calorie, altitudine e dislivello. Mentre cammini, i dati restano sulla schermata di blocco con un pulsante di pausa. Ogni registrazione viene salvata in Apple Salute con il percorso, un trekking come allenamento di trekking, e puoi condividerne un'immagine.<\/p>"
+      "text": "<p>Sì. Apri <strong>Allenamenti<\/strong> e tocca <strong>Camminata<\/strong>, <strong>Corsa<\/strong> o <strong>Trekking<\/strong>. La mappa disegna il percorso e mostra tempo, distanza, velocità o passo, calorie, altitudine e dislivello. Mentre cammini, i dati restano sulla schermata di blocco con un pulsante di pausa. Ogni registrazione viene salvata in Apple Salute con il percorso, un trekking come allenamento di trekking, e puoi condividerne un'immagine o mettere il tuo percorso su una foto o un video.<\/p>"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Come metto il mio percorso su una foto o un video?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "<ol><li>In <strong>Allenamenti<\/strong>, apri una camminata, una corsa o un trekking con un percorso.<\/li><li>Tocca <strong>Aggiungi a una foto o un video<\/strong> e scegli una foto o un video.<\/li><li>Trascina il tracciato o i dati per spostarli, pizzica per cambiarne le dimensioni e scegli un colore per il tracciato.<\/li><li>Tocca <strong>Condividi<\/strong> per salvare il risultato o inviarlo.<\/li><\/ol><p>Funziona anche con gli allenamenti che il tuo Apple Watch e altre app salvano in Apple Salute con il loro percorso. Su un video, il tracciato si disegna da solo mentre il video scorre. I dati sono distanza e tempo, con il passo, il numero di passi o il dislivello. Tocca <strong>Dati<\/strong> per nasconderli. Sul risultato compare il nome dell'app, che puoi rimuovere con un acquisto una tantum.<\/p>"
      }
     },
     {
@@ -180,7 +191,7 @@
      "name": "Pedometer è davvero gratis?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Sì. Tutte le funzioni sono gratis e non c'è abbonamento. In <strong>Impostazioni<\/strong> › <strong>Sostieni Pedometer<\/strong> puoi lasciare una mancia, se vuoi. È facoltativa e non sblocca nulla.<\/p>"
+      "text": "<p>Sì. Tutte le funzioni sono gratis e non c'è abbonamento. Sulle foto, sui video e sulle immagini della mappa che condividi compare il nome dell'app, e un acquisto una tantum in <strong>Impostazioni<\/strong> › <strong>Rimuovi il nome dell'app<\/strong> lo toglie. In <strong>Impostazioni<\/strong> › <strong>Sostieni Pedometer<\/strong> puoi lasciare una mancia, se vuoi. È facoltativa e non sblocca nulla.<\/p>"
      }
     },
     {
@@ -188,7 +199,7 @@
      "name": "Pedometer carica i miei dati sanitari?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>No. Tutto viene contato e salvato sul tuo iPhone e sul tuo Apple Watch, e non si carica nulla. Pedometer legge Apple Salute e vi scrive solo le camminate, le corse e i trekking che registri e, se lo chiedi, le attività che importi. I file GPX vengono letti sul tuo iPhone. La posizione si usa solo durante la registrazione. Nessun account, nessuna analisi, nessun tracciamento. <a href=\"https://cistrondev.github.io/pedometer/privacy/\">Informativa sulla privacy (in inglese)<\/a>.<\/p>"
+      "text": "<p>No. Tutto viene contato e salvato sul tuo iPhone e sul tuo Apple Watch, e non si carica nulla. Pedometer legge Apple Salute e vi scrive solo le camminate, le corse e i trekking che registri e, se lo chiedi, le attività che importi. I file GPX vengono letti sul tuo iPhone, e le foto e i video con il tuo percorso vengono creati lì. La posizione si usa solo durante la registrazione. Nessun account, nessuna analisi, nessun tracciamento. <a href=\"https://cistrondev.github.io/pedometer/privacy/\">Informativa sulla privacy (in inglese)<\/a>.<\/p>"
      }
     }
    ]
@@ -237,12 +248,14 @@
           <li><img src="../../assets/img/pedometer/it/02.webp?v=cbd0707e" width="642" height="1389" alt="Ogni passo conta: legge Apple Salute, include i passi di Apple Watch." loading="eager" decoding="async"></li>
           <li><img src="../../assets/img/pedometer/it/03.webp?v=5ab7a36d" width="642" height="1389" alt="Camminate, corse e trekking: registra il percorso con il GPS o seguine uno da un file GPX." loading="eager" decoding="async"></li>
           <li><img src="../../assets/img/pedometer/it/04.webp?v=51e6b7f5" width="642" height="1389" alt="In diretta, poi da condividere: i dati in diretta sulla schermata di blocco e un&#x27;immagine del percorso per ogni app." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/it/05.webp?v=b901b735" width="642" height="1389" alt="Anche nella schermata Home: otto widget, tra cui un anello dell&#x27;obiettivo, i passi ora per ora e l&#x27;ultima camminata." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/it/06.webp?v=41e00450" width="642" height="1389" alt="La tua giornata, ora per ora: i passi di oggi accanto a una giornata tipo." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/it/07.webp?v=c8b3d054" width="642" height="1389" alt="Obiettivo raggiunto, giorno dopo giorno: un calendario segna ogni giorno in cui raggiungi l&#x27;obiettivo di passi." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/it/08.webp?v=bffdf2a6" width="642" height="1389" alt="Scegli il tuo colore: sei colori per le barre, i grafici e i widget." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/it/09.webp?v=97f5a62c" width="642" height="1389" alt="La tua settimana a colpo d&#x27;occhio: barre giornaliere, la media e la variazione." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/it/10.webp?v=1c3f1a22" width="642" height="1389" alt="Nulla viene caricato: nessun account, nessun tracciamento." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/it/05.webp?v=b3fcda4c" width="642" height="1389" alt="Il tuo percorso su un video: il tracciato si disegna da solo mentre il video scorre." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/it/06.webp?v=ec116db6" width="642" height="1389" alt="O su una foto: con distanza, passo e tempo." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/it/07.webp?v=b901b735" width="642" height="1389" alt="Anche nella schermata Home: otto widget, tra cui un anello dell&#x27;obiettivo, i passi ora per ora e l&#x27;ultima camminata." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/it/08.webp?v=41e00450" width="642" height="1389" alt="La tua giornata, ora per ora: i passi di oggi accanto a una giornata tipo." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/it/09.webp?v=c8b3d054" width="642" height="1389" alt="Obiettivo raggiunto, giorno dopo giorno: un calendario segna ogni giorno in cui raggiungi l&#x27;obiettivo di passi." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/it/10.webp?v=bffdf2a6" width="642" height="1389" alt="Scegli il tuo colore: sei colori per le barre, i grafici e i widget." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/it/11.webp?v=97f5a62c" width="642" height="1389" alt="La tua settimana a colpo d&#x27;occhio: barre giornaliere, la media e la variazione." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/it/12.webp?v=1c3f1a22" width="642" height="1389" alt="Nulla viene caricato: nessun account, nessun tracciamento." loading="lazy" decoding="async"></li>
       </ul>
       <div class="gallery-controls">
         <div class="gallery-paddles">
@@ -265,6 +278,7 @@
         <li><h3>Frequenza cardiaca in diretta</h3><p>Con AirPods Pro 3, Powerbeats Pro 2 o una fascia cardio Bluetooth vedi la frequenza cardiaca in diretta (iOS 26).</p></li>
         <li><h3>Sulla schermata di blocco</h3><p>Mentre cammini, tempo, distanza, velocità, battito e calorie restano sulla schermata di blocco, con un pulsante di pausa.</p></li>
         <li><h3>Condividi una camminata</h3><p>Un&#x27;immagine di ogni camminata, corsa o trekking, con la mappa e i tuoi dati, per qualsiasi app.</p></li>
+        <li><h3>Il tuo percorso su una foto o un video</h3><p>Metti il tracciato di una camminata, di una corsa o di un trekking su una tua foto o un tuo video, con distanza e tempo. Su un video, il tracciato si disegna da solo mentre il video scorre. Su ciò che condividi compare il nome dell&#x27;app, che puoi rimuovere con un acquisto una tantum.</p></li>
         <li><h3>File GPX e percorsi</h3><p>Aggiungi un file GPX con orari ad Allenamenti, come camminata, corsa o trekking, oppure salva qualsiasi file GPX come percorso. Sull&#x27;iPhone la mappa mostra il percorso mentre registri, con la distanza rimanente una volta che sei sul percorso.</p></li>
         <li><h3>Allenamenti da Apple Salute</h3><p>In Allenamenti trovi anche le camminate, le corse e i trekking che il tuo Apple Watch e altre app salvano in Apple Salute. Aprine uno per vederne dati e grafici, e il percorso quando c&#x27;è.</p></li>
         <li><h3>I tuoi obiettivi</h3><p>Imposta un obiettivo giornaliero per passi, distanza e piani. Si parte da 10.000 passi, 8 km e 10 piani.</p></li>
@@ -310,7 +324,14 @@
         <div class="faq-item">
           <h3>Può registrare camminate, corse e trekking con il GPS?</h3>
           <div class="faq-answer">
-            <p>Sì. Apri <strong>Allenamenti</strong> e tocca <strong>Camminata</strong>, <strong>Corsa</strong> o <strong>Trekking</strong>. La mappa disegna il percorso e mostra tempo, distanza, velocità o passo, calorie, altitudine e dislivello. Mentre cammini, i dati restano sulla schermata di blocco con un pulsante di pausa. Ogni registrazione viene salvata in Apple Salute con il percorso, un trekking come allenamento di trekking, e puoi condividerne un'immagine.</p>
+            <p>Sì. Apri <strong>Allenamenti</strong> e tocca <strong>Camminata</strong>, <strong>Corsa</strong> o <strong>Trekking</strong>. La mappa disegna il percorso e mostra tempo, distanza, velocità o passo, calorie, altitudine e dislivello. Mentre cammini, i dati restano sulla schermata di blocco con un pulsante di pausa. Ogni registrazione viene salvata in Apple Salute con il percorso, un trekking come allenamento di trekking, e puoi condividerne un'immagine o mettere il tuo percorso su una foto o un video.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>Come metto il mio percorso su una foto o un video?</h3>
+          <div class="faq-answer">
+            <ol><li>In <strong>Allenamenti</strong>, apri una camminata, una corsa o un trekking con un percorso.</li><li>Tocca <strong>Aggiungi a una foto o un video</strong> e scegli una foto o un video.</li><li>Trascina il tracciato o i dati per spostarli, pizzica per cambiarne le dimensioni e scegli un colore per il tracciato.</li><li>Tocca <strong>Condividi</strong> per salvare il risultato o inviarlo.</li></ol>
+            <p>Funziona anche con gli allenamenti che il tuo Apple Watch e altre app salvano in Apple Salute con il loro percorso. Su un video, il tracciato si disegna da solo mentre il video scorre. I dati sono distanza e tempo, con il passo, il numero di passi o il dislivello. Tocca <strong>Dati</strong> per nasconderli. Sul risultato compare il nome dell'app, che puoi rimuovere con un acquisto una tantum.</p>
           </div>
         </div>
         <div class="faq-item">
@@ -346,13 +367,13 @@
         <div class="faq-item">
           <h3>Pedometer è davvero gratis?</h3>
           <div class="faq-answer">
-            <p>Sì. Tutte le funzioni sono gratis e non c'è abbonamento. In <strong>Impostazioni</strong> › <strong>Sostieni Pedometer</strong> puoi lasciare una mancia, se vuoi. È facoltativa e non sblocca nulla.</p>
+            <p>Sì. Tutte le funzioni sono gratis e non c'è abbonamento. Sulle foto, sui video e sulle immagini della mappa che condividi compare il nome dell'app, e un acquisto una tantum in <strong>Impostazioni</strong> › <strong>Rimuovi il nome dell'app</strong> lo toglie. In <strong>Impostazioni</strong> › <strong>Sostieni Pedometer</strong> puoi lasciare una mancia, se vuoi. È facoltativa e non sblocca nulla.</p>
           </div>
         </div>
         <div class="faq-item">
           <h3>Pedometer carica i miei dati sanitari?</h3>
           <div class="faq-answer">
-            <p>No. Tutto viene contato e salvato sul tuo iPhone e sul tuo Apple Watch, e non si carica nulla. Pedometer legge Apple Salute e vi scrive solo le camminate, le corse e i trekking che registri e, se lo chiedi, le attività che importi. I file GPX vengono letti sul tuo iPhone. La posizione si usa solo durante la registrazione. Nessun account, nessuna analisi, nessun tracciamento. <a href="../../pedometer/privacy/">Informativa sulla privacy (in inglese)</a>.</p>
+            <p>No. Tutto viene contato e salvato sul tuo iPhone e sul tuo Apple Watch, e non si carica nulla. Pedometer legge Apple Salute e vi scrive solo le camminate, le corse e i trekking che registri e, se lo chiedi, le attività che importi. I file GPX vengono letti sul tuo iPhone, e le foto e i video con il tuo percorso vengono creati lì. La posizione si usa solo durante la registrazione. Nessun account, nessuna analisi, nessun tracciamento. <a href="../../pedometer/privacy/">Informativa sulla privacy (in inglese)</a>.</p>
           </div>
         </div>
       </div>
@@ -369,6 +390,7 @@
           <li>Legge Apple Salute e vi scrive solo le camminate, le corse e i trekking che registri e, se lo chiedi, le attività che importi.</li>
           <li>La tua posizione si usa solo durante la registrazione e resta sul tuo iPhone e sul tuo Apple Watch.</li>
           <li>Tutto viene contato e salvato sul tuo iPhone e sul tuo Apple Watch, e i file GPX vengono letti sul tuo iPhone.</li>
+          <li>Le foto e i video con il tuo percorso vengono creati sul tuo iPhone e vanno solo dove li mandi tu.</li>
           <li>Nessun account, nessuna analisi, nessun tracciamento.</li>
       </ul>
     </section>

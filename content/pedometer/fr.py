@@ -7,6 +7,7 @@
 # Apple's (Fichiers, complications, cadran; Health's word for a workout is
 # "exercice").
 # French spacing: a no-break space before ":" and a narrow one before "?" and "!".
+# 1.10: Ajouter à une photo ou une vidéo, Stats, Partager, Retirer le nom de l'app.
 import runpy
 from pathlib import Path
 
@@ -53,6 +54,11 @@ L = {
             ("Partager une sortie",
              "Une image de chaque marche, course ou randonnée, avec la carte et vos "
              "chiffres, pour l'app de votre choix."),
+            ("Votre parcours sur une photo ou une vidéo",
+             "Placez le tracé d'une marche, d'une course ou d'une randonnée sur l'une de "
+             "vos photos ou vidéos, avec la distance et la durée. Sur une vidéo, le tracé "
+             "se dessine pendant la lecture. Ce que vous partagez affiche le nom de l'app, "
+             "qu'un achat unique permet de retirer."),
             ("Fichiers GPX et parcours",
              "Ajoutez un fichier GPX avec des heures aux entraînements, comme marche, course "
              "ou randonnée, ou enregistrez n'importe quel fichier GPX comme parcours. Sur "
@@ -108,6 +114,8 @@ L = {
             "votre iPhone et votre Apple Watch.",
             "Tout est compté et stocké sur votre iPhone et votre Apple Watch, et les "
             "fichiers GPX sont lus sur votre iPhone.",
+            "Les photos et les vidéos avec votre parcours sont créées sur votre iPhone et "
+            "ne vont que là où vous les envoyez.",
             "Sans compte, sans analyse, sans suivi.",
         ],
         "note": "Pedometer n'est pas un dispositif médical et ne donne pas de conseils médicaux.",
@@ -116,6 +124,8 @@ L = {
             "Chaque pas compte : lit Apple Santé, pas de l'Apple Watch inclus.",
             "Marche, course et randonnée : enregistrez votre parcours en GPS ou suivez celui d'un fichier GPX.",
             "En direct, puis à partager : vos chiffres en direct sur l'écran verrouillé, puis une image de votre parcours.",
+            "Votre parcours sur une vidéo : le tracé se dessine pendant la lecture de la vidéo.",
+            "Ou sur une photo : avec la distance, l'allure et la durée.",
             "Aussi sur votre écran d'accueil : huit widgets, dont un anneau d'objectif, les pas par heure et votre dernière marche.",
             "Votre journée, heure par heure : les pas du jour à côté d'une journée habituelle.",
             "Objectif atteint, jour après jour : un calendrier marque chaque jour où vous atteignez votre objectif de pas.",
@@ -169,9 +179,27 @@ L = {
             "Oui. Ouvrez **Entraînements** et touchez **Marche**, **Course** ou "
             "**Randonnée**. La carte trace votre parcours et affiche la durée, la distance, "
             "la vitesse ou l'allure, les calories, l'altitude et le dénivelé. En chemin, "
-            "les chiffres restent sur l'écran verrouillé avec un bouton pause. Chaque sortie "
-            "est enregistrée dans Apple Santé avec son parcours, une randonnée comme "
-            "exercice de randonnée, et vous pouvez en partager une image.",
+            "les chiffres restent sur l'écran verrouillé avec un bouton pause. Chaque "
+            "sortie est enregistrée dans Apple Santé avec son parcours, une randonnée comme "
+            "exercice de randonnée, et vous pouvez en partager une image ou mettre votre "
+            "parcours sur une photo ou une vidéo.",
+        ]),
+        ("Comment mettre mon parcours sur une photo ou une vidéo ?", [
+            [
+                "Dans **Entraînements**, ouvrez une marche, une course ou une randonnée "
+                "avec un parcours.",
+                "Touchez **Ajouter à une photo ou une vidéo** et choisissez une photo ou "
+                "une vidéo.",
+                "Faites glisser le tracé ou les chiffres pour les déplacer, pincez pour "
+                "changer leur taille et choisissez une couleur pour le tracé.",
+                "Touchez **Partager** pour enregistrer ou envoyer le résultat.",
+            ],
+            "Cela fonctionne aussi avec les entraînements que votre Apple Watch et d'autres "
+            "apps enregistrent dans Apple Santé avec leur parcours. Sur une vidéo, le tracé "
+            "se dessine pendant la lecture. Les chiffres affichés sont la distance et la "
+            "durée, avec l'allure, les pas ou le dénivelé. Touchez **Stats** pour les "
+            "masquer. Le résultat affiche le nom de l'app, qu'un achat unique permet de "
+            "retirer.",
         ]),
         ("Pedometer affiche-t-il les entraînements d'Apple Santé ?", [
             "Oui. **Entraînements** affiche aussi les marches, courses et randonnées que "
@@ -209,17 +237,21 @@ L = {
             "widgets se ferment à vos objectifs.",
         ]),
         ("Pedometer est-il vraiment gratuit ?", [
-            "Oui. Toutes les fonctions sont gratuites et il n'y a pas d'abonnement. Dans "
-            "**Réglages** › **Soutenir Pedometer**, vous pouvez laisser un pourboire si vous "
-            "le souhaitez. Il est facultatif et ne débloque rien.",
+            "Oui. Toutes les fonctions sont gratuites et il n'y a pas d'abonnement. Les "
+            "photos, les vidéos et les images avec carte que vous partagez affichent le nom "
+            "de l'app, et un achat unique dans **Réglages** › **Retirer le nom de l'app** "
+            "permet de l'enlever. Dans **Réglages** › **Soutenir Pedometer**, vous pouvez "
+            "laisser un pourboire si vous le souhaitez. Il est facultatif et ne débloque "
+            "rien.",
         ]),
         ("Pedometer envoie-t-il mes données de santé ?", [
             "Non. Tout est compté et stocké sur votre iPhone et votre Apple Watch, et rien "
             "n'est envoyé. Pedometer lit Apple Santé et n'y écrit que les marches, courses "
             "et randonnées que vous enregistrez, et les activités que vous importez si vous "
-            "le demandez. Les fichiers GPX sont lus sur votre iPhone. Votre position n'est "
-            "utilisée que pendant un enregistrement. Sans compte, sans analyse, sans suivi. "
-            "[Politique de confidentialité (en anglais)](privacy).",
+            "le demandez. Les fichiers GPX sont lus sur votre iPhone, et les photos et les "
+            "vidéos avec votre parcours y sont créées. Votre position n'est utilisée que "
+            "pendant un enregistrement. Sans compte, sans analyse, sans suivi. [Politique "
+            "de confidentialité (en anglais)](privacy).",
         ]),
     ],
     "guide": {

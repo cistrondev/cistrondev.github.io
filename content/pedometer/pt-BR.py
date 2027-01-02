@@ -6,6 +6,7 @@
 # diárias, Apoiar o Pedometer, Ajustes); iOS and watchOS words are Apple's
 # Brazilian Portuguese (Tela Bloqueada, Tela de Início, Arquivos, complicações,
 # mostrador; a hike is saved as an "exercício de trilha").
+# 1.10: Adicionar a Foto ou Vídeo, Dados, Compartilhar, Remover o nome do app.
 import runpy
 from pathlib import Path
 
@@ -51,6 +52,11 @@ L = {
             ("Compartilhe uma caminhada",
              "Uma imagem de cada caminhada, corrida ou trilha, com o mapa e seus números, "
              "para qualquer app."),
+            ("Seu trajeto em uma foto ou um vídeo",
+             "Coloque o traçado de uma caminhada, corrida ou trilha em uma foto ou um vídeo "
+             "seu, com sua distância e seu tempo. Em um vídeo, o traçado se desenha sozinho "
+             "durante a reprodução. O que você compartilha mostra o nome do app, e você "
+             "pode removê-lo com uma compra única."),
             ("Arquivos GPX e trajetos",
              "Adicione aos Treinos um arquivo GPX com horários como caminhada, corrida ou "
              "trilha, ou salve qualquer arquivo GPX como trajeto. No iPhone, o mapa mostra o "
@@ -105,6 +111,8 @@ L = {
             "seu Apple Watch.",
             "Tudo é contado e guardado no seu iPhone e no seu Apple Watch, e os arquivos GPX "
             "são lidos no seu iPhone.",
+            "As fotos e os vídeos com seu trajeto são feitos no seu iPhone e só vão para "
+            "onde você os enviar.",
             "Sem conta, sem análise, sem rastreamento.",
         ],
         "note": "O Pedometer não é um dispositivo médico e não dá conselhos médicos.",
@@ -113,6 +121,8 @@ L = {
             "Cada passo conta: lê o Apple Saúde e inclui os passos do Apple Watch.",
             "Caminhe, corra e faça trilha: registre seu trajeto com GPS ou siga um trajeto de um arquivo GPX.",
             "Ao vivo, e depois compartilhe: seus dados na Tela Bloqueada e uma imagem do trajeto para qualquer app.",
+            "Seu trajeto em um vídeo: o traçado se desenha sozinho durante o vídeo.",
+            "Ou em uma foto: com a distância, o ritmo e o tempo.",
             "Também na sua Tela de Início: oito widgets, entre eles um anel de meta, passos por hora e sua última caminhada.",
             "Seu dia, hora a hora: os passos de hoje ao lado de um dia típico.",
             "Meta batida, dia após dia: um calendário marca cada dia em que você bate a meta de passos.",
@@ -163,9 +173,24 @@ L = {
             "Sim. Abra **Treinos** e toque em **Caminhada**, **Corrida** ou **Trilha**. O "
             "mapa desenha seu trajeto e mostra tempo, distância, velocidade ou ritmo, "
             "calorias, altitude e subida. Durante o percurso, os números ficam na Tela "
-            "Bloqueada com um botão de pausa. Cada uma é salva no Apple Saúde com o trajeto, "
-            "e uma trilha é salva como um exercício de trilha. Você também pode compartilhar "
-            "uma imagem.",
+            "Bloqueada com um botão de pausa. Cada uma é salva no Apple Saúde com o "
+            "trajeto, e uma trilha é salva como um exercício de trilha. Você também pode "
+            "compartilhar uma imagem da atividade ou colocar seu trajeto em uma foto ou um "
+            "vídeo.",
+        ]),
+        ("Como coloco meu trajeto em uma foto ou um vídeo?", [
+            [
+                "Em **Treinos**, abra uma caminhada, corrida ou trilha que tenha trajeto.",
+                "Toque em **Adicionar a Foto ou Vídeo** e escolha uma foto ou um vídeo.",
+                "Arraste o traçado ou os números para movê-los, use dois dedos para mudar o "
+                "tamanho e escolha uma cor para o traçado.",
+                "Toque em **Compartilhar** para salvar ou enviar o resultado.",
+            ],
+            "Também funciona com os treinos que o seu Apple Watch e outros apps salvam no "
+            "Apple Saúde com o trajeto. Em um vídeo, o traçado se desenha sozinho durante a "
+            "reprodução. Os números são sua distância e seu tempo, além do ritmo, dos "
+            "passos ou da subida. Toque em **Dados** se não quiser mostrá-los. O resultado "
+            "mostra o nome do app, e você pode removê-lo com uma compra única.",
         ]),
         ("O Pedometer mostra os treinos do Apple Saúde?", [
             "Sim. Em **Treinos** também aparecem as caminhadas, corridas e trilhas que o seu "
@@ -202,17 +227,20 @@ L = {
             "nas suas metas.",
         ]),
         ("O Pedometer é grátis mesmo?", [
-            "Sim. Todos os recursos são grátis e não há assinatura. Em **Ajustes** › "
-            "**Apoiar o Pedometer** você pode deixar uma gorjeta, se quiser. Ela é opcional "
-            "e não desbloqueia nada.",
+            "Sim. Todos os recursos são grátis e não há assinatura. As fotos, os vídeos e "
+            "as imagens do mapa que você compartilha mostram o nome do app, e você pode "
+            "removê-lo com uma compra única em **Ajustes** › **Remover o nome do app**. Em "
+            "**Ajustes** › **Apoiar o Pedometer** você pode deixar uma gorjeta, se quiser. "
+            "Ela é opcional e não desbloqueia nada.",
         ]),
         ("O Pedometer envia meus dados de saúde?", [
             "Não. Tudo é contado e guardado no seu iPhone e no seu Apple Watch, e nada é "
-            "enviado. O Pedometer lê o Apple Saúde e grava nele só as caminhadas, corridas e "
-            "trilhas que você registra e, se você pedir, as atividades importadas. Os "
-            "arquivos GPX são lidos no seu iPhone. Sua localização só é usada enquanto você "
-            "registra. Sem conta, sem análise, sem rastreamento. [Política de privacidade "
-            "(em inglês)](privacy).",
+            "enviado. O Pedometer lê o Apple Saúde e grava nele só as caminhadas, corridas "
+            "e trilhas que você registra e, se você pedir, as atividades importadas. Os "
+            "arquivos GPX são lidos no seu iPhone, e as fotos e os vídeos com seu trajeto "
+            "também são feitos nele. Sua localização só é usada enquanto você registra. Sem "
+            "conta, sem análise, sem rastreamento. [Política de privacidade (em "
+            "inglês)](privacy).",
         ]),
     ],
     "guide": {

@@ -542,6 +542,10 @@ APPS = [
             ("Share a walk",
              "A picture of each walk, run, or hike, with the map and your "
              "numbers, for any app you like."),
+            ("Your route on a photo or video",
+             "Put the outline of a walk, run, or hike on your own photo or video, with your "
+             "distance and time. On a video, the outline draws itself as the video plays. "
+             "What you share shows the app's name, and a one-time purchase removes it."),
             ("GPX files and routes",
              "Add a GPX file with times as a past walk, run, or hike, or save "
              "any GPX file as a route. On your iPhone, the map shows the route "
@@ -596,10 +600,14 @@ APPS = [
             "iPhone and Apple Watch.",
             "Everything is counted and stored on your iPhone and Apple Watch, and "
             "GPX files are read on your iPhone.",
+            "Photos and videos with your route are made on your iPhone and go only where "
+            "you send them.",
             "No account, no analytics, no tracking.",
         ],
-        "network": "Only the map, which Apple Maps draws, and the optional tips, which "
-                   "the App Store handles. Nothing about you is sent.",
+        "network": "Only the map, which Apple Maps draws, and the optional tips and "
+                   "purchase, which the App Store handles. A photo, video, or GPX file "
+                   "you pick from iCloud is downloaded first. Nothing about you is "
+                   "sent.",
         "note": "Pedometer is not a medical device and does not give medical advice.",
         "tile": [1, 2, 3],
         "languages": ["en", "de", "es", "fr", "it", "nl", "pt-BR", "ja"],
@@ -609,6 +617,8 @@ APPS = [
             "Every step, counted: reads Apple Health, Apple Watch steps included.",
             "Walks, runs, and hikes: track your route with GPS, or follow one from a GPX file.",
             "Watch it live, share it after: live stats on the Lock Screen, and a picture of your route for any app.",
+            "Your route on a video: the outline draws itself as the video plays.",
+            "Or on a photo: with your distance, pace, and time.",
             "On your Home Screen, too: eight widgets, with a goal ring, hourly steps, your last walk, and more.",
             "Your day, hour by hour: today's steps beside a usual day.",
             "Goal reached, day after day: a calendar marks each day you reach your steps goal.",

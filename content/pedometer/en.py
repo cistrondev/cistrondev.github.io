@@ -16,6 +16,11 @@
 # only: the map shows the route, the label the distance to the start, then the
 # distance left once on it, or Off route. Never call it navigation or
 # directions. The import button in Workouts is an icon (no visible label).
+# 1.10: Add to Photo or Video is on the summary of anything with a route; another
+# app's route is there only if that app saves it to Apple Health. The app's name is
+# on every photo, video and map picture people share, until the one-time purchase in
+# Settings, Remove the app's name (no price here, it differs by country). The color
+# is the outline's only.
 
 L = {
     "name": "English",
@@ -61,11 +66,26 @@ L = {
             "distance or flights climbed on the watch face.",
         ]),
         ("Can it record walks, runs and hikes with GPS?", [
-            "Yes. Open **Workouts** and tap **Walk**, **Run** or **Hike**. The map draws your "
-            "route and shows time, distance, speed or pace, calories, elevation and climb. "
-            "While you go, the numbers stay on the Lock Screen with a pause button. Each one "
-            "is saved to Apple Health with its route, and a hike is saved as a hiking "
-            "workout. You can also share a picture of it.",
+            "Yes. Open **Workouts** and tap **Walk**, **Run** or **Hike**. The map draws "
+            "your route and shows time, distance, speed or pace, calories, elevation and "
+            "climb. While you go, the numbers stay on the Lock Screen with a pause button. "
+            "Each one is saved to Apple Health with its route, and a hike is saved as a "
+            "hiking workout. You can also share a picture of each one, or put your route on "
+            "a photo or video.",
+        ]),
+        ("How do I put my route on a photo or video?", [
+            [
+                "In **Workouts**, open a walk, run or hike that has a route.",
+                "Tap **Add to Photo or Video** and choose a photo or video.",
+                "Drag the outline or the numbers to move them, pinch to change their size, "
+                "and pick a color for the outline.",
+                "Tap **Share** to save or send the result.",
+            ],
+            "This also works with workouts that your Apple Watch and other apps save to "
+            "Apple Health with their route. On a video, the outline draws itself as the "
+            "video plays. The numbers are your distance and time, with your pace, steps or "
+            "climb. Tap **Stats** to leave them off. The result shows the app's name, and a "
+            "one-time purchase removes it.",
         ]),
         ("Does Pedometer show workouts from Apple Health?", [
             "Yes. **Workouts** also lists the walks, runs and hikes that your Apple Watch and "
@@ -104,16 +124,19 @@ L = {
             "flights climbed and walking speed.",
         ]),
         ("Is Pedometer really free?", [
-            "Yes. Every feature is free and there is no subscription. Under **Settings** › "
+            "Yes. Every feature is free and there is no subscription. Photos, videos and "
+            "map pictures you share show the app's name, and a one-time purchase under "
+            "**Settings** › **Remove the app's name** takes it off. Under **Settings** › "
             "**Support Pedometer** you can leave a tip if you like. Tips are optional and "
             "unlock nothing.",
         ]),
         ("Does Pedometer upload my health data?", [
-            "No. Everything is counted and stored on your iPhone and Apple Watch, and nothing "
-            "is uploaded. Pedometer reads Apple Health and writes to it only the walks, runs "
-            "and hikes you record, and the activities you import when you ask it to. GPX "
-            "files are read on your iPhone. Your location is used only while you record. "
-            "There is no account, no analytics and no tracking. [Privacy policy](privacy).",
+            "No. Everything is counted and stored on your iPhone and Apple Watch, and "
+            "nothing is uploaded. Pedometer reads Apple Health and writes to it only the "
+            "walks, runs and hikes you record, and the activities you import when you ask "
+            "it to. GPX files are read on your iPhone, and photos and videos with your "
+            "route are made there. Your location is used only while you record. There is no "
+            "account, no analytics and no tracking. [Privacy policy](privacy).",
         ]),
     ],
     "guide": {

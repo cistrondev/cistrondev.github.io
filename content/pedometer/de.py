@@ -5,6 +5,7 @@
 # Trainings hinzufügen, Als Route sichern, Abseits der Route, Tagesziele,
 # Pedometer unterstützen); iOS and watchOS words are Apple's German (Dateien,
 # Komplikationen, Zifferblatt; a hike is saved as Training „Wandern“).
+# 1.10: Zu Foto oder Video hinzufügen, Werte, Teilen, App-Namen entfernen.
 import runpy
 from pathlib import Path
 
@@ -50,6 +51,11 @@ L = {
             ("Einen Spaziergang teilen",
              "Ein Bild von jedem Spaziergang, Lauf oder jeder Wanderung, mit der Karte und "
              "deinen Werten, für jede App."),
+            ("Deine Route auf Foto oder Video",
+             "Lege die Route eines Spaziergangs, eines Laufs oder einer Wanderung als Linie "
+             "auf dein eigenes Foto oder Video, mit deiner Strecke und Zeit. Bei einem "
+             "Video zeichnet sich die Linie selbst, während es läuft. Auf allem, was du "
+             "teilst, steht der Name der App, und ein einmaliger Kauf entfernt ihn."),
             ("GPX-Dateien und Routen",
              "Füge eine GPX-Datei mit Zeitangaben als Spaziergang, Lauf oder Wanderung zu "
              "„Trainings“ hinzu, oder sichere eine beliebige GPX-Datei als Route. Auf dem "
@@ -105,6 +111,8 @@ L = {
             "deinem iPhone und deiner Apple Watch.",
             "Alles wird auf deinem iPhone und deiner Apple Watch gezählt und gespeichert, "
             "und GPX-Dateien werden auf deinem iPhone gelesen.",
+            "Fotos und Videos mit deiner Route entstehen auf deinem iPhone und gehen nur "
+            "dorthin, wohin du sie schickst.",
             "Kein Konto, keine Analyse, kein Tracking.",
         ],
         "note": "Pedometer ist kein Medizinprodukt und gibt keine medizinischen Ratschläge.",
@@ -113,6 +121,8 @@ L = {
             "Jeder Schritt zählt: liest Apple Health, Schritte der Apple Watch zählen mit.",
             "Gehen, Laufen und Wandern: Zeichne deine Route per GPS auf oder folge der Route einer GPX-Datei.",
             "Live verfolgen, danach teilen: Live-Werte auf dem Sperrbildschirm und ein Bild deiner Route für jede App.",
+            "Deine Route auf einem Video: Die Linie zeichnet sich selbst, während das Video läuft.",
+            "Oder auf einem Foto: mit deiner Strecke, Pace und Zeit.",
             "Auch auf dem Home-Bildschirm: acht Widgets, darunter ein Zielring, Schritte pro Stunde und dein letzter Spaziergang.",
             "Dein Tag, Stunde für Stunde: die heutigen Schritte neben einem üblichen Tag.",
             "Ziel erreicht, Tag für Tag: Ein Kalender markiert jeden Tag, an dem du dein Schrittziel erreichst.",
@@ -168,7 +178,22 @@ L = {
             "Kalorien, Höhe und Anstieg. Unterwegs bleiben die Werte auf dem "
             "Sperrbildschirm, mit einer Pausetaste. Jede Aufzeichnung wird mit Route in "
             "Apple Health gesichert, eine Wanderung als Training „Wandern“, und du kannst "
-            "ein Bild davon teilen.",
+            "ein Bild davon teilen oder deine Route auf ein Foto oder Video legen.",
+        ]),
+        ("Wie lege ich meine Route auf ein Foto oder Video?", [
+            [
+                "Öffne unter **Trainings** einen Spaziergang, einen Lauf oder eine "
+                "Wanderung mit Route.",
+                "Tippe auf **Zu Foto oder Video hinzufügen** und wähle ein Foto oder Video.",
+                "Ziehe die Linie oder die Werte, um sie zu verschieben, ändere ihre Größe "
+                "mit zwei Fingern und wähle eine Farbe für die Linie.",
+                "Tippe auf **Teilen**, um das Ergebnis zu sichern oder zu senden.",
+            ],
+            "Das geht auch mit Trainings, deren Route deine Apple Watch und andere Apps in "
+            "Apple Health sichern. Bei einem Video zeichnet sich die Linie selbst, während "
+            "es läuft. Die Werte sind deine Strecke und Zeit sowie Pace, Schritte oder "
+            "Anstieg. Tippe auf **Werte**, um sie wegzulassen. Auf dem Ergebnis steht der "
+            "Name der App, und ein einmaliger Kauf entfernt ihn.",
         ]),
         ("Zeigt Pedometer Trainings aus Apple Health?", [
             "Ja. Unter **Trainings** siehst du auch die Spaziergänge, Läufe und Wanderungen, "
@@ -205,18 +230,21 @@ L = {
             "der Widgets schließen sich bei deinen Zielen.",
         ]),
         ("Ist Pedometer wirklich kostenlos?", [
-            "Ja. Alle Funktionen sind kostenlos, und es gibt kein Abo. Unter "
-            "**Einstellungen** › **Pedometer unterstützen** kannst du ein Trinkgeld geben, "
-            "wenn du möchtest. Es ist freiwillig und schaltet nichts frei.",
+            "Ja. Alle Funktionen sind kostenlos, und es gibt kein Abo. Auf Fotos, Videos "
+            "und Kartenbildern, die du teilst, steht der Name der App, und mit einem "
+            "einmaligen Kauf unter **Einstellungen** › **App-Namen entfernen** verschwindet "
+            "er. Unter **Einstellungen** › **Pedometer unterstützen** kannst du ein "
+            "Trinkgeld geben, wenn du möchtest. Es ist freiwillig und schaltet nichts frei.",
         ]),
         ("Lädt Pedometer meine Gesundheitsdaten hoch?", [
             "Nein. Alles wird auf deinem iPhone und deiner Apple Watch gezählt und "
-            "gespeichert, nichts wird hochgeladen. Pedometer liest Apple Health und schreibt "
-            "nur die Spaziergänge, Läufe und Wanderungen hinein, die du aufzeichnest, und "
-            "auf Wunsch die Aktivitäten, die du importierst. GPX-Dateien werden auf deinem "
-            "iPhone gelesen. Dein Standort wird nur während einer Aufzeichnung verwendet. "
-            "Kein Konto, keine Analyse, kein Tracking. "
-            "[Datenschutzerklärung (auf Englisch)](privacy).",
+            "gespeichert, nichts wird hochgeladen. Pedometer liest Apple Health und "
+            "schreibt nur die Spaziergänge, Läufe und Wanderungen hinein, die du "
+            "aufzeichnest, und auf Wunsch die Aktivitäten, die du importierst. GPX-Dateien "
+            "werden auf deinem iPhone gelesen, und Fotos und Videos mit deiner Route "
+            "entstehen dort. Dein Standort wird nur während einer Aufzeichnung verwendet. "
+            "Kein Konto, keine Analyse, kein Tracking. [Datenschutzerklärung (auf "
+            "Englisch)](privacy).",
         ]),
     ],
     "guide": {

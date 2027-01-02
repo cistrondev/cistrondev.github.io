@@ -8,6 +8,7 @@
 # complicaties, wijzerplaat; a hike is saved as a work-out van het type
 # Wandeltocht). Activity nouns follow the 1.9 App Store text (wandeling,
 # hardloopronde, wandeltocht).
+# 1.10: Voeg toe aan foto of video, Cijfers, Deel, Verwijder de appnaam.
 import runpy
 from pathlib import Path
 
@@ -52,6 +53,11 @@ L = {
             ("Deel een wandeling",
              "Een plaatje van elke wandeling, hardloopronde of wandeltocht, met de kaart en "
              "je cijfers, voor elke app."),
+            ("Je route op een foto of video",
+             "Zet de route van een wandeling, hardloopronde of wandeltocht als lijn op je "
+             "eigen foto of video, met je afstand en tijd. Bij een video tekent de lijn "
+             "zichzelf terwijl de video speelt. Op alles wat je deelt, staat de naam van de "
+             "app, en met een eenmalige aankoop haal je die naam weg."),
             ("GPX-bestanden en routes",
              "Voeg een GPX-bestand met tijden als wandeling, hardloopronde of wandeltocht toe "
              "aan Workouts, of bewaar elk GPX-bestand als route. Op je iPhone toont de kaart "
@@ -105,6 +111,8 @@ L = {
             "en Apple Watch.",
             "Alles wordt op je iPhone en Apple Watch geteld en bewaard, en GPX-bestanden "
             "worden op je iPhone gelezen.",
+            "Foto’s en video’s met je route worden op je iPhone gemaakt en komen alleen "
+            "terecht waar jij ze naartoe stuurt.",
             "Geen account, geen analyse, geen tracking.",
         ],
         "note": "Pedometer is geen medisch hulpmiddel en geeft geen medisch advies.",
@@ -113,6 +121,8 @@ L = {
             "Elke stap geteld: leest Apple Gezondheid, stappen van je Apple Watch tellen mee.",
             "Wandelen, lopen en wandeltochten: leg je route vast met gps of volg de route uit een GPX-bestand.",
             "Live volgen, daarna delen: live cijfers op het toegangsscherm en een plaatje van je route voor elke app.",
+            "Je route op een video: de lijn tekent zichzelf terwijl de video speelt.",
+            "Of op een foto: met je afstand, tempo en tijd.",
             "Ook op je beginscherm: acht widgets, waaronder een doelring, stappen per uur en je laatste wandeling.",
             "Je dag, uur voor uur: de stappen van vandaag naast een gewone dag.",
             "Doel gehaald, dag na dag: een kalender markeert elke dag dat je je stappendoel haalt.",
@@ -167,7 +177,22 @@ L = {
             "tempo, calorieën, hoogte en stijging. Onderweg blijven de cijfers op het "
             "toegangsscherm, met een pauzeknop. Elke tocht wordt met route in Apple "
             "Gezondheid bewaard, een wandeltocht als work-out van het type Wandeltocht, en "
-            "je kunt er een plaatje van delen.",
+            "je kunt er een plaatje van delen of je route op een foto of video zetten.",
+        ]),
+        ("Hoe zet ik mijn route op een foto of video?", [
+            [
+                "Open in **Workouts** een wandeling, hardloopronde of wandeltocht met een "
+                "route.",
+                "Tik op **Voeg toe aan foto of video** en kies een foto of video.",
+                "Sleep de lijn of de cijfers om ze te verplaatsen, verander de grootte met "
+                "twee vingers en kies een kleur voor de lijn.",
+                "Tik op **Deel** om het resultaat te bewaren of te versturen.",
+            ],
+            "Dit kan ook met workouts die je Apple Watch en andere apps in Apple Gezondheid "
+            "bewaren, als er een route bij zit. Bij een video tekent de lijn zichzelf "
+            "terwijl de video speelt. De cijfers zijn je afstand en tijd, met je tempo, "
+            "stappen of stijging. Tik op **Cijfers** om ze weg te laten. Op het resultaat "
+            "staat de naam van de app, en met een eenmalige aankoop haal je die naam weg.",
         ]),
         ("Toont Pedometer workouts uit Apple Gezondheid?", [
             "Ja. In **Workouts** staan ook de wandelingen, hardlooprondes en wandeltochten "
@@ -202,17 +227,20 @@ L = {
             "widgets sluiten bij je doelen.",
         ]),
         ("Is Pedometer echt gratis?", [
-            "Ja. Alle functies zijn gratis en er is geen abonnement. Onder **Instellingen** "
-            "› **Steun Pedometer** kun je een fooi geven als je wilt. Die is vrijwillig en "
-            "ontgrendelt niets.",
+            "Ja. Alle functies zijn gratis en er is geen abonnement. Op foto’s, video’s en "
+            "kaartafbeeldingen die je deelt, staat de naam van de app, en met een eenmalige "
+            "aankoop onder **Instellingen** › **Verwijder de appnaam** haal je die naam "
+            "weg. Onder **Instellingen** › **Steun Pedometer** kun je een fooi geven als je "
+            "wilt. Die is vrijwillig en ontgrendelt niets.",
         ]),
         ("Uploadt Pedometer mijn gezondheidsgegevens?", [
             "Nee. Alles wordt op je iPhone en Apple Watch geteld en bewaard, en er wordt "
             "niets geüpload. Pedometer leest Apple Gezondheid en schrijft er alleen de "
             "wandelingen, hardlooprondes en wandeltochten in die je vastlegt, en de "
-            "activiteiten die je importeert als je daarom vraagt. GPX-bestanden worden op je "
-            "iPhone gelezen. Je locatie wordt alleen tijdens het vastleggen gebruikt. Geen "
-            "account, geen analyse, geen tracking. [Privacybeleid (in het Engels)](privacy).",
+            "activiteiten die je importeert als je daarom vraagt. GPX-bestanden worden op "
+            "je iPhone gelezen, en foto’s en video’s met je route worden daar gemaakt. Je "
+            "locatie wordt alleen tijdens het vastleggen gebruikt. Geen account, geen "
+            "analyse, geen tracking. [Privacybeleid (in het Engels)](privacy).",
         ]),
     ],
     "guide": {

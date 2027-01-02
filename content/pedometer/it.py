@@ -6,6 +6,7 @@
 # giornalieri, Sostieni Pedometer, Impostazioni); iOS and watchOS words are
 # Apple's Italian (app File, complicazioni, quadrante, "allenamento di
 # trekking").
+# 1.10: Aggiungi a una foto o un video, Dati, Condividi, Rimuovi il nome dell'app.
 import runpy
 from pathlib import Path
 
@@ -50,6 +51,11 @@ L = {
             ("Condividi una camminata",
              "Un'immagine di ogni camminata, corsa o trekking, con la mappa e i tuoi dati, "
              "per qualsiasi app."),
+            ("Il tuo percorso su una foto o un video",
+             "Metti il tracciato di una camminata, di una corsa o di un trekking su una tua "
+             "foto o un tuo video, con distanza e tempo. Su un video, il tracciato si "
+             "disegna da solo mentre il video scorre. Su ciò che condividi compare il nome "
+             "dell'app, che puoi rimuovere con un acquisto una tantum."),
             ("File GPX e percorsi",
              "Aggiungi un file GPX con orari ad Allenamenti, come camminata, corsa o "
              "trekking, oppure salva qualsiasi file GPX come percorso. Sull'iPhone la mappa "
@@ -104,6 +110,8 @@ L = {
             "sul tuo Apple Watch.",
             "Tutto viene contato e salvato sul tuo iPhone e sul tuo Apple Watch, e i file "
             "GPX vengono letti sul tuo iPhone.",
+            "Le foto e i video con il tuo percorso vengono creati sul tuo iPhone e vanno "
+            "solo dove li mandi tu.",
             "Nessun account, nessuna analisi, nessun tracciamento.",
         ],
         "note": "Pedometer non è un dispositivo medico e non dà consigli medici.",
@@ -112,6 +120,8 @@ L = {
             "Ogni passo conta: legge Apple Salute, include i passi di Apple Watch.",
             "Camminate, corse e trekking: registra il percorso con il GPS o seguine uno da un file GPX.",
             "In diretta, poi da condividere: i dati in diretta sulla schermata di blocco e un'immagine del percorso per ogni app.",
+            "Il tuo percorso su un video: il tracciato si disegna da solo mentre il video scorre.",
+            "O su una foto: con distanza, passo e tempo.",
             "Anche nella schermata Home: otto widget, tra cui un anello dell'obiettivo, i passi ora per ora e l'ultima camminata.",
             "La tua giornata, ora per ora: i passi di oggi accanto a una giornata tipo.",
             "Obiettivo raggiunto, giorno dopo giorno: un calendario segna ogni giorno in cui raggiungi l'obiettivo di passi.",
@@ -165,7 +175,22 @@ L = {
             "altitudine e dislivello. Mentre cammini, i dati restano sulla schermata di "
             "blocco con un pulsante di pausa. Ogni registrazione viene salvata in Apple "
             "Salute con il percorso, un trekking come allenamento di trekking, e puoi "
-            "condividerne un'immagine.",
+            "condividerne un'immagine o mettere il tuo percorso su una foto o un video.",
+        ]),
+        ("Come metto il mio percorso su una foto o un video?", [
+            [
+                "In **Allenamenti**, apri una camminata, una corsa o un trekking con un "
+                "percorso.",
+                "Tocca **Aggiungi a una foto o un video** e scegli una foto o un video.",
+                "Trascina il tracciato o i dati per spostarli, pizzica per cambiarne le "
+                "dimensioni e scegli un colore per il tracciato.",
+                "Tocca **Condividi** per salvare il risultato o inviarlo.",
+            ],
+            "Funziona anche con gli allenamenti che il tuo Apple Watch e altre app salvano "
+            "in Apple Salute con il loro percorso. Su un video, il tracciato si disegna da "
+            "solo mentre il video scorre. I dati sono distanza e tempo, con il passo, il "
+            "numero di passi o il dislivello. Tocca **Dati** per nasconderli. Sul risultato "
+            "compare il nome dell'app, che puoi rimuovere con un acquisto una tantum.",
         ]),
         ("Pedometer mostra gli allenamenti di Apple Salute?", [
             "Sì. In **Allenamenti** trovi anche le camminate, le corse e i trekking che il "
@@ -201,17 +226,20 @@ L = {
             "chiudono ai tuoi obiettivi.",
         ]),
         ("Pedometer è davvero gratis?", [
-            "Sì. Tutte le funzioni sono gratis e non c'è abbonamento. In **Impostazioni** › "
-            "**Sostieni Pedometer** puoi lasciare una mancia, se vuoi. È facoltativa e non "
-            "sblocca nulla.",
+            "Sì. Tutte le funzioni sono gratis e non c'è abbonamento. Sulle foto, sui video "
+            "e sulle immagini della mappa che condividi compare il nome dell'app, e un "
+            "acquisto una tantum in **Impostazioni** › **Rimuovi il nome dell'app** lo "
+            "toglie. In **Impostazioni** › **Sostieni Pedometer** puoi lasciare una mancia, "
+            "se vuoi. È facoltativa e non sblocca nulla.",
         ]),
         ("Pedometer carica i miei dati sanitari?", [
             "No. Tutto viene contato e salvato sul tuo iPhone e sul tuo Apple Watch, e non "
-            "si carica nulla. Pedometer legge Apple Salute e vi scrive solo le camminate, le "
-            "corse e i trekking che registri e, se lo chiedi, le attività che importi. I "
-            "file GPX vengono letti sul tuo iPhone. La posizione si usa solo durante la "
-            "registrazione. Nessun account, nessuna analisi, nessun tracciamento. "
-            "[Informativa sulla privacy (in inglese)](privacy).",
+            "si carica nulla. Pedometer legge Apple Salute e vi scrive solo le camminate, "
+            "le corse e i trekking che registri e, se lo chiedi, le attività che importi. I "
+            "file GPX vengono letti sul tuo iPhone, e le foto e i video con il tuo percorso "
+            "vengono creati lì. La posizione si usa solo durante la registrazione. Nessun "
+            "account, nessuna analisi, nessun tracciamento. [Informativa sulla privacy (in "
+            "inglese)](privacy).",
         ]),
     ],
     "guide": {

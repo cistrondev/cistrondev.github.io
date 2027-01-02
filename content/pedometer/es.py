@@ -7,6 +7,7 @@
 # (Spain): Archivos, complicaciones, esfera, "entreno de senderismo". A hike is
 # an "excursión" in the prose, as in the App Store text. Screenshots are the
 # es-ES set.
+# 1.10: Añadir a una foto o un vídeo, Datos, Compartir, Quitar el nombre de la app.
 import runpy
 from pathlib import Path
 
@@ -51,6 +52,11 @@ L = {
             ("Comparte una caminata",
              "Una imagen de cada caminata, carrera o excursión, con el mapa y tus datos, "
              "para cualquier app."),
+            ("Tu ruta en una foto o un vídeo",
+             "Pon el trazado de una caminata, carrera o excursión en una foto o un vídeo "
+             "tuyos, con tu distancia y tu tiempo. En un vídeo, el trazado se dibuja solo a "
+             "medida que avanza la reproducción. Lo que compartes muestra el nombre de la "
+             "app, y puedes quitarlo con una compra única."),
             ("Archivos GPX y rutas",
              "Añade a Entrenos un archivo GPX con horas como caminata, carrera o excursión, "
              "o guarda cualquier archivo GPX como ruta. En el iPhone, el mapa muestra la "
@@ -105,6 +111,8 @@ L = {
             "Apple Watch.",
             "Todo se cuenta y se guarda en tu iPhone y en tu Apple Watch, y los archivos GPX "
             "se leen en tu iPhone.",
+            "Las fotos y los vídeos con tu ruta se crean en tu iPhone y solo van adonde tú "
+            "los envíes.",
             "Sin cuenta, sin analíticas, sin rastreo.",
         ],
         "note": "Pedometer no es un dispositivo médico y no da consejos médicos.",
@@ -113,6 +121,8 @@ L = {
             "Cada paso cuenta: lee Apple Salud e incluye los pasos del Apple Watch.",
             "Camina, corre, haz senderismo: registra tu ruta con GPS o sigue una ruta de un archivo GPX.",
             "En tiempo real, y luego a compartir: tus datos en la pantalla de bloqueo y una imagen de tu ruta para cualquier app.",
+            "Tu ruta en un vídeo: el trazado se dibuja solo a medida que avanza el vídeo.",
+            "O en una foto: con tu distancia, tu ritmo y tu tiempo.",
             "También en tu pantalla de inicio: ocho widgets, entre ellos un anillo de objetivo, los pasos por hora y tu última caminata.",
             "Tu día, hora a hora: los pasos de hoy junto a un día habitual.",
             "Objetivo cumplido, día tras día: un calendario marca cada día en que alcanzas tu objetivo de pasos.",
@@ -162,11 +172,26 @@ L = {
         ]),
         ("¿Puede registrar caminatas, carreras y excursiones con GPS?", [
             "Sí. Abre **Entrenos** y toca **Caminata**, **Carrera** o **Senderismo**. El "
-            "mapa dibuja tu ruta y muestra el tiempo, la distancia, la velocidad o el ritmo, "
-            "las calorías, la altitud y el desnivel. Mientras andas, los datos siguen en la "
-            "pantalla de bloqueo con un botón de pausa. Cada una se guarda en Apple Salud con "
-            "su ruta, y una excursión se guarda como entreno de senderismo. También puedes "
-            "compartir una imagen.",
+            "mapa dibuja tu ruta y muestra el tiempo, la distancia, la velocidad o el "
+            "ritmo, las calorías, la altitud y el desnivel. Mientras andas, los datos "
+            "siguen en la pantalla de bloqueo con un botón de pausa. Cada una se guarda en "
+            "Apple Salud con su ruta, y una excursión se guarda como entreno de senderismo. "
+            "También puedes compartir una imagen de la actividad o poner tu ruta en una "
+            "foto o un vídeo.",
+        ]),
+        ("¿Cómo pongo mi ruta en una foto o un vídeo?", [
+            [
+                "En **Entrenos**, abre una caminata, carrera o excursión que tenga ruta.",
+                "Toca **Añadir a una foto o un vídeo** y elige una foto o un vídeo.",
+                "Arrastra el trazado o los datos para moverlos, pellizca para cambiar su "
+                "tamaño y elige un color para el trazado.",
+                "Toca **Compartir** para guardar o enviar el resultado.",
+            ],
+            "También funciona con los entrenos que tu Apple Watch y otras apps guardan en "
+            "Apple Salud con su ruta. En un vídeo, el trazado se dibuja solo a medida que "
+            "avanza el vídeo. Los datos son tu distancia y tu tiempo, además del ritmo, los "
+            "pasos o el desnivel. Toca **Datos** si no quieres mostrarlos. El resultado "
+            "muestra el nombre de la app, y puedes quitarlo con una compra única.",
         ]),
         ("¿Pedometer muestra los entrenos de Apple Salud?", [
             "Sí. En **Entrenos** también aparecen las caminatas, carreras y excursiones que "
@@ -202,16 +227,19 @@ L = {
             "al llegar a tus objetivos.",
         ]),
         ("¿Pedometer es gratis de verdad?", [
-            "Sí. Todas las funciones son gratis y no hay suscripción. En **Ajustes** › "
-            "**Apoyar a Pedometer** puedes dejar una propina si quieres. Es opcional y no "
-            "desbloquea nada.",
+            "Sí. Todas las funciones son gratis y no hay suscripción. Las fotos, los vídeos "
+            "y las imágenes del mapa que compartes muestran el nombre de la app, y puedes "
+            "quitarlo con una compra única en **Ajustes** › **Quitar el nombre de la app**. "
+            "En **Ajustes** › **Apoyar a Pedometer** puedes dejar una propina si quieres. "
+            "Es opcional y no desbloquea nada.",
         ]),
         ("¿Pedometer sube mis datos de salud?", [
             "No. Todo se cuenta y se guarda en tu iPhone y en tu Apple Watch, y no se sube "
-            "nada. Pedometer lee Apple Salud y solo escribe en ella las caminatas, carreras y "
-            "excursiones que registras y, si se lo pides, las actividades que importas. Los "
-            "archivos GPX se leen en tu iPhone. Tu ubicación solo se usa mientras registras. "
-            "Sin cuenta, sin analíticas, sin rastreo. [Política de privacidad (en "
+            "nada. Pedometer lee Apple Salud y solo escribe en ella las caminatas, carreras "
+            "y excursiones que registras y, si se lo pides, las actividades que importas. "
+            "Los archivos GPX se leen en tu iPhone, y las fotos y los vídeos con tu ruta "
+            "también se crean en él. Tu ubicación solo se usa mientras registras. Sin "
+            "cuenta, sin analíticas, sin rastreo. [Política de privacidad (en "
             "inglés)](privacy).",
         ]),
     ],

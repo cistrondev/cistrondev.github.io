@@ -57,7 +57,9 @@
     "https://cistrondev.github.io/assets/img/pedometer/de/07.webp",
     "https://cistrondev.github.io/assets/img/pedometer/de/08.webp",
     "https://cistrondev.github.io/assets/img/pedometer/de/09.webp",
-    "https://cistrondev.github.io/assets/img/pedometer/de/10.webp"
+    "https://cistrondev.github.io/assets/img/pedometer/de/10.webp",
+    "https://cistrondev.github.io/assets/img/pedometer/de/11.webp",
+    "https://cistrondev.github.io/assets/img/pedometer/de/12.webp"
    ],
    "featureList": [
     "Heute",
@@ -66,6 +68,7 @@
     "Herzfrequenz live",
     "Auf dem Sperrbildschirm",
     "Einen Spaziergang teilen",
+    "Deine Route auf Foto oder Video",
     "GPX-Dateien und Routen",
     "Trainings aus Apple Health",
     "Deine eigenen Ziele",
@@ -132,7 +135,15 @@
      "name": "Kann die App Spaziergänge, Läufe und Wanderungen per GPS aufzeichnen?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Ja. Öffne <strong>Trainings<\/strong> und tippe auf <strong>Gehen<\/strong>, <strong>Laufen<\/strong> oder <strong>Wandern<\/strong>. Die Karte zeichnet deine Route und zeigt Zeit, Strecke, Tempo oder Pace, Kalorien, Höhe und Anstieg. Unterwegs bleiben die Werte auf dem Sperrbildschirm, mit einer Pausetaste. Jede Aufzeichnung wird mit Route in Apple Health gesichert, eine Wanderung als Training „Wandern“, und du kannst ein Bild davon teilen.<\/p>"
+      "text": "<p>Ja. Öffne <strong>Trainings<\/strong> und tippe auf <strong>Gehen<\/strong>, <strong>Laufen<\/strong> oder <strong>Wandern<\/strong>. Die Karte zeichnet deine Route und zeigt Zeit, Strecke, Tempo oder Pace, Kalorien, Höhe und Anstieg. Unterwegs bleiben die Werte auf dem Sperrbildschirm, mit einer Pausetaste. Jede Aufzeichnung wird mit Route in Apple Health gesichert, eine Wanderung als Training „Wandern“, und du kannst ein Bild davon teilen oder deine Route auf ein Foto oder Video legen.<\/p>"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wie lege ich meine Route auf ein Foto oder Video?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "<ol><li>Öffne unter <strong>Trainings<\/strong> einen Spaziergang, einen Lauf oder eine Wanderung mit Route.<\/li><li>Tippe auf <strong>Zu Foto oder Video hinzufügen<\/strong> und wähle ein Foto oder Video.<\/li><li>Ziehe die Linie oder die Werte, um sie zu verschieben, ändere ihre Größe mit zwei Fingern und wähle eine Farbe für die Linie.<\/li><li>Tippe auf <strong>Teilen<\/strong>, um das Ergebnis zu sichern oder zu senden.<\/li><\/ol><p>Das geht auch mit Trainings, deren Route deine Apple Watch und andere Apps in Apple Health sichern. Bei einem Video zeichnet sich die Linie selbst, während es läuft. Die Werte sind deine Strecke und Zeit sowie Pace, Schritte oder Anstieg. Tippe auf <strong>Werte<\/strong>, um sie wegzulassen. Auf dem Ergebnis steht der Name der App, und ein einmaliger Kauf entfernt ihn.<\/p>"
      }
     },
     {
@@ -180,7 +191,7 @@
      "name": "Ist Pedometer wirklich kostenlos?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Ja. Alle Funktionen sind kostenlos, und es gibt kein Abo. Unter <strong>Einstellungen<\/strong> › <strong>Pedometer unterstützen<\/strong> kannst du ein Trinkgeld geben, wenn du möchtest. Es ist freiwillig und schaltet nichts frei.<\/p>"
+      "text": "<p>Ja. Alle Funktionen sind kostenlos, und es gibt kein Abo. Auf Fotos, Videos und Kartenbildern, die du teilst, steht der Name der App, und mit einem einmaligen Kauf unter <strong>Einstellungen<\/strong> › <strong>App-Namen entfernen<\/strong> verschwindet er. Unter <strong>Einstellungen<\/strong> › <strong>Pedometer unterstützen<\/strong> kannst du ein Trinkgeld geben, wenn du möchtest. Es ist freiwillig und schaltet nichts frei.<\/p>"
      }
     },
     {
@@ -188,7 +199,7 @@
      "name": "Lädt Pedometer meine Gesundheitsdaten hoch?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "<p>Nein. Alles wird auf deinem iPhone und deiner Apple Watch gezählt und gespeichert, nichts wird hochgeladen. Pedometer liest Apple Health und schreibt nur die Spaziergänge, Läufe und Wanderungen hinein, die du aufzeichnest, und auf Wunsch die Aktivitäten, die du importierst. GPX-Dateien werden auf deinem iPhone gelesen. Dein Standort wird nur während einer Aufzeichnung verwendet. Kein Konto, keine Analyse, kein Tracking. <a href=\"https://cistrondev.github.io/pedometer/privacy/\">Datenschutzerklärung (auf Englisch)<\/a>.<\/p>"
+      "text": "<p>Nein. Alles wird auf deinem iPhone und deiner Apple Watch gezählt und gespeichert, nichts wird hochgeladen. Pedometer liest Apple Health und schreibt nur die Spaziergänge, Läufe und Wanderungen hinein, die du aufzeichnest, und auf Wunsch die Aktivitäten, die du importierst. GPX-Dateien werden auf deinem iPhone gelesen, und Fotos und Videos mit deiner Route entstehen dort. Dein Standort wird nur während einer Aufzeichnung verwendet. Kein Konto, keine Analyse, kein Tracking. <a href=\"https://cistrondev.github.io/pedometer/privacy/\">Datenschutzerklärung (auf Englisch)<\/a>.<\/p>"
      }
     }
    ]
@@ -236,12 +247,14 @@
           <li><img src="../../assets/img/pedometer/de/02.webp?v=91f656b9" width="642" height="1389" alt="Jeder Schritt zählt: liest Apple Health, Schritte der Apple Watch zählen mit." loading="eager" decoding="async"></li>
           <li><img src="../../assets/img/pedometer/de/03.webp?v=01ec0a83" width="642" height="1389" alt="Gehen, Laufen und Wandern: Zeichne deine Route per GPS auf oder folge der Route einer GPX-Datei." loading="eager" decoding="async"></li>
           <li><img src="../../assets/img/pedometer/de/04.webp?v=9dded2c9" width="642" height="1389" alt="Live verfolgen, danach teilen: Live-Werte auf dem Sperrbildschirm und ein Bild deiner Route für jede App." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/de/05.webp?v=9aa44d98" width="642" height="1389" alt="Auch auf dem Home-Bildschirm: acht Widgets, darunter ein Zielring, Schritte pro Stunde und dein letzter Spaziergang." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/de/06.webp?v=e85ebfa3" width="642" height="1389" alt="Dein Tag, Stunde für Stunde: die heutigen Schritte neben einem üblichen Tag." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/de/07.webp?v=e730ff68" width="642" height="1389" alt="Ziel erreicht, Tag für Tag: Ein Kalender markiert jeden Tag, an dem du dein Schrittziel erreichst." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/de/08.webp?v=5e52ebf9" width="642" height="1389" alt="Wähle deine Farbe: sechs Farben für Zielbalken, Diagramme und Widgets." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/de/09.webp?v=cd2a4477" width="642" height="1389" alt="Deine Woche auf einen Blick: Tagesbalken, Durchschnitt und Veränderung." loading="lazy" decoding="async"></li>
-          <li><img src="../../assets/img/pedometer/de/10.webp?v=651be99e" width="642" height="1389" alt="Nichts wird hochgeladen: kein Konto, kein Tracking." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/de/05.webp?v=5672afe9" width="642" height="1389" alt="Deine Route auf einem Video: Die Linie zeichnet sich selbst, während das Video läuft." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/de/06.webp?v=3788941b" width="642" height="1389" alt="Oder auf einem Foto: mit deiner Strecke, Pace und Zeit." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/de/07.webp?v=9aa44d98" width="642" height="1389" alt="Auch auf dem Home-Bildschirm: acht Widgets, darunter ein Zielring, Schritte pro Stunde und dein letzter Spaziergang." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/de/08.webp?v=e85ebfa3" width="642" height="1389" alt="Dein Tag, Stunde für Stunde: die heutigen Schritte neben einem üblichen Tag." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/de/09.webp?v=e730ff68" width="642" height="1389" alt="Ziel erreicht, Tag für Tag: Ein Kalender markiert jeden Tag, an dem du dein Schrittziel erreichst." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/de/10.webp?v=5e52ebf9" width="642" height="1389" alt="Wähle deine Farbe: sechs Farben für Zielbalken, Diagramme und Widgets." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/de/11.webp?v=cd2a4477" width="642" height="1389" alt="Deine Woche auf einen Blick: Tagesbalken, Durchschnitt und Veränderung." loading="lazy" decoding="async"></li>
+          <li><img src="../../assets/img/pedometer/de/12.webp?v=651be99e" width="642" height="1389" alt="Nichts wird hochgeladen: kein Konto, kein Tracking." loading="lazy" decoding="async"></li>
       </ul>
       <div class="gallery-controls">
         <div class="gallery-paddles">
@@ -264,6 +277,7 @@
         <li><h3>Herzfrequenz live</h3><p>Mit AirPods Pro 3, Powerbeats Pro 2 oder einem Bluetooth-Brustgurt siehst du deine Herzfrequenz live beim Gehen, Laufen und Wandern (iOS 26).</p></li>
         <li><h3>Auf dem Sperrbildschirm</h3><p>Unterwegs bleiben Zeit, Strecke, Tempo, Herzfrequenz und Kalorien auf dem Sperrbildschirm, mit einer Pausetaste.</p></li>
         <li><h3>Einen Spaziergang teilen</h3><p>Ein Bild von jedem Spaziergang, Lauf oder jeder Wanderung, mit der Karte und deinen Werten, für jede App.</p></li>
+        <li><h3>Deine Route auf Foto oder Video</h3><p>Lege die Route eines Spaziergangs, eines Laufs oder einer Wanderung als Linie auf dein eigenes Foto oder Video, mit deiner Strecke und Zeit. Bei einem Video zeichnet sich die Linie selbst, während es läuft. Auf allem, was du teilst, steht der Name der App, und ein einmaliger Kauf entfernt ihn.</p></li>
         <li><h3>GPX-Dateien und Routen</h3><p>Füge eine GPX-Datei mit Zeitangaben als Spaziergang, Lauf oder Wanderung zu „Trainings“ hinzu, oder sichere eine beliebige GPX-Datei als Route. Auf dem iPhone zeigt die Karte die Route beim Aufzeichnen, mit der verbleibenden Strecke, sobald du auf der Route bist.</p></li>
         <li><h3>Trainings aus Apple Health</h3><p>Unter „Trainings“ siehst du auch die Spaziergänge, Läufe und Wanderungen, die deine Apple Watch und andere Apps in Apple Health sichern. Öffne ein Training, um seine Werte, Diagramme und, falls vorhanden, seine Route zu sehen.</p></li>
         <li><h3>Deine eigenen Ziele</h3><p>Lege ein Tagesziel für Schritte, Strecke und Stockwerke fest. Sie beginnen bei 10.000 Schritten, 8 km und 10 Stockwerken.</p></li>
@@ -309,7 +323,14 @@
         <div class="faq-item">
           <h3>Kann die App Spaziergänge, Läufe und Wanderungen per GPS aufzeichnen?</h3>
           <div class="faq-answer">
-            <p>Ja. Öffne <strong>Trainings</strong> und tippe auf <strong>Gehen</strong>, <strong>Laufen</strong> oder <strong>Wandern</strong>. Die Karte zeichnet deine Route und zeigt Zeit, Strecke, Tempo oder Pace, Kalorien, Höhe und Anstieg. Unterwegs bleiben die Werte auf dem Sperrbildschirm, mit einer Pausetaste. Jede Aufzeichnung wird mit Route in Apple Health gesichert, eine Wanderung als Training „Wandern“, und du kannst ein Bild davon teilen.</p>
+            <p>Ja. Öffne <strong>Trainings</strong> und tippe auf <strong>Gehen</strong>, <strong>Laufen</strong> oder <strong>Wandern</strong>. Die Karte zeichnet deine Route und zeigt Zeit, Strecke, Tempo oder Pace, Kalorien, Höhe und Anstieg. Unterwegs bleiben die Werte auf dem Sperrbildschirm, mit einer Pausetaste. Jede Aufzeichnung wird mit Route in Apple Health gesichert, eine Wanderung als Training „Wandern“, und du kannst ein Bild davon teilen oder deine Route auf ein Foto oder Video legen.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>Wie lege ich meine Route auf ein Foto oder Video?</h3>
+          <div class="faq-answer">
+            <ol><li>Öffne unter <strong>Trainings</strong> einen Spaziergang, einen Lauf oder eine Wanderung mit Route.</li><li>Tippe auf <strong>Zu Foto oder Video hinzufügen</strong> und wähle ein Foto oder Video.</li><li>Ziehe die Linie oder die Werte, um sie zu verschieben, ändere ihre Größe mit zwei Fingern und wähle eine Farbe für die Linie.</li><li>Tippe auf <strong>Teilen</strong>, um das Ergebnis zu sichern oder zu senden.</li></ol>
+            <p>Das geht auch mit Trainings, deren Route deine Apple Watch und andere Apps in Apple Health sichern. Bei einem Video zeichnet sich die Linie selbst, während es läuft. Die Werte sind deine Strecke und Zeit sowie Pace, Schritte oder Anstieg. Tippe auf <strong>Werte</strong>, um sie wegzulassen. Auf dem Ergebnis steht der Name der App, und ein einmaliger Kauf entfernt ihn.</p>
           </div>
         </div>
         <div class="faq-item">
@@ -345,13 +366,13 @@
         <div class="faq-item">
           <h3>Ist Pedometer wirklich kostenlos?</h3>
           <div class="faq-answer">
-            <p>Ja. Alle Funktionen sind kostenlos, und es gibt kein Abo. Unter <strong>Einstellungen</strong> › <strong>Pedometer unterstützen</strong> kannst du ein Trinkgeld geben, wenn du möchtest. Es ist freiwillig und schaltet nichts frei.</p>
+            <p>Ja. Alle Funktionen sind kostenlos, und es gibt kein Abo. Auf Fotos, Videos und Kartenbildern, die du teilst, steht der Name der App, und mit einem einmaligen Kauf unter <strong>Einstellungen</strong> › <strong>App-Namen entfernen</strong> verschwindet er. Unter <strong>Einstellungen</strong> › <strong>Pedometer unterstützen</strong> kannst du ein Trinkgeld geben, wenn du möchtest. Es ist freiwillig und schaltet nichts frei.</p>
           </div>
         </div>
         <div class="faq-item">
           <h3>Lädt Pedometer meine Gesundheitsdaten hoch?</h3>
           <div class="faq-answer">
-            <p>Nein. Alles wird auf deinem iPhone und deiner Apple Watch gezählt und gespeichert, nichts wird hochgeladen. Pedometer liest Apple Health und schreibt nur die Spaziergänge, Läufe und Wanderungen hinein, die du aufzeichnest, und auf Wunsch die Aktivitäten, die du importierst. GPX-Dateien werden auf deinem iPhone gelesen. Dein Standort wird nur während einer Aufzeichnung verwendet. Kein Konto, keine Analyse, kein Tracking. <a href="../../pedometer/privacy/">Datenschutzerklärung (auf Englisch)</a>.</p>
+            <p>Nein. Alles wird auf deinem iPhone und deiner Apple Watch gezählt und gespeichert, nichts wird hochgeladen. Pedometer liest Apple Health und schreibt nur die Spaziergänge, Läufe und Wanderungen hinein, die du aufzeichnest, und auf Wunsch die Aktivitäten, die du importierst. GPX-Dateien werden auf deinem iPhone gelesen, und Fotos und Videos mit deiner Route entstehen dort. Dein Standort wird nur während einer Aufzeichnung verwendet. Kein Konto, keine Analyse, kein Tracking. <a href="../../pedometer/privacy/">Datenschutzerklärung (auf Englisch)</a>.</p>
           </div>
         </div>
       </div>
@@ -368,6 +389,7 @@
           <li>Liest Apple Health und schreibt nur die Spaziergänge, Läufe und Wanderungen hinein, die du aufzeichnest, und auf Wunsch die Aktivitäten, die du importierst.</li>
           <li>Dein Standort wird nur während einer Aufzeichnung verwendet und bleibt auf deinem iPhone und deiner Apple Watch.</li>
           <li>Alles wird auf deinem iPhone und deiner Apple Watch gezählt und gespeichert, und GPX-Dateien werden auf deinem iPhone gelesen.</li>
+          <li>Fotos und Videos mit deiner Route entstehen auf deinem iPhone und gehen nur dorthin, wohin du sie schickst.</li>
           <li>Kein Konto, keine Analyse, kein Tracking.</li>
       </ul>
     </section>
